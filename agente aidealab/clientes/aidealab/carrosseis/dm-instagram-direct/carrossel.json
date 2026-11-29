@@ -1,0 +1,159 @@
+{
+ "id": "2026-11-dm-instagram-direct",
+ "meta": {
+  "serie": "IA NO BALCÃO",
+  "data": "2026/11",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "O CLIENTE",
+    "CHAMA NA DM"
+   ],
+   "emocao": {
+    "texto": "e você {demora}?",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     280,
+     530,
+     800,
+     930
+    ],
+    "caixa": [
+     280,
+     530,
+     800,
+     930
+    ]
+   },
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 800
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "A META TESTA",
+    "UM APP DE DM"
+   ],
+   "emocao": {
+    "texto": "a conversa virou {prioridade}.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     660,
+     360,
+     910,
+     1115
+    ],
+    "caixa": [
+     660,
+     360,
+     910,
+     1115
+    ]
+   },
+   "bloco": {
+    "y": 900,
+    "alinhar": "esquerda",
+    "largura": 540
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "4 REGRAS",
+    "PARA SUA {DM}"
+   ],
+   "lista": [
+    "Responda em horários fixos do dia",
+    "Deixe horário e endereço no perfil",
+    "Crie respostas prontas: preço, prazo, local",
+    "Ao fechar, chame para o WhatsApp"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "RESPOSTA PRONTA",
+    "NÃO É ROBÔ"
+   ],
+   "emocao": {
+    "texto": "é {educação} com pressa.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "ONDE A IA",
+    "{AJUDA}"
+   ],
+   "lista": [
+    "Sugere rascunho de resposta",
+    "Resume a conversa antes de você responder",
+    "Lembra quem ficou sem retorno",
+    "Você lê, ajusta e envia"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "O APP MUDA.",
+    "O CLIENTE FICA."
+   ],
+   "emocao": {
+    "texto": "a resposta é {sua}.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER AS RESPOSTAS",
+    "PRONTAS?"
+   ],
+   "cta": {
+    "acao": "Comenta ATENDIMENTO",
+    "texto": "a aidealab te manda no direct"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     578,
+     663,
+     699,
+     697
+    ],
+    "caixa": [
+     583,
+     665,
+     695,
+     806
+    ]
+   },
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+  "carousel_id": "2026-11-dm-instagram-direct",
+  "cliente": "aidealab",
+  "data_criacao": "2026-11-29",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "IA NO BALCÃO",
+  "tema": "O CLIENTE CHAMA NA DM e você demora?",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T3-T2c-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "O CLIENTE CHAMA NA DM e você demora?",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "A META TESTA UM APP DE DM a conversa virou prioridade.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "4 REGRAS PARA SUA DM Responda em horários fixos do dia Deixe horário e endereço no perfil Crie respostas prontas: preço, prazo, local Ao fechar, chame para o WhatsApp",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "RESPOSTA PRONTA NÃO É ROBÔ é educação com pressa.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "ONDE A IA AJUDA Sugere rascunho de resposta Resume a conversa antes de você responder Lembra quem ficou sem retorno Você lê, ajusta e envia",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "O APP MUDA. O CLIENTE FICA. a resposta é sua.",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER AS RESPOSTAS PRONTAS? Comenta ATENDIMENTO a aidealab te manda no direct",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "O cliente chama na DM do Instagram. Quanto tempo você leva para responder?\n\nA Meta está testando o Direct, um app só para as mensagens do Instagram, na Turquia e na Tailândia, sem data para o Brasil. Com app novo ou não, a DM é balcão de atendimento.\n\nQuatro regras: responda em horários fixos, deixe horário e endereço no perfil, crie respostas prontas (preço, prazo e local) e, ao fechar, chame para o WhatsApp. A IA ajuda com rascunho e resumo, mas você lê e decide antes de enviar.\n\nFonte: Tecnoblog, \"Meta anuncia novo app de mensagens; Direct é baseado nas DMs do Instagram\" (18/11/2026).\n\nQual pergunta chega mais na sua DM? Quer as respostas prontas? Comenta ATENDIMENTO que a aidealab te manda no direct.\n\n#instagramparanegocios #atendimentoaocliente #pequenosnegocios #iaparanegocios #aidealab",
+  "hashtags": [
+    "#instagramparanegocios",
+    "#atendimentoaocliente",
+    "#pequenosnegocios",
+    "#iaparanegocios",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "",
+  "textura_foto": {
+    "hook": "halftone"
+  },
+  "textura_slide": {
+    "cta": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "DM do Instagram que atende: 4 regras para responder bem",
+    "categoria": "ATENDIMENTO",
+    "marca": "aidealab",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 10,
+    "fonte_sha256": "a7aaaa9612a6aa4faee6dc14d461f6b21fdbca010c18e3b48452da141e7aeb13",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  },
+  "pilar": "educacional",
+  "fonte_tendencia": "https://tecnoblog.net/noticias/meta-anuncia-novo-app-de-mensagens-direct-e-baseado-nas-dms-do-instagram/",
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}

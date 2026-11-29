@@ -1,0 +1,13 @@
+{
+ "id": "2026-11-dm-instagram-direct",
+ "meta": {"serie": "IA NO BALCÃO", "data": "2026/11", "guia": {"fonte": "guia/guia.json"}},
+ "slides": [
+  {"template": "T1", "display": ["O CLIENTE", "CHAMA NA DM"], "emocao": {"texto": "e você {demora}?", "posicao": "depois"}, "imagem": "capa_orig.png"},
+  {"template": "T2", "display": ["A META TESTA", "UM APP DE DM"], "emocao": {"texto": "a conversa virou {prioridade}.", "posicao": "depois"}, "imagem": "slide2_orig.png"},
+  {"template": "T3", "display": ["4 REGRAS", "PARA SUA {DM}"], "lista": ["Responda em horários fixos do dia", "Deixe horário e endereço no perfil", "Crie respostas prontas: preço, prazo, local", "Ao fechar, chame para o WhatsApp"]},
+  {"template": "T2", "display": ["RESPOSTA PRONTA", "NÃO É ROBÔ"], "emocao": {"texto": "é {educação} com pressa.", "posicao": "depois"}},
+  {"template": "T3", "display": ["ONDE A IA", "{AJUDA}"], "lista": ["Sugere rascunho de resposta", "Resume a conversa antes de você responder", "Lembra quem ficou sem retorno", "Você lê, ajusta e envia"]},
+  {"template": "T2c", "display": ["O APP MUDA.", "O CLIENTE FICA."], "emocao": {"texto": "a resposta é {sua}.", "posicao": "depois"}},
+  {"template": "T4", "display": ["QUER AS RESPOSTAS", "PRONTAS?"], "cta": {"acao": "Comenta ATENDIMENTO", "texto": "a aidealab te manda no direct"}, "imagem": "cta_orig.png"}
+ ]
+}

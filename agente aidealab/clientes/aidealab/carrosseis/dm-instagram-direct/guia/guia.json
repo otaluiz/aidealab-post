@@ -1,0 +1,77 @@
+{
+ "titulo": "DM do Instagram que atende: 4 regras para responder bem",
+ "subtitulo": "Um método simples para a DM deixar de ser caixa de entrada esquecida e virar balcão de atendimento.",
+ "categoria": "ATENDIMENTO",
+ "como_usar": "Siga a ordem das páginas em uma tarde. Prazos e textos são sugestões editoriais da aidealab, não regras do Instagram. Os caminhos de menu mudam por versão do app: confira no seu aparelho.",
+ "paginas": [
+  {
+   "titulo": "Por que a DM é balcão",
+   "texto": "Para muita gente, mandar mensagem no Instagram é o primeiro contato com o negócio. Quem pergunta preço, horário ou endereço na DM espera ser atendido como se estivesse na loja.\n\nA Meta está testando o Direct, um app só para as mensagens do Instagram. Segundo o Tecnoblog, o teste ocorre na Turquia e na Tailândia, sem data para o Brasil. O recado vale mesmo sem o app: a conversa é prioridade para a empresa, e deve ser para você também.",
+   "dica": "Abra sua DM agora e conte quantas conversas estão sem resposta sua."
+  },
+  {
+   "titulo": "Regra 1: responda rápido",
+   "texto": "Defina uma meta realista de primeira resposta e escreva em um papel. Para negócio pequeno, o que importa é ser consistente, não instantâneo.",
+   "itens": [
+    "Escolha 2 ou 3 horários fixos do dia para abrir a DM.",
+    "Responda primeiro quem pediu preço ou disponibilidade.",
+    "Se não consegue responder hoje, mande um aviso curto com o prazo real."
+   ],
+   "dica": "Prometa só o prazo que você cumpre."
+  },
+  {
+   "titulo": "Regra 2: deixe o perfil responder",
+   "texto": "Metade das perguntas se repete: onde fica, que horas abre, como pagar. Coloque essas respostas no perfil (bio, destaques, link) para diminuir a conversa e mostrar profissionalismo.",
+   "itens": [
+    "Bio: o que você faz, para quem e a cidade.",
+    "Destaque 'Como comprar' com passo a passo.",
+    "Horário de atendimento e endereço visíveis."
+   ]
+  },
+  {
+   "titulo": "Regra 3: crie respostas prontas",
+   "texto": "Contas profissionais do Instagram podem ter respostas salvas, que você chama com um atalho. Segundo o Tecnoblog, a mensagem automática exige conta profissional e a ferramenta fica nas configurações de negócios. Como o menu muda, confira no seu app.",
+   "itens": [
+    "Saudação: apresenta o negócio e pergunta o que a pessoa procura.",
+    "Preço e prazo: modelo com espaço para você completar.",
+    "Endereço e horário.",
+    "Fora do horário: avisa quando você volta."
+   ],
+   "dica": "Resposta pronta é ponto de partida. Personalize com o nome e o pedido da pessoa antes de enviar."
+  },
+  {
+   "titulo": "Regra 4: passe para o WhatsApp ao fechar",
+   "texto": "A DM serve para o primeiro contato. Quando a pessoa quer orçamento, pedido ou pagamento, convide-a para o canal em que você organiza vendas, com etiquetas e histórico.",
+   "itens": [
+    "Peça autorização antes de mover a conversa.",
+    "Envie o link ou número do WhatsApp do negócio.",
+    "Registre o combinado: produto, valor e prazo."
+   ]
+  },
+  {
+   "titulo": "Onde a IA ajuda (e onde não)",
+   "texto": "A IA pode sugerir rascunhos de resposta, resumir uma conversa longa e lembrar quem ficou sem retorno. Quem lê, ajusta e decide é você: preço, prazo, desconto e promessa nunca saem sem conferência.",
+   "itens": [
+    "Ajuda: rascunho de resposta, resumo, lista de pendências.",
+    "Não delegue: preço, prazo, reclamação e dados pessoais do cliente."
+   ],
+   "dica": "Nunca cole dados sensíveis de clientes em ferramentas que você não conhece."
+  },
+  {
+   "titulo": "Rotina de 10 minutos",
+   "itens": [
+    "Abra a DM e responda quem pediu preço ou disponibilidade.",
+    "Dê a primeira resposta a quem chegou.",
+    "Retome quem ficou parado há alguns dias com uma mensagem curta.",
+    "Passe para o WhatsApp o que está pronto para fechar."
+   ],
+   "texto": "Repita todo dia no mesmo horário. A constância vale mais do que o app da vez."
+  }
+ ],
+ "fontes": [
+  {"titulo": "Tecnoblog: Meta anuncia novo app de mensagens; Direct é baseado nas DMs do Instagram", "url": "https://tecnoblog.net/noticias/meta-anuncia-novo-app-de-mensagens-direct-e-baseado-nas-dms-do-instagram/"},
+  {"titulo": "Tecnoblog: Como colocar mensagens automáticas na DM do Instagram", "url": "https://tecnoblog.net/responde/como-colocar-respostas-automaticas-no-instagram/"},
+  {"titulo": "Tecnoblog: Como usar as respostas rápidas do Instagram", "url": "https://tecnoblog.net/410206/como-usar-as-respostas-rapidas-do-instagram-para-salvar-mensagens/"}
+ ],
+ "nota_fontes": "Passos de menu variam por versão do app. Confira no Instagram antes de seguir."
+}
