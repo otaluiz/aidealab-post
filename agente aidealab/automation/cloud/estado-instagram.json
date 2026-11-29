@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-11-29T11:22:11+00:00",
+  "atualizado_em": "2026-11-29T18:50:19+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | CRM | IA | Vídeos | Gestão de mídia\n📩 Consultoria Gratuita👇",
     "followers_count": 431,
     "follows_count": 229,
-    "media_count": 73,
+    "media_count": 74,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
@@ -18,6 +18,21 @@
   },
   "posts": [
     {
+      "data": "2026-11-29",
+      "tipo": "REELS",
+      "gancho": "Às vezes um site muda tudo com quase nada.",
+      "link": "https://www.instagram.com/reel/DgU6qoQBIXm/",
+      "likes": 0,
+      "comments": 0,
+      "insights": {
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "score": 0.0
+    },
+    {
       "data": "2026-11-28",
       "tipo": "CAROUSEL_ALBUM",
       "gancho": "Todo mundo tem uma ideia guardada. Quase ninguém coloca no ar.",
@@ -25,15 +40,15 @@
       "likes": 5,
       "comments": 0,
       "insights": {
-        "reach": 16,
+        "reach": 18,
         "saved": 0,
         "shares": 0,
-        "views": 25,
+        "views": 27,
         "total_interactions": 5,
         "follows": 0,
         "profile_visits": 1
       },
-      "score": 31.25
+      "score": 27.78
     },
     {
       "data": "2026-11-27",
@@ -58,15 +73,15 @@
       "likes": 4,
       "comments": 0,
       "insights": {
-        "reach": 16,
+        "reach": 17,
         "saved": 0,
         "shares": 0,
-        "views": 32,
+        "views": 35,
         "total_interactions": 5,
         "follows": 0,
         "profile_visits": 0
       },
-      "score": 25.0
+      "score": 23.53
     },
     {
       "data": "2026-11-25",
@@ -682,24 +697,6 @@
         "profile_visits": 0
       },
       "score": 29.03
-    },
-    {
-      "data": "2026-10-20",
-      "tipo": "CAROUSEL_ALBUM",
-      "gancho": "Seu feed pode estar bonito e mesmo assim não vender nada.",
-      "link": "https://www.instagram.com/p/DeuDO57F48I/",
-      "likes": 3,
-      "comments": 0,
-      "insights": {
-        "reach": 13,
-        "saved": 0,
-        "shares": 0,
-        "views": 29,
-        "total_interactions": 3,
-        "follows": 0,
-        "profile_visits": 0
-      },
-      "score": 23.08
     }
   ],
   "top5": [
