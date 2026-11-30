@@ -1,0 +1,171 @@
+{
+ "id": "2026-11-achados-responde-primeiro",
+ "meta": {
+  "serie": "SAIU HOJE",
+  "data": "2026/11",
+  "personagem": "wel",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "SEM COMISSÃO.",
+    "SEM CAIXA."
+   ],
+   "emocao": {
+    "texto": "quem responde [primeiro] vende.",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     349,
+     500,
+     717,
+     721
+    ],
+    "caixa": [
+     270,
+     509,
+     968,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 150,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "A META NÃO",
+    "CUIDA DO {PAGAMENTO}"
+   ],
+   "emocao": {
+    "texto": "nem da entrega.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led_led.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     180,
+     233,
+     1080,
+     406
+    ],
+    "caixa": [
+     126,
+     240,
+     1079,
+     968
+    ]
+   },
+   "bloco": {
+    "y": 1000,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "ANTES DE",
+    "{ANUNCIAR}"
+   ],
+   "lista": [
+    "Foto clara do produto",
+    "Preço e local no texto",
+    "Resposta pronta no WhatsApp",
+    "Pagamento e entrega combinados"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "QUEM RESPONDE",
+    "{PRIMEIRO} VENDE"
+   ],
+   "emocao": {
+    "texto": "com preço, local e prazo prontos.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "A RESPOSTA",
+    "TEM {4 PARTES}"
+   ],
+   "lista": [
+    "Oi com o nome do cliente",
+    "Preço e condição",
+    "Local ou prazo de entrega",
+    "Pergunta para fechar"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "A IA RASCUNHA,",
+    "VOCÊ {CONFERE}"
+   ],
+   "emocao": {
+    "texto": "preço e prazo são seus.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER AS",
+    "{RESPOSTAS}?"
+   ],
+   "cta": {
+    "acao": "Comenta ATENDIMENTO",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      316,
+      526,
+      668,
+      878
+     ]
+    ],
+    "cabeca": [
+     353,
+     427,
+     711,
+     665
+    ],
+    "caixa": [
+     164,
+     436,
+     914,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 170,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "texto_frente": true,
+   "recorte": "cta_recorte.png"
+  }
+ ]
+}
