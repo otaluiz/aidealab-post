@@ -1,0 +1,91 @@
+{
+ "titulo": "Vender no Achados e no WhatsApp: o que a Meta não faz por você",
+ "subtitulo": "Anúncio, resposta pronta e combinados de pagamento e entrega para o pequeno negócio que vende sem comissão.",
+ "categoria": "ATENDIMENTO",
+ "fontes": [
+  {
+   "titulo": "WsCom: Meta lança o Achados no Brasil, app gratuito sem comissão (17/11/2026)",
+   "url": "https://wscom.com.br/economia/2026/11/17/meta-lanca-o-achados-no-brasil-aplicativo-gratuito-para-compra-e-venda-de-produtos-usados-sem-comissao/"
+  },
+  {
+   "titulo": "SpaceMoney: Meta lança Achados, app de usados que estreia no Brasil",
+   "url": "https://www.spacemoney.com.br/tecnologia/meta-achados-app-produtos-usados"
+  },
+  {
+   "titulo": "Elevate Law: Achados da Meta, como funciona e quem responde no golpe",
+   "url": "https://elevatelaw.com.br/mercado-juridico/achados-meta-golpe-quem-responde/"
+  },
+  {
+   "titulo": "Olhar Digital: WhatsApp Business libera IA agêntica para empresas no Brasil",
+   "url": "https://olhardigital.com.br/2026/02/24/internet-e-redes-sociais/whatsapp-business-libera-ia-agentica-para-empresas-no-brasil/"
+  }
+ ],
+ "paginas": [
+  {
+   "titulo": "O que mudou em 17/11",
+   "texto": "A Meta lançou o Achados no Brasil, segundo o WsCom. O app é gratuito e reúne anúncios do Facebook Marketplace, de grupos do Facebook e do Instagram em um só lugar.\n\nA Meta afirma que não cobra comissão sobre as vendas. As conversas podem acontecer no próprio app ou pelo WhatsApp.",
+   "itens": [
+    "App gratuito, sem comissão informada pela Meta",
+    "Reúne Marketplace, grupos e Instagram",
+    "Negociação no app ou no WhatsApp",
+    "Por enquanto, só Android, segundo o SpaceMoney"
+   ],
+   "dica": "Confirme regras e disponibilidade nos canais oficiais da Meta antes de planejar em cima do app."
+  },
+  {
+   "titulo": "O que fica com o vendedor",
+   "texto": "Segundo as fontes, a Meta não intermedeia o pagamento: valor e entrega são combinados direto entre comprador e vendedor. Um artigo jurídico (Elevate Law) alerta que, sem alguém segurando o pagamento até a entrega, quem paga antes assume o risco de não receber.\n\nPara o pequeno negócio, isso pede clareza: o cliente precisa saber como paga e quando recebe.",
+   "itens": [
+    "Forma de pagamento escrita na conversa",
+    "Prazo e custo de entrega antes de fechar",
+    "Comprovante guardado no WhatsApp",
+    "Desconfie de pedido de pagamento fora do combinado"
+   ]
+  },
+  {
+   "titulo": "O anúncio que facilita a resposta",
+   "texto": "O anúncio é a vitrine. Quanto mais o cliente entende ali, menos pergunta repetida chega no WhatsApp.",
+   "itens": [
+    "Foto clara, com o produto inteiro e luz natural",
+    "Título com o que o cliente digitaria na busca",
+    "Preço e condição no texto",
+    "Cidade ou bairro de retirada",
+    "Estado do produto descrito sem exagero"
+   ],
+   "dica": "Escreva no anúncio a resposta das 3 perguntas que mais chegam."
+  },
+  {
+   "titulo": "A resposta pronta em 4 partes",
+   "texto": "No WhatsApp Business use respostas rápidas para não escrever tudo de novo. Cada resposta segue a mesma ordem.",
+   "itens": [
+    "Oi, [nome]! Obrigado pelo interesse.",
+    "Preço e forma de pagamento",
+    "Local de retirada ou prazo de entrega",
+    "Pergunta para fechar: Prefere retirar ou receber?"
+   ],
+   "dica": "Troque o nome e confira o preço antes de enviar. Resposta pronta não substitui leitura."
+  },
+  {
+   "titulo": "Onde a IA ajuda e onde você decide",
+   "texto": "A Meta liberou no Brasil, em fevereiro de 2026, uma IA para o WhatsApp Business que responde clientes e permite ao dono assumir a conversa, segundo o Olhar Digital. Você também pode usar uma IA para rascunhar respostas e resumir conversas.\n\nPreço, prazo, promessa e combinado de pagamento são sempre seus.",
+   "itens": [
+    "IA rascunha a resposta",
+    "Você confere preço e prazo",
+    "Defina horário de atendimento no perfil",
+    "Assuma a conversa quando o cliente for comprar"
+   ]
+  },
+  {
+   "titulo": "Checklist de 10 minutos",
+   "texto": "Antes de publicar o primeiro anúncio, faça o teste abaixo.",
+   "itens": [
+    "Escolha 1 produto para anunciar",
+    "Tire a foto e escreva preço e local",
+    "Crie as respostas rápidas: preço, local, prazo, pagamento",
+    "Peça a alguém para perguntar como cliente",
+    "Ajuste o que ficou confuso"
+   ],
+   "dica": "Responda os primeiros contatos no mesmo dia: a resposta rápida é o seu diferencial."
+  }
+ ]
+}

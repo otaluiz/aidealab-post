@@ -1,0 +1,99 @@
+{
+  "carousel_id": "2026-11-achados-responde-primeiro",
+  "cliente": "aidealab",
+  "data_criacao": "2026-11-30",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "SAIU HOJE",
+  "tema": "SEM COMISSÃO. SEM CAIXA. quem responde primeiro vende.",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T3-T2c-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "SEM COMISSÃO. SEM CAIXA. quem responde primeiro vende.",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "A META NÃO CUIDA DO PAGAMENTO nem da entrega.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "ANTES DE ANUNCIAR Foto clara do produto Preço e local no texto Resposta pronta no WhatsApp Pagamento e entrega combinados",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "QUEM RESPONDE PRIMEIRO VENDE com preço, local e prazo prontos.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "A RESPOSTA TEM 4 PARTES Oi com o nome do cliente Preço e condição Local ou prazo de entrega Pergunta para fechar",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "A IA RASCUNHA, VOCÊ CONFERE preço e prazo são seus.",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER AS RESPOSTAS? Comenta ATENDIMENTO a aidealab te responde",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "Achados, o app da Meta, não cobra comissão. Quem responde primeiro vende.\n\nA Meta lançou o Achados no Brasil em 17/11, segundo o WsCom: app gratuito que reúne anúncios do Marketplace, de grupos do Facebook e do Instagram, com conversa pelo WhatsApp. A Meta diz que não cobra comissão e não cuida do pagamento nem da entrega.\n\nAntes de anunciar: foto clara, preço e local no texto, resposta pronta no WhatsApp e pagamento e entrega combinados. A IA pode rascunhar a resposta, mas preço e prazo você confere.\n\nFonte: WsCom, \"Meta lança o Achados no Brasil\" (17/11/2026).\n\nQual pergunta mais chega no seu WhatsApp? Quer as respostas prontas? Comenta ATENDIMENTO que a aidealab te manda no direct.\n\n#whatsappbusiness #pequenosnegocios #iaparanegocios #atendimentoaocliente #aidealab",
+  "hashtags": [
+    "#whatsappbusiness",
+    "#pequenosnegocios",
+    "#iaparanegocios",
+    "#atendimentoaocliente",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "wel",
+  "textura_foto": {},
+  "textura_slide": {
+    "cta": "cloth_letras",
+    "hook": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Vender no Achados e no WhatsApp: o que a Meta não faz por você",
+    "categoria": "ATENDIMENTO",
+    "marca": "aidealab",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 9,
+    "fonte_sha256": "a391c9e8d9f92b7f17f550000623b08e7908aa05158b2e181bf7a48a9239095d",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  },
+  "pilar": "tendência",
+  "fonte_tendencia": "https://wscom.com.br/economia/2026/11/17/meta-lanca-o-achados-no-brasil-aplicativo-gratuito-para-compra-e-venda-de-produtos-usados-sem-comissao/",
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}
