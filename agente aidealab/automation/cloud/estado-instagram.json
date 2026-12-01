@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "2026-11-30T11:36:28+00:00",
+  "atualizado_em": "2026-12-01T00:03:56+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | CRM | IA | Vídeos | Gestão de mídia\n📩 Consultoria Gratuita👇",
     "followers_count": 431,
     "follows_count": 229,
-    "media_count": 74,
+    "media_count": 75,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
   "conta_28d": {
-    "reach": 373,
+    "reach": 374,
     "profile_views": 38,
     "website_clicks": 0,
     "follows_and_unfollows": null,
@@ -18,19 +18,37 @@
   },
   "posts": [
     {
+      "data": "2026-11-30",
+      "tipo": "CAROUSEL_ALBUM",
+      "gancho": "O cenário faz a foto. Essas 3 saíram de prompts, sem sair de casa.",
+      "link": "https://www.instagram.com/p/DgXtMTBlA_m/",
+      "likes": 3,
+      "comments": 0,
+      "insights": {
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "views": 24,
+        "total_interactions": 3,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "score": 33.33
+    },
+    {
       "data": "2026-11-29",
       "tipo": "REELS",
       "gancho": "Às vezes um site muda tudo com quase nada.",
       "link": "https://www.instagram.com/reel/DgU6qoQBIXm/",
-      "likes": 0,
+      "likes": 2,
       "comments": 0,
       "insights": {
-        "reach": 8,
+        "reach": 16,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 2
       },
-      "score": 0.0
+      "score": 12.5
     },
     {
       "data": "2026-11-28",
@@ -76,7 +94,7 @@
         "reach": 17,
         "saved": 0,
         "shares": 0,
-        "views": 36,
+        "views": 37,
         "total_interactions": 6,
         "follows": 0,
         "profile_visits": 0
@@ -109,7 +127,7 @@
         "reach": 24,
         "saved": 0,
         "shares": 0,
-        "views": 54,
+        "views": 55,
         "total_interactions": 6,
         "follows": 0,
         "profile_visits": 0
@@ -289,12 +307,12 @@
       "likes": 3,
       "comments": 2,
       "insights": {
-        "reach": 32,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6
       },
-      "score": 21.88
+      "score": 21.21
     },
     {
       "data": "2026-11-12",
@@ -679,24 +697,6 @@
         "profile_visits": 0
       },
       "score": 42.86
-    },
-    {
-      "data": "2026-10-21",
-      "tipo": "CAROUSEL_ALBUM",
-      "gancho": "Seu WhatsApp virou caos. O cliente manda oi e o pedido some no meio da conversa.",
-      "link": "https://www.instagram.com/p/Dew2Z8NG6NR/",
-      "likes": 6,
-      "comments": 0,
-      "insights": {
-        "reach": 31,
-        "saved": 0,
-        "shares": 1,
-        "views": 60,
-        "total_interactions": 7,
-        "follows": 0,
-        "profile_visits": 0
-      },
-      "score": 29.03
     }
   ],
   "top5": [
@@ -706,13 +706,6 @@
       "gancho": "Antes de entrar, o cliente procura no Google. E o que ele encontra? Foto antiga, horário errado, avaliação sem resposta.",
       "score": 37.5,
       "alcance": 32
-    },
-    {
-      "data": "2026-10-21",
-      "tipo": "CAROUSEL_ALBUM",
-      "gancho": "Seu WhatsApp virou caos. O cliente manda oi e o pedido some no meio da conversa.",
-      "score": 29.03,
-      "alcance": 31
     },
     {
       "data": "2026-11-08",
@@ -733,6 +726,13 @@
       "tipo": "CAROUSEL_ALBUM",
       "gancho": "O cliente pediu orçamento, sumiu, e ninguém voltou a falar com ele. Quase sempre não foi desinteresse: foi falta de lembrete.",
       "score": 24.24,
+      "alcance": 33
+    },
+    {
+      "data": "2026-11-13",
+      "tipo": "REELS",
+      "gancho": "Um carro pegou fogo e o copo da Stanley sobrou inteiro, ainda com gelo.",
+      "score": 21.21,
       "alcance": 33
     }
   ],
