@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-prazo-natal-resposta-pronta",
+ "meta": {
+  "serie": "IA NO BALCÃO",
+  "data": "2026/12",
+  "personagem": "luizota",
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "E O PRAZO",
+    "DE NATAL?"
+   ],
+   "emocao": {
+    "texto": "sua resposta está [pronta]?",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "recorte": "capa_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      511,
+      625,
+      863,
+      977
+     ]
+    ],
+    "cabeca": [
+     525,
+     552,
+     830,
+     761
+    ],
+    "caixa": [
+     153,
+     560,
+     1018,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 290,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "SEM RESPOSTA,",
+    "O CLIENTE {SOME}"
+   ],
+   "emocao": {
+    "texto": "e a loja do lado responde.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "recorte": "slide2_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     72,
+     391,
+     998,
+     565
+    ],
+    "caixa": [
+     107,
+     398,
+     964,
+     1130
+    ]
+   },
+   "bloco": {
+    "y": 170,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "4 RESPOSTAS",
+    "{PRONTAS}"
+   ],
+   "lista": [
+    "Prazo de entrega",
+    "Frete",
+    "Troca",
+    "Horário de Natal"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "PRAZO {REAL},",
+    "NÃO O BONITO"
+   ],
+   "emocao": {
+    "texto": "prometeu, tem que cumprir.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "COMO",
+    "{MONTAR}"
+   ],
+   "lista": [
+    "Abra Respostas rápidas no WhatsApp Business",
+    "Crie o atalho /prazo",
+    "Escreva o prazo da sua região",
+    "Troque o nome antes de enviar"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "A IA RASCUNHA,",
+    "VOCÊ {CONFERE}"
+   ],
+   "emocao": {
+    "texto": "prazo e frete são seus.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER AS",
+    "{RESPOSTAS}?"
+   ],
+   "cta": {
+    "acao": "Comenta ATENDIMENTO",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [
+     [
+      360,
+      250,
+      640,
+      590
+     ]
+    ],
+    "cabeca": [
+     350,
+     141,
+     674,
+     600
+    ],
+    "caixa": [
+     100,
+     141,
+     860,
+     1440
+    ],
+    "cabeca_manual": true
+   },
+   "bloco": {
+    "y": 730,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "cta_recorte.png",
+   "texto_frente": true
+  }
+ ]
+}

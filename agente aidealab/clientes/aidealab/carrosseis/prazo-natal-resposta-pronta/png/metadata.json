@@ -1,0 +1,99 @@
+{
+ "carousel_id": "2026-12-prazo-natal-resposta-pronta",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-01",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "IA NO BALCÃO",
+ "tema": "E O PRAZO DE NATAL? sua resposta está pronta?",
+ "familia_cor": "navy-ciano",
+ "template": "T1-T2-T3-T2-T3-T2c-T4",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "E O PRAZO DE NATAL? sua resposta está pronta?",
+   "video": "slide-01.mp4"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensao",
+   "texto": "SEM RESPOSTA, O CLIENTE SOME e a loja do lado responde.",
+   "video": "slide-02.mp4"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "desenvolvimento",
+   "texto": "4 RESPOSTAS PRONTAS Prazo de entrega Frete Troca Horário de Natal",
+   "video": "slide-03.mp4"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "desenvolvimento",
+   "texto": "PRAZO REAL, NÃO O BONITO prometeu, tem que cumprir.",
+   "video": "slide-04.mp4"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "desenvolvimento",
+   "texto": "COMO MONTAR Abra Respostas rápidas no WhatsApp Business Crie o atalho /prazo Escreva o prazo da sua região Troque o nome antes de enviar",
+   "video": "slide-05.mp4"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "desenvolvimento",
+   "texto": "A IA RASCUNHA, VOCÊ CONFERE prazo e frete são seus.",
+   "video": "slide-06.mp4"
+  },
+  {
+   "ordem": 7,
+   "arquivo": "slide-07.png",
+   "papel": "cta",
+   "texto": "QUER AS RESPOSTAS? Comenta ATENDIMENTO a aidealab te responde",
+   "video": "slide-07.mp4"
+  }
+ ],
+ "legenda": "Cliente pergunta o prazo de Natal. Sua resposta está pronta?\n\nNo fim de ano a pergunta chega mais: quando entrega, quanto é o frete, posso trocar, até que horas vocês atendem. Quem demora para responder perde a venda para quem respondeu na hora.\n\nO WhatsApp Business tem Respostas rápidas: você grava a mensagem uma vez e chama com um atalho, como /prazo. Monte quatro: prazo, frete, troca e horário de Natal. A IA pode rascunhar o texto, mas prazo e frete você confere antes de enviar. Prometeu, tem que cumprir.\n\nFonte: Central de Ajuda do WhatsApp Business (respostas rápidas) e Código de Defesa do Consumidor (oferta e informação ao cliente).\n\nQual pergunta mais chega no seu WhatsApp no Natal? Quer as respostas prontas? Comenta ATENDIMENTO que a aidealab te manda no direct.\n\n#whatsappbusiness #pequenosnegocios #atendimentoaocliente #iaparanegocios #aidealab",
+ "hashtags": [
+  "#whatsappbusiness",
+  "#pequenosnegocios",
+  "#atendimentoaocliente",
+  "#iaparanegocios",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "personagem": "luizota",
+ "textura_foto": {},
+ "textura_slide": {
+  "cta": "cloth_letras",
+  "hook": "cloth_letras"
+ },
+ "material_pdf": {
+  "arquivo": "guia.pdf",
+  "titulo": "Respostas prontas de Natal para o WhatsApp Business",
+  "categoria": "ATENDIMENTO",
+  "marca": "aidealab",
+  "template": "aidealab-azul-laranja-v1",
+  "paginas": 9,
+  "fonte_sha256": "e3d052e8c59667f1b68088fbf10eaaf6221d941e439aedd907422dd137962794",
+  "status": "rascunho",
+  "revisao_visual": "pendente"
+ },
+ "formato_motion": {
+  "fps": 30,
+  "segundos_por_slide": 6,
+  "motor": "hyperframes@0.8.181"
+ },
+ "pilar": "educacional",
+ "fonte_tendencia": "https://eupresa.ia.br/blog/natal-2026-vendas-ia-whatsapp/"
+}

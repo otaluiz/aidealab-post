@@ -1,0 +1,99 @@
+{
+ "titulo": "Respostas prontas de Natal para o WhatsApp Business",
+ "subtitulo": "Prazo, frete, troca e horário: como montar, revisar e usar quatro respostas rápidas sem prometer o que a loja não cumpre.",
+ "categoria": "ATENDIMENTO",
+ "como_usar": "Monte as quatro respostas, preencha com os dados reais da sua loja e revise antes da temporada de Natal.",
+ "paginas": [
+  {
+   "titulo": "Por que deixar a resposta pronta",
+   "texto": "No fim de ano, a mesma pergunta chega muitas vezes: quando entrega, quanto é o frete, posso trocar, até que horas vocês atendem. Cada mensagem digitada do zero custa tempo e aumenta o risco de erro de prazo.\n\nUma resposta pronta fica gravada uma vez e é usada quantas vezes precisar. O ganho está na velocidade e na consistência, não em automatizar a conversa inteira.",
+   "itens": [
+    "Prazo de entrega",
+    "Frete",
+    "Troca",
+    "Horário de atendimento no Natal"
+   ],
+   "dica": "Quem responde primeiro costuma levar a conversa adiante. Mesmo assim, leia cada mensagem antes de enviar."
+  },
+  {
+   "titulo": "Como criar uma resposta rápida",
+   "texto": "No WhatsApp Business, as Respostas rápidas ficam nas ferramentas do aplicativo. Cada uma tem um atalho que você digita com a barra para chamar a mensagem na conversa. O caminho exato muda conforme o aparelho; confira na Central de Ajuda.",
+   "itens": [
+    "Abra o WhatsApp Business e vá em Ferramentas para o negócio",
+    "Escolha Respostas rápidas e crie uma nova",
+    "Escreva a mensagem e defina o atalho, por exemplo /prazo",
+    "Na conversa, digite a barra, escolha a resposta, ajuste o nome e envie"
+   ],
+   "recursos": [
+    {
+     "nome": "Central de Ajuda do WhatsApp Business",
+     "url": "https://faq.whatsapp.com/1791149784551042/?cms_platform=android&locale=pt_BR",
+     "descricao": "Passo a passo oficial de respostas rápidas e atalhos."
+    }
+   ],
+   "dica": "O aplicativo limita a quantidade de respostas rápidas. Guarde só as que você realmente usa."
+  },
+  {
+   "titulo": "Modelos de texto para adaptar",
+   "texto": "Use os modelos como ponto de partida. Os trechos entre colchetes devem ser preenchidos com a sua realidade antes de gravar. Não grave um prazo que você não consegue garantir.",
+   "itens": [
+    "/prazo: Oi, [nome]! Para [cidade/região], o prazo estimado é de [prazo]. Pedidos confirmados até [data limite] chegam antes do Natal.",
+    "/frete: O frete para [região] é [valor ou regra]. Posso calcular com o seu CEP?",
+    "/troca: Você pode trocar em até [prazo] com o produto sem uso. Me conta o que aconteceu que eu resolvo.",
+    "/horario: No Natal atendemos [dias e horários]. Mensagens fora desse horário respondemos assim que abrirmos."
+   ],
+   "dica": "Troque os colchetes por dados reais e releia a mensagem como se fosse o cliente."
+  },
+  {
+   "titulo": "Prazo real, não o mais bonito",
+   "texto": "O prazo que você informa faz parte da oferta. O Código de Defesa do Consumidor trata a informação e a oferta como parte do contrato: o que foi anunciado ou informado obriga o fornecedor (arts. 30 e 35) e a informação deve ser clara (art. 31).\n\nNa compra feita fora da loja física, como por WhatsApp e site, o consumidor tem direito de desistir em 7 dias (art. 49). Combine isso na resposta de troca. Este guia não substitui orientação jurídica.",
+   "itens": [
+    "Some ao prazo de produção o prazo de envio",
+    "Deixe uma margem para o pico de Natal",
+    "Informe a data limite de pedido",
+    "Avise o cliente cedo se algo atrasar"
+   ],
+   "recursos": [
+    {
+     "nome": "Código de Defesa do Consumidor (Planalto)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+     "descricao": "Texto da lei, arts. 30, 31, 35 e 49."
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a IA entra",
+   "texto": "A IA pode ajudar a escrever o rascunho com o tom da sua loja. A decisão sobre prazo, valor de frete e regra de troca continua sendo sua. Nunca grave uma resposta de IA sem conferir os dados.",
+   "itens": [
+    "Peça à IA um rascunho curto, educado e direto",
+    "Informe você mesmo o prazo, o frete e as regras",
+    "Leia, corte o que for exagero e grave como resposta rápida",
+    "Revise as respostas se o prazo ou o frete mudar"
+   ],
+   "dica": "Não coloque dados pessoais de clientes em ferramentas de IA."
+  },
+  {
+   "titulo": "Checklist antes do pico de Natal",
+   "texto": "Faça esta revisão uma vez e repita quando algo mudar.",
+   "itens": [
+    "Quatro respostas criadas e testadas na sua própria conversa",
+    "Prazo e frete conferidos com a transportadora",
+    "Data limite de pedidos de Natal definida",
+    "Horário de Natal informado no perfil e na resposta",
+    "Mensagem de ausência ligada fora do horário",
+    "Quem responde sabe quando chamar o dono"
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Central de Ajuda do WhatsApp Business: respostas rápidas",
+   "url": "https://faq.whatsapp.com/1791149784551042/?cms_platform=android&locale=pt_BR"
+  },
+  {
+   "titulo": "Planalto: Lei 8.078/1990, Código de Defesa do Consumidor",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+  }
+ ],
+ "nota_fontes": "Confira a interface do aplicativo e a legislação vigente antes de distribuir. Conteúdo informativo, não orientação jurídica."
+}
