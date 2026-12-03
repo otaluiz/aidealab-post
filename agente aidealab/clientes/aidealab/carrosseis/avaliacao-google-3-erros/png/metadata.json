@@ -1,0 +1,100 @@
+{
+  "carousel_id": "avaliacao-google-3-erros",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-03",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "PRESENÇA",
+  "tema": "PEDIR AVALIAÇÃO TEM 3 ERROS que o google barra.",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T3-T2c-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "PEDIR AVALIAÇÃO TEM 3 ERROS que o google barra.",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "DESCONTO POR ESTRELA? o google proíbe.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "OS 3 ERROS DE QUEM PEDE Dar desconto ou brinde em troca Pedir só a quem elogiou Oferecer algo para tirar nota ruim",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "PEDIR PRA TODOS É PERMITIDO link ou QR code no balcão.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "O JEITO CERTO DE PEDIR Mesmo pedido para todo cliente Link do seu Perfil da Empresa Agradeça sem dar nada em troca Responda também a nota ruim",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "NOTA RUIM? RESPONDA com calma, sem expor ninguém.",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "SEU PERFIL ESTÁ EM DIA? Comenta PRESENCA que a aidealab revisa com você",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "Desconto em troca de estrela parece esperteza, mas o Google trata como engajamento falso.\n\nSegundo a ajuda do Google, é proibido oferecer desconto ou brinde por avaliação e pedir só a quem elogiou. O jeito aceito é mandar o mesmo pedido, com o link do Perfil da Empresa ou um QR code, para todo cliente. E responder cada nota com calma, até a ruim. Você confere e envia.\n\nHoje você pede avaliação para todo cliente ou só para os que gostaram?\n\nComenta PRESENCA que a aidealab revisa seu perfil com você.\n\nFontes: Google (Ajuda do Perfil da Empresa e Política de conteúdo do Maps).\n\n#googlemeunegocio #avaliacoes #pequenosnegocios #marketinglocal #aidealab",
+  "hashtags": [
+    "#googlemeunegocio",
+    "#avaliacoes",
+    "#pequenosnegocios",
+    "#marketinglocal",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "",
+  "textura_foto": {
+    "hook": "halftone"
+  },
+  "textura_slide": {
+    "cta": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "titulo": "Como pedir avaliação no Google sem quebrar a política",
+    "categoria": "PRESENCA",
+    "marca": "aidealab",
+    "template": "aidealab-azul-laranja-v1",
+    "paginas": 11,
+    "fonte_sha256": "57bd291b4a428cc31de48c611317758da0cf5d8a84c25b571110fe8c37b59125",
+    "status": "rascunho",
+    "revisao_visual": "pendente"
+  },
+  "pilar": "educacional",
+  "fonte_tendencia": null,
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}

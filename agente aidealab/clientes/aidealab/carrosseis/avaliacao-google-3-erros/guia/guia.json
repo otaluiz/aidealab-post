@@ -1,0 +1,144 @@
+{
+ "titulo": "Como pedir avaliação no Google sem quebrar a política",
+ "subtitulo": "O que o Google proíbe, o que ele recomenda e um roteiro simples para pedir a todo cliente e responder cada nota.",
+ "categoria": "PRESENCA",
+ "como_usar": "Leia as regras, copie o roteiro, adapte as mensagens ao seu negócio e combine com a equipe quem pede e quem responde.",
+ "paginas": [
+  {
+   "titulo": "Por que a nota importa no balcão",
+   "texto": "Antes de entrar na loja ou chamar no WhatsApp, o cliente costuma procurar o negócio no Google. Nota, quantidade de avaliações e respostas do dono fazem parte dessa primeira impressão.\n\nPor isso a tentação de dar um empurrão existe: oferecer desconto, pedir só a quem elogiou, tentar tirar a nota ruim. Este guia mostra por que esses atalhos são o caminho errado e como pedir de um jeito que o Google aceita.",
+   "itens": [
+    "Pedir avaliação é permitido e recomendado",
+    "Incentivo em troca de nota é proibido",
+    "Pedir só a quem elogiou também é proibido",
+    "Responder bem vale mais que apagar a nota"
+   ],
+   "dica": "Este material é informativo. Confira sempre a política vigente do Google antes de agir."
+  },
+  {
+   "titulo": "Erro 1: desconto ou brinde em troca da nota",
+   "texto": "A página de ajuda do Perfil da Empresa classifica como engajamento falso oferecer produtos ou serviços grátis ou com desconto em troca de avaliações. O mesmo vale para oferecer algo em troca de mudar ou remover uma avaliação negativa.\n\nNa prática: o cartão \"avalie e ganhe 10%\", o sorteio entre quem avaliou e o brinde pós-venda condicionado à estrela estão fora da regra.",
+   "itens": [
+    "Não condicione desconto, brinde ou sorteio à avaliação",
+    "Não ofereça nada para o cliente mudar a nota",
+    "Agradeça de graça: um obrigado sincero não é incentivo"
+   ],
+   "recursos": [
+    {
+     "nome": "Ajuda do Google: ler e responder avaliações",
+     "url": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+     "descricao": "Regras sobre pedir avaliações, incentivos e respostas."
+    }
+   ]
+  },
+  {
+   "titulo": "Erro 2: pedir só a quem elogiou",
+   "texto": "A política de conteúdo do Google Maps proíbe desencorajar avaliações negativas e pedir avaliações positivas aos clientes de forma seletiva.\n\nIsso inclui o filtro informal: perguntar primeiro \"gostou?\" e só mandar o link para quem respondeu que sim. A regra mais segura é simples: o mesmo pedido, com o mesmo link, para todo cliente atendido.",
+   "itens": [
+    "Mande o mesmo pedido a todos, sem triagem por humor",
+    "Não esconda o link de quem reclamou",
+    "Se o cliente reclamou, resolva primeiro e peça depois, como a todos"
+   ],
+   "recursos": [
+    {
+     "nome": "Política de conteúdo do Maps: conteúdo proibido e restrito",
+     "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+     "descricao": "Seção sobre manipulação de classificações."
+    }
+   ]
+  },
+  {
+   "titulo": "Erro 3: tentar apagar ou comprar o silêncio da nota ruim",
+   "texto": "Nota ruim incomoda, mas o Google diz que uma mistura de avaliações positivas e negativas costuma parecer mais confiável. Oferecer algo para que o cliente retire a nota entra na mesma regra de incentivo.\n\nO caminho permitido é responder em público e continuar a conversa em particular. Se a avaliação violar as políticas de conteúdo do Google, a empresa pode denunciá-la.",
+   "itens": [
+    "Responda com calma e sem expor dados do cliente",
+    "Peça para continuar a conversa em particular",
+    "Denuncie só o que viola a política, não o que apenas dói"
+   ]
+  },
+  {
+   "titulo": "O que acontece se você quebrar a regra",
+   "texto": "O Google pode restringir o Perfil e remover as avaliações que violam a política. Entre as restrições descritas na ajuda estão: o perfil deixar de receber novas avaliações por um período, a publicação de avaliações ficar suspensa e a exibição de um aviso aos consumidores de que avaliações falsas foram removidas.\n\nAntes de aplicar a restrição, o Google notifica o proprietário, e a empresa pode contestar enviando o perfil para nova análise.",
+   "itens": [
+    "Perfil sem receber novas notas por um tempo",
+    "Avaliações suspensas",
+    "Aviso público de avaliações removidas"
+   ],
+   "dica": "Um aviso desses no perfil custa mais confiança do que qualquer nota ruim.",
+   "recursos": [
+    {
+     "nome": "Restrições no Perfil da Empresa por violações da política",
+     "url": "https://support.google.com/business/answer/14114287?hl=pt-BR",
+     "descricao": "Tipos de restrição e como contestar."
+    }
+   ]
+  },
+  {
+   "titulo": "O jeito certo de pedir, em 4 passos",
+   "texto": "O Google sugere lembrar os clientes de avaliar e oferecer um link ou QR code. Você pode montar esse fluxo em uma tarde.",
+   "itens": [
+    "Copie o link de avaliação no seu Perfil da Empresa",
+    "Salve a mensagem como resposta rápida no WhatsApp Business",
+    "Imprima o QR code e deixe no balcão ou na embalagem",
+    "Envie para todo cliente atendido, no dia seguinte à compra ou ao serviço"
+   ],
+   "codigo": "Oi, [nome]! Obrigado por escolher a [negócio].\nSe puder, conta como foi sua experiência neste link: [link]\nLeva menos de um minuto e ajuda outros clientes a nos conhecer.",
+   "dica": "Cliente precisa de Conta Google para avaliar. Não insista: um lembrete basta."
+  },
+  {
+   "titulo": "Como responder cada tipo de avaliação",
+   "texto": "Responder é parte do pedido: mostra a quem pesquisa que há alguém do outro lado. A orientação do Google é ser gentil e profissional, manter respostas curtas e assinar com seu nome. Nas negativas, investigar o caso, ser honesto sobre erros, pedir desculpas se necessário e responder em tempo hábil.",
+   "itens": [
+    "Positiva: agradeça em uma frase e cite algo específico",
+    "Neutra: agradeça e pergunte o que melhoraria a experiência",
+    "Negativa: reconheça, peça desculpas se couber e chame para o privado",
+    "Nunca exponha dados do cliente nem discuta em público"
+   ],
+   "codigo": "Oi, [nome]. Sentimos muito pelo que aconteceu. Queremos entender melhor e resolver: pode nos chamar em [canal]? — [seu nome], [negócio]"
+  },
+  {
+   "titulo": "Checklist da semana e fontes",
+   "texto": "Use esta lista como rotina curta: dez minutos por semana bastam para um perfil vivo.",
+   "itens": [
+    "Link e QR code de avaliação prontos",
+    "Mensagem salva como resposta rápida",
+    "Todo cliente recebe o mesmo pedido",
+    "Nenhum desconto ligado à nota",
+    "Todas as avaliações respondidas em até alguns dias",
+    "Equipe sabe o que não fazer"
+   ],
+   "recursos": [
+    {
+     "nome": "Ajuda do Google: ler e responder avaliações",
+     "url": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+     "descricao": "Consultado em 03/12/2026."
+    },
+    {
+     "nome": "Política de conteúdo do Maps",
+     "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR",
+     "descricao": "Consultado em 03/12/2026."
+    },
+    {
+     "nome": "Restrições no Perfil da Empresa",
+     "url": "https://support.google.com/business/answer/14114287?hl=pt-BR",
+     "descricao": "Consultado em 03/12/2026."
+    }
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "titulo": "Ajuda do Perfil da Empresa: ler e responder avaliações",
+   "url": "https://support.google.com/business/answer/3474122?hl=pt-BR"
+  },
+  {
+   "titulo": "Política de conteúdo de contribuições do Maps: conteúdo proibido e restrito",
+   "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=pt-BR"
+  },
+  {
+   "titulo": "Restrições no Perfil da Empresa por violações da política",
+   "url": "https://support.google.com/business/answer/14114287?hl=pt-BR"
+  }
+ ],
+ "nota_fontes": "Baseado nas páginas oficiais de ajuda do Google consultadas em 03/12/2026. Políticas mudam: confira antes de agir. Conteúdo informativo."
+}

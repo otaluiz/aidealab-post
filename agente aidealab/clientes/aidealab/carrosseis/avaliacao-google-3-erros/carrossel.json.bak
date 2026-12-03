@@ -1,0 +1,13 @@
+{
+ "id": "avaliacao-google-3-erros",
+ "meta": {"serie": "PRESENÇA", "data": "2026/12", "personagem": "", "guia": {"fonte": "guia/guia.json"}},
+ "slides": [
+  {"template": "T1", "display": ["PEDIR AVALIAÇÃO", "TEM 3 ERROS"], "emocao": {"texto": "que o google [barra].", "posicao": "depois"}, "imagem": "capa_orig.png"},
+  {"template": "T2", "display": ["DESCONTO POR", "ESTRELA?"], "emocao": {"texto": "o google [proíbe].", "posicao": "depois"}, "imagem": "slide2_orig.png"},
+  {"template": "T3", "display": ["OS 3 {ERROS}", "DE QUEM PEDE"], "lista": ["Dar desconto ou brinde em troca", "Pedir só a quem elogiou", "Oferecer algo para tirar nota ruim"]},
+  {"template": "T2", "display": ["PEDIR PRA TODOS", "É PERMITIDO"], "emocao": {"texto": "link ou [QR code] no balcão.", "posicao": "depois"}},
+  {"template": "T3", "display": ["O JEITO {CERTO}", "DE PEDIR"], "lista": ["Mesmo pedido para todo cliente", "Link do seu Perfil da Empresa", "Agradeça sem dar nada em troca", "Responda também a nota ruim"], "textura": "led"},
+  {"template": "T2c", "display": ["NOTA RUIM?", "RESPONDA"], "emocao": {"texto": "com {calma}, sem expor ninguém.", "posicao": "depois"}, "textura": "led"},
+  {"template": "T4", "display": ["SEU PERFIL", "ESTÁ EM DIA?"], "cta": {"acao": "Comenta PRESENCA", "texto": "que a aidealab revisa com você"}, "imagem": "cta_orig.png"}
+ ]
+}
