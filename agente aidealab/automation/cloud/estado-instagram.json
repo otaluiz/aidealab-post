@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T11:57:46+00:00",
+  "atualizado_em": "2026-12-03T12:47:21+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | CRM | IA | Vídeos | Gestão de mídia\n📩 Consultoria Gratuita👇",
@@ -22,15 +22,15 @@
       "tipo": "REELS",
       "gancho": "Faz mais de cem anos que o cinema engana o seu cérebro com uma tesoura.",
       "link": "https://www.instagram.com/reel/DgfD4atpMRD/",
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "insights": {
-        "reach": 0,
+        "reach": 1,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0
+        "total_interactions": 1
       },
-      "score": null
+      "score": 100.0
     },
     {
       "data": "2026-12-02",
