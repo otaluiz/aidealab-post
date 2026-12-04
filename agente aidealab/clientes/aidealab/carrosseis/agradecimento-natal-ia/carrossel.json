@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-agradecimento-natal-ia",
+ "meta": {
+  "serie": "IA NO BALCÃO",
+  "data": "2026/12",
+  "personagem": "wel",
+  "guia": {
+   "reutilizar": "../agente-nao-e-chatbot/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "AGRADECER",
+    "DÁ TRABALHO."
+   ],
+   "emocao": {
+    "texto": "a IA rascunha, [você] revisa.",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "recorte": "capa_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      428,
+      656,
+      707,
+      935
+     ]
+    ],
+    "cabeca": [
+     436,
+     550,
+     693,
+     759
+    ],
+    "caixa": [
+     114,
+     558,
+     898,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 290,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "TODO MUNDO",
+    "RECEBE A {MESMA}"
+   ],
+   "emocao": {
+    "texto": "e o cliente percebe.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led_led.png",
+   "sujeito": {
+    "rostos": [
+     [
+      0,
+      555,
+      881,
+      1440
+     ]
+    ],
+    "cabeca": [
+     189,
+     442,
+     763,
+     677
+    ],
+    "caixa": [
+     4,
+     451,
+     1068,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 560
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "DÊ À IA",
+    "{4 DADOS}"
+   ],
+   "lista": [
+    "Nome do cliente",
+    "O que ele comprou",
+    "Tom: simples, sem exagero",
+    "Um fecho curto"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "ELA RASCUNHA,",
+    "VOCÊ {REVISA}"
+   ],
+   "emocao": {
+    "texto": "nome, produto e prazo são seus.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "ANTES DE",
+    "{ENVIAR}"
+   ],
+   "lista": [
+    "O nome está certo?",
+    "Citou a compra certa?",
+    "Prometeu algo que não cumpre?",
+    "Soa como você?"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "SEM CARA",
+    "DE {ROBÔ}"
+   ],
+   "emocao": {
+    "texto": "troque uma frase pela sua.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O",
+    "{MODELO}?"
+   ],
+   "cta": {
+    "acao": "Comenta AUTOMACAO",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "recorte": "cta_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     269,
+     486,
+     491,
+     710
+    ],
+    "caixa": [
+     192,
+     495,
+     930,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 190,
+    "alinhar": "direita",
+    "largura": 936
+   }
+  }
+ ]
+}

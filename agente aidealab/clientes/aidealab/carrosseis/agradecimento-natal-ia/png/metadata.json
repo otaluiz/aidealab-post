@@ -1,0 +1,95 @@
+{
+  "carousel_id": "2026-12-agradecimento-natal-ia",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-04",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "IA NO BALCÃO",
+  "tema": "AGRADECER DÁ TRABALHO. a IA rascunha, você revisa.",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T3-T2c-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "AGRADECER DÁ TRABALHO. a IA rascunha, você revisa.",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "TODO MUNDO RECEBE A MESMA e o cliente percebe.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "DÊ À IA 4 DADOS Nome do cliente O que ele comprou Tom: simples, sem exagero Um fecho curto",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "ELA RASCUNHA, VOCÊ REVISA nome, produto e prazo são seus.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "ANTES DE ENVIAR O nome está certo? Citou a compra certa? Prometeu algo que não cumpre? Soa como você?",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "SEM CARA DE ROBÔ troque uma frase pela sua.",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER O MODELO? Comenta AUTOMACAO a aidealab te responde",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "Agradecer o cliente no Natal dá trabalho. A IA rascunha, você revisa.\n\nFim de ano é a hora de lembrar de quem comprou de você. Escrever uma mensagem para cada um toma tempo, e a versão copiada e colada para todo mundo o cliente percebe de longe.\n\nDê à IA quatro dados: o nome do cliente, o que ele comprou, o tom que você usa e um fecho curto. Ela entrega o rascunho em segundos. Antes de enviar, confira o nome, a compra citada e qualquer promessa de prazo ou desconto. Troque uma frase pela sua para soar como você.\n\nFonte: o WhatsApp Business já oferece IA para pequenas empresas no Brasil, com o dono assumindo a conversa quando quiser (Olhar Digital, fev/2026).\n\nQuer o modelo de mensagem pronto? Comenta AUTOMACAO que a aidealab te responde no direct.\n\n#iaparanegocios #whatsappbusiness #pequenosnegocios #automacao #aidealab",
+  "hashtags": [
+    "#iaparanegocios",
+    "#whatsappbusiness",
+    "#pequenosnegocios",
+    "#automacao",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "wel",
+  "textura_foto": {},
+  "textura_slide": {
+    "cta": "cloth_letras",
+    "hook": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "marca": "aidealab",
+    "status": "reutilizado",
+    "origem": "../agente-nao-e-chatbot/png/guia.pdf",
+    "fonte_sha256": "e69e7e5a52ae1867f112dd16692fbe4ced60a8f22ce3f65f4718b6832ce111d3"
+  },
+  "pilar": "educacional",
+  "fonte_tendencia": "https://olhardigital.com.br/2026/02/24/internet-e-redes-sociais/whatsapp-business-libera-ia-agentica-para-empresas-no-brasil/",
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}
