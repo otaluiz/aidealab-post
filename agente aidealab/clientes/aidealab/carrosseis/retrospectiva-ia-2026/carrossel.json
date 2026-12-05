@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-retrospectiva-ia-2026",
+ "meta": {
+  "serie": "RETROSPECTIVA",
+  "data": "2026/12",
+  "personagem": "luizota",
+  "guia": {
+   "reutilizar": "../agente-nao-e-chatbot/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "2026 COM IA:",
+    "4 LIÇÕES"
+   ],
+   "emocao": {
+    "texto": "de quem vende no [zap].",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "recorte": "capa_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      311,
+      700,
+      704,
+      1093
+     ]
+    ],
+    "cabeca": [
+     368,
+     610,
+     650,
+     805
+    ],
+    "caixa": [
+     187,
+     618,
+     864,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 300,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "A IA JÁ ATENDE",
+    "{SOZINHA}"
+   ],
+   "emocao": {
+    "texto": "e fala em nome da sua loja.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     331,
+     68,
+     717,
+     331
+    ],
+    "caixa": [
+     346,
+     78,
+     738,
+     1187
+    ]
+   },
+   "bloco": {
+    "y": 400,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "AS 4",
+    "{LIÇÕES}"
+   ],
+   "lista": [
+    "Robô rascunha, você confere",
+    "Catálogo e regras vêm primeiro",
+    "Resposta pronta ainda vale",
+    "Conversa de cliente pede cuidado"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "O QUE A IA SABE",
+    "VEM DE {VOCÊ}"
+   ],
+   "emocao": {
+    "texto": "catálogo, site e conversas.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "ANTES DE",
+    "{LIGAR}"
+   ],
+   "lista": [
+    "Produtos cadastrados no catálogo",
+    "Troca e envio por escrito",
+    "Formas de pagamento definidas",
+    "Mensagens com a IA são coletadas"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "2027 É DE QUEM",
+    "{REVISA}"
+   ],
+   "emocao": {
+    "texto": "antes de enviar.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER A LISTA",
+    "PARA 2027?"
+   ],
+   "cta": {
+    "acao": "Comenta AUTOMACAO",
+    "texto": "a aidealab te manda"
+   },
+   "imagem": "cta_orig.png",
+   "recorte": "cta_recorte.png",
+   "sujeito": {
+    "rostos": [
+     [
+      400,
+      330,
+      800,
+      640
+     ]
+    ],
+    "cabeca": [
+     400,
+     300,
+     820,
+     660
+    ],
+    "caixa": [
+     0,
+     300,
+     860,
+     1440
+    ],
+    "cabeca_manual": true
+   },
+   "bloco": {
+    "y": 720,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "texto_frente": true
+  }
+ ]
+}

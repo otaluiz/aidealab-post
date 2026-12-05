@@ -1,0 +1,95 @@
+{
+  "carousel_id": "2026-12-retrospectiva-ia-2026",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-05",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "RETROSPECTIVA",
+  "tema": "2026 COM IA: 4 LIÇÕES de quem vende no zap.",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T3-T2c-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "2026 COM IA: 4 LIÇÕES de quem vende no zap.",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "A IA JÁ ATENDE SOZINHA e fala em nome da sua loja.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "AS 4 LIÇÕES Robô rascunha, você confere Catálogo e regras vêm primeiro Resposta pronta ainda vale Conversa de cliente pede cuidado",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE A IA SABE VEM DE VOCÊ catálogo, site e conversas.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "ANTES DE LIGAR Produtos cadastrados no catálogo Troca e envio por escrito Formas de pagamento definidas Mensagens com a IA são coletadas",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "2027 É DE QUEM REVISA antes de enviar.",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER A LISTA PARA 2027? Comenta AUTOMACAO a aidealab te manda",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "2026 com IA: 4 lições de quem vende no WhatsApp.\n\nA IA já atende sozinha no WhatsApp Business: em fevereiro, a Meta liberou no Brasil a IA para empresas, que responde 24 horas e recomenda produtos do Catálogo. Mas ela só sabe o que você ensina: catálogo, site, conversas, política de troca e envio, formas de pagamento.\n\nAs 4 lições: a IA rascunha e você confere. Catálogo e regras vêm primeiro. Resposta pronta ainda vale. Conversa de cliente pede cuidado, porque a Meta coleta as mensagens das conversas com a IA ligada.\n\nFonte: Olhar Digital (24/02/2026), sobre o WhatsApp Business AI no Brasil.\n\nQual lição você ainda não aplicou no seu negócio? Quer a lista para 2027? Comenta AUTOMACAO que a aidealab te manda no direct.\n\n#iaparanegocios #pequenosnegocios #whatsappbusiness #automacao #aidealab",
+  "hashtags": [
+    "#iaparanegocios",
+    "#pequenosnegocios",
+    "#whatsappbusiness",
+    "#automacao",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "luizota",
+  "textura_foto": {},
+  "textura_slide": {
+    "cta": "cloth_letras",
+    "hook": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "marca": "aidealab",
+    "status": "reutilizado",
+    "origem": "../agente-nao-e-chatbot/png/guia.pdf",
+    "fonte_sha256": "e69e7e5a52ae1867f112dd16692fbe4ced60a8f22ce3f65f4718b6832ce111d3"
+  },
+  "pilar": "prova",
+  "fonte_tendencia": "https://olhardigital.com.br/2026/02/24/internet-e-redes-sociais/whatsapp-business-libera-ia-agentica-para-empresas-no-brasil/",
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}
