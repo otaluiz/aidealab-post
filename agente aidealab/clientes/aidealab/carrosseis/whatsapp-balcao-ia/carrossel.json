@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-whatsapp-balcao-ia",
+ "meta": {
+  "serie": "SAIU HOJE",
+  "data": "2026/12",
+  "guia": {
+   "reutilizar": "../achados-responde-primeiro/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "CLIENTE JÁ COMPRA",
+    "CONVERSANDO."
+   ],
+   "emocao": {
+    "texto": "você [responde] rápido?",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "recorte": "capa_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     218,
+     688,
+     877,
+     807
+    ],
+    "caixa": [
+     176,
+     693,
+     918,
+     1195
+    ]
+   },
+   "bloco": {
+    "y": 190,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "A VENDA COMEÇA",
+    "NA 1ª RESPOSTA."
+   ],
+   "emocao": {
+    "texto": "e a fila só [cresce].",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     174,
+     859,
+     291,
+     912
+    ],
+    "caixa": [
+     89,
+     861,
+     356,
+     1085
+    ]
+   },
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE {MUDOU}",
+    "ESSA SEMANA"
+   ],
+   "lista": [
+    "Meta lançou o Muse no Brasil",
+    "Agente de IA com 20 conectores",
+    "Magalu já está conectado",
+    "Cliente compara conversando"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "VOCÊ NÃO PRECISA",
+    "DA ESCALA DO MAGALU"
+   ],
+   "emocao": {
+    "texto": "só de uma {resposta} pronta.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "4 COISAS PARA",
+    "{ARRUMAR} HOJE"
+   ],
+   "lista": [
+    "Horário e endereço salvos",
+    "Catálogo com preço e foto",
+    "Prazo de entrega claro",
+    "Formas de pagamento"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "A IA RASCUNHA.",
+    "VOCÊ"
+   ],
+   "emocao": {
+    "texto": "{confere} e envia.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O GUIA DE",
+    "ATENDIMENTO?"
+   ],
+   "cta": {
+    "acao": "Comenta ATENDIMENTO",
+    "texto": "a aidealab te manda"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     435,
+     489,
+     861,
+     635
+    ],
+    "caixa": [
+     418,
+     495,
+     846,
+     1111
+    ]
+   },
+   "bloco": {
+    "y": 800,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  }
+ ]
+}
