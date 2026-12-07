@@ -79,5 +79,10 @@
   "fonte_sha256": "e3707da860d184a426a92fb95b24ba6ac9eba2b69575855494c85ffcc1c910cd"
  },
  "pilar": "tendência",
- "fonte_tendencia": "https://www.em.com.br/tecnologia/2026/06/7438034-google-lanca-ia-que-encontra-e-reserva-a-mesa-perfeita-para-voce.html"
+ "fonte_tendencia": "https://www.em.com.br/tecnologia/2026/06/7438034-google-lanca-ia-que-encontra-e-reserva-a-mesa-perfeita-para-voce.html",
+ "formato_motion": {
+  "fps": 30,
+  "segundos_por_slide": 6,
+  "motor": "hyperframes@0.8.181"
+ }
 }
