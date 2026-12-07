@@ -1,0 +1,83 @@
+{
+ "carousel_id": "2026-12-google-reserva-mesa",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-07",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "SAIU HOJE",
+ "tema": "O GOOGLE RESERVA POR ELE seu perfil está certo?",
+ "familia_cor": "navy-ciano",
+ "template": "T1-T2-T3-T2-T2c-T3-T4",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "O GOOGLE RESERVA POR ELE seu perfil está certo?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensao",
+   "texto": "O CLIENTE NEM LIGA reserva sem sair da busca."
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "desenvolvimento",
+   "texto": "CONFIRA 4 DADOS Horário, inclusive o de Natal Telefone que atende Endereço certo no mapa Fotos atuais do lugar"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "desenvolvimento",
+   "texto": "HORÁRIO ERRADO PERDE MESA o cliente não pergunta, escolhe outro."
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "desenvolvimento",
+   "texto": "NATAL TEM HORÁRIO ESPECIAL 24, 25 e 31 no perfil."
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "desenvolvimento",
+   "texto": "5 MINUTOS HOJE Abra o Perfil da Empresa Revise horário e telefone Troque uma foto antiga Responda a última avaliação"
+  },
+  {
+   "ordem": 7,
+   "arquivo": "slide-07.png",
+   "papel": "cta",
+   "texto": "QUER A LISTA? Comenta PRESENCA a aidealab te responde"
+  }
+ ],
+ "legenda": "O Google já reserva mesa pelo cliente. Seu perfil está certo?\n\nSegundo o Google (evento Google for Brasil, em 10/06), o Modo IA da Busca passou a reservar mesa em restaurantes parceiros, como Tagme e Get In, sem o cliente sair da página de resultados. Se o horário ou o telefone do seu perfil estão errados, o cliente escolhe outro lugar sem perguntar.\n\nConfira hoje: horário (inclusive o de Natal, 24, 25 e 31), telefone que atende, endereço no mapa e fotos atuais. Leva cinco minutos. Responda também a última avaliação.\n\nQuer a lista pronta? Comenta PRESENCA que a aidealab te responde no direct.\n\nFonte: https://www.em.com.br/tecnologia/2026/06/7438034-google-lanca-ia-que-encontra-e-reserva-a-mesa-perfeita-para-voce.html\n\n#googlemeunegocio #pequenosnegocios #presencadigital #iaparanegocios #aidealab",
+ "hashtags": [
+  "#googlemeunegocio",
+  "#pequenosnegocios",
+  "#presencadigital",
+  "#iaparanegocios",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "personagem": "wel",
+ "textura_foto": {},
+ "textura_slide": {
+  "cta": "cloth_letras",
+  "hook": "cloth_letras"
+ },
+ "material_pdf": {
+  "arquivo": "guia.pdf",
+  "marca": "aidealab",
+  "status": "reutilizado",
+  "origem": "../avaliacao-google-3-erros/png/guia.pdf",
+  "fonte_sha256": "e3707da860d184a426a92fb95b24ba6ac9eba2b69575855494c85ffcc1c910cd"
+ },
+ "pilar": "tendência",
+ "fonte_tendencia": "https://www.em.com.br/tecnologia/2026/06/7438034-google-lanca-ia-que-encontra-e-reserva-a-mesa-perfeita-para-voce.html"
+}
