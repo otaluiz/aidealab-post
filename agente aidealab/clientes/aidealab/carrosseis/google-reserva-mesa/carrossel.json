@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-google-reserva-mesa",
+ "meta": {
+  "serie": "SAIU HOJE",
+  "data": "2026/12",
+  "personagem": "wel",
+  "guia": {
+   "reutilizar": "../avaliacao-google-3-erros/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "O GOOGLE",
+    "RESERVA {POR ELE}"
+   ],
+   "emocao": {
+    "texto": "seu perfil está certo?",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "recorte": "capa_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      294,
+      411,
+      761,
+      856
+     ]
+    ],
+    "cabeca": [
+     344,
+     344,
+     700,
+     590
+    ],
+    "caixa": [
+     77,
+     354,
+     1079,
+     1386
+    ]
+   },
+   "bloco": {
+    "y": 185,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "O CLIENTE",
+    "NEM {LIGA}"
+   ],
+   "emocao": {
+    "texto": "reserva sem sair da busca.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     270,
+     111,
+     785,
+     211
+    ],
+    "caixa": [
+     263,
+     115,
+     1079,
+     535
+    ]
+   },
+   "bloco": {
+    "y": 500,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "CONFIRA",
+    "{4 DADOS}"
+   ],
+   "lista": [
+    "Horário, inclusive o de Natal",
+    "Telefone que atende",
+    "Endereço certo no mapa",
+    "Fotos atuais do lugar"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "HORÁRIO",
+    "ERRADO PERDE {MESA}"
+   ],
+   "emocao": {
+    "texto": "o cliente não pergunta, escolhe outro.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "NATAL TEM",
+    "{HORÁRIO} ESPECIAL"
+   ],
+   "emocao": {
+    "texto": "24, 25 e 31 no perfil.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "5 MINUTOS",
+    "{HOJE}"
+   ],
+   "lista": [
+    "Abra o Perfil da Empresa",
+    "Revise horário e telefone",
+    "Troque uma foto antiga",
+    "Responda a última avaliação"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER A",
+    "{LISTA}?"
+   ],
+   "cta": {
+    "acao": "Comenta PRESENCA",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "recorte": "cta_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     410,
+     377,
+     629,
+     648
+    ],
+    "caixa": [
+     270,
+     387,
+     815,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 170,
+    "alinhar": "centro",
+    "largura": 936,
+    "manual": true
+   }
+  }
+ ]
+}
