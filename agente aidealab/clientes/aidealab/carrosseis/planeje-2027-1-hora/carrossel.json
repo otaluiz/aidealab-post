@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-planeje-2027-1-hora",
+ "meta": {
+  "serie": "IA NO BALCÃO",
+  "data": "2026/12",
+  "personagem": "luizota",
+  "guia": {
+   "reutilizar": "../editar-story-15-minutos/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "PLANEJE 2027",
+    "EM {1 HORA}"
+   ],
+   "emocao": {
+    "texto": "com 3 perguntas pra IA.",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      331,
+      510,
+      710,
+      889
+     ]
+    ],
+    "cabeca": [
+     367,
+     449,
+     650,
+     677
+    ],
+    "caixa": [
+     209,
+     458,
+     886,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 170,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "capa_recorte.png"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "COMEÇAR O ANO",
+    "SEM {PLANO}"
+   ],
+   "emocao": {
+    "texto": "é repetir o improviso.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     260,
+     148,
+     823,
+     394
+    ],
+    "caixa": [
+     273,
+     158,
+     911,
+     1191
+    ]
+   },
+   "bloco": {
+    "y": 930,
+    "alinhar": "esquerda",
+    "largura": 936
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "AS 3",
+    "{PERGUNTAS}"
+   ],
+   "lista": [
+    "O que vendeu mais este ano?",
+    "O que cansou e deu pouco retorno?",
+    "O que vale repetir em 2027?"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "COLE SEUS",
+    "{NÚMEROS}"
+   ],
+   "emocao": {
+    "texto": "e peça um resumo.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "A IA ORGANIZA.",
+    "VOCÊ {DECIDE}"
+   ],
+   "emocao": {
+    "texto": "corte o que não for seu.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "1 HORA",
+    "{HOJE}"
+   ],
+   "lista": [
+    "10 min: junte vendas e avaliações",
+    "20 min: faça as 3 perguntas",
+    "20 min: corte e escolha 3 metas",
+    "10 min: ponha no calendário"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O",
+    "{ROTEIRO}?"
+   ],
+   "cta": {
+    "acao": "Comenta CONTEUDO",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      330,
+      560,
+      700,
+      885
+     ]
+    ],
+    "cabeca": [
+     299,
+     409,
+     719,
+     885
+    ],
+    "caixa": [
+     150,
+     420,
+     930,
+     1439
+    ]
+   },
+   "bloco": {
+    "y": 170,
+    "alinhar": "centro",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "cta_recorte.png"
+  }
+ ]
+}

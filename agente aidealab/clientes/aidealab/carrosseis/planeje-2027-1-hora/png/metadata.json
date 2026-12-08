@@ -1,0 +1,95 @@
+{
+  "carousel_id": "2026-12-planeje-2027-1-hora",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-08",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "IA NO BALCÃO",
+  "tema": "PLANEJE 2027 EM 1 HORA com 3 perguntas pra IA.",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T2c-T3-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "PLANEJE 2027 EM 1 HORA com 3 perguntas pra IA.",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "COMEÇAR O ANO SEM PLANO é repetir o improviso.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "AS 3 PERGUNTAS O que vendeu mais este ano? O que cansou e deu pouco retorno? O que vale repetir em 2027?",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "COLE SEUS NÚMEROS e peça um resumo.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "A IA ORGANIZA. VOCÊ DECIDE corte o que não for seu.",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "1 HORA HOJE 10 min: junte vendas e avaliações 20 min: faça as 3 perguntas 20 min: corte e escolha 3 metas 10 min: ponha no calendário",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER O ROTEIRO? Comenta CONTEUDO a aidealab te responde",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "Planejar 2027 leva uma hora, se você fizer três perguntas.\n\nCole seus números do ano na IA e pergunte: o que vendeu mais, o que cansou e deu pouco retorno, o que vale repetir. Ela organiza o resumo. Você confere os números e corta o que não for seu, porque a decisão é sua.\n\nSepare uma hora hoje: 10 minutos juntando vendas e avaliações, 20 para as perguntas, 20 para escolher 3 metas e 10 para pôr no calendário.\n\nQuer o roteiro pronto? Comenta CONTEUDO que a aidealab te responde no direct.\n\n#iaparanegocios #planejamento2027 #pequenosnegocios #marketinglocal #aidealab",
+  "hashtags": [
+    "#iaparanegocios",
+    "#planejamento2027",
+    "#pequenosnegocios",
+    "#marketinglocal",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "luizota",
+  "textura_foto": {},
+  "textura_slide": {
+    "cta": "cloth_letras",
+    "hook": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "marca": "aidealab",
+    "status": "reutilizado",
+    "origem": "../editar-story-15-minutos/png/guia.pdf",
+    "fonte_sha256": "9765217face2f0b96bd53867c84608b726c5a3b03d866d3349872f7f9971f49a"
+  },
+  "pilar": "educacional",
+  "fonte_tendencia": null,
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}
