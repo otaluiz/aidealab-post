@@ -145,8 +145,11 @@ ficava barulhento e a espinha competia com o card.
 Sem monumento, o recorte seria pixel idêntico à cena: **retira a camada
 também**, em vez de deixá-la inerte.
 
-**O personagem (@luizota / @wel) aparece só no hook OU só no CTA**, nunca no
-miolo — é uma das variações de abertura, não o padrão da série. Os slides de
+**Todo carrossel leva personagem no hook E no CTA, alternando @luizota e @wel**:
+um abre, o outro fecha (ex.: hook @luizota, CTA @wel), e o carrossel seguinte
+inverte (hook @wel, CTA @luizota). Nenhum outro personagem ou rosto, e nunca no
+miolo. Registre a dupla em `png/metadata.json` (`personagem: {"hook": "luizota",
+"cta": "wel"}`) para o próximo carrossel inverter. Os slides de
 explicação levam cena com figura anônima e pequena, que é o registro do banco
 `img-ref` e dos carrosséis aprovados.
 
@@ -293,11 +296,10 @@ quando o pedido for posts separados/alternados** (um post com um fundador,
 outro post depois com o outro) -- nunca quando os dois aparecem juntos na
 mesma peça.
 
-### Nem todo carrossel precisa de personagem
+### Todo carrossel tem personagem no hook e no CTA
 
-Um bloco de tres pode ter um carrossel inteiro **so de cena cinematografica**,
-sem rosto nenhum -- capa e CTA incluidos. Isso descansa o feed, sai mais barato
-e ainda amarra pelo color grading.
+Capa e CTA sempre com @luizota ou @wel, um em cada, alternando (ver regra acima).
+Cena cinematografica sem rosto fica so no miolo.
 
 ### Color grading: so no prompt, NUNCA no pos
 
@@ -331,7 +333,7 @@ se uma nao pertence a familia das outras, troque a imagem, nao a curva.
 - Quando o fundo vem do `bg-ref`, e o mesmo fundo em todos os slides.
 - Uma variacao de miolo por carrossel. Moldura e para FOTO -- gradiente dentro de
   moldura nao vale.
-- Caixa alta so na capa e no CTA. Personagem so na capa ou no CTA, nunca no miolo.
+- Caixa alta so na capa e no CTA. Personagem na capa e no CTA (um @luizota, outro @wel, alternando), nunca no miolo.
 
 ### Lettering: duas verificacoes obrigatorias
 
@@ -1254,7 +1256,7 @@ Os PNGs continuam na pasta: o `post-instagram` publica os vídeos e, se o Instag
 Carrossel antigo sem `carrossel.json` (só arte final) usa `motor/motion/motion.py`.
 
 Imagem de capa/CTA: `soul_2` **só** para @luizota/@wel e **sem nenhum objeto que carregue texto** (balão de
-chat, tela acesa, placa, cartaz, rótulo, estampa). Carrossel sem personagem usa o banco `img-ref`. Detalhes,
+chat, tela acesa, placa, cartaz, rótulo, estampa). Miolo usa o banco `img-ref`. Detalhes,
 efeitos e versões em `skills/criar-motion/SKILL.md`.
 
 ## Etapa 6 — Entrega

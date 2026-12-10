@@ -11,8 +11,9 @@ para-quem-e-a-aidealab, orcamento-em-5-minutos).
 | @luizota | `f752ac25-65a0-4930-a628-722af0508c5b` | `a young man with short dark textured hair` |
 | @wel | `68f715ee-167c-4c8f-92eb-16bbd177f7d3` | `a young man with dark curly hair and a beard` |
 
-Sempre `generate_image` com `model: soul_2`, `soul_id`, `aspect_ratio: 3:4`, `quality: 2k`. Alternar quem faz capa e
-CTA entre carrosséis (campo `personagem` do `png/metadata.json`).
+Sempre `generate_image` com `model: soul_2`, `soul_id`, `aspect_ratio: 3:4`, `quality: 2k`. Todo carrossel usa os dois:
+um na capa, o outro no CTA, e o carrossel seguinte inverte (campo `personagem` do `png/metadata.json`:
+`{"hook": "luizota", "cta": "wel"}`). Nenhum outro personagem.
 
 ## Regras de direção
 
