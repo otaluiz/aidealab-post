@@ -31,6 +31,15 @@
       return '<svg class="ic ic' + i + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">' + ICONES[k] + '</svg>';
     }).join('') + '</div>';
   }
+  var ACENTOS = '<div class="acentos">' +
+    '<svg class="a0" viewBox="0 0 100 100"><path d="M50 2l7 30 27-17-17 27 31 8-31 8 17 27-27-17-7 30-7-30-27 17 17-27-31-8 31-8-17-27 27 17z" fill="currentColor"/></svg>' +
+    '<svg class="a1" viewBox="0 0 200 120"><ellipse cx="100" cy="60" rx="94" ry="40" transform="rotate(-12 100 60)" fill="none" stroke="currentColor" stroke-width="3"/></svg>' +
+    '<svg class="a2" viewBox="0 0 100 100"><path d="M50 0C53 40 60 47 100 50 60 53 53 60 50 100 47 60 40 53 0 50 40 47 47 40 50 0z" fill="currentColor"/></svg>' +
+    '<svg class="a3" viewBox="0 0 160 160"><path d="M80 6l9 40 30-28-12 39 40-6-34 22 37 18-41 2 22 34-36-19 1 41-16-38-16 38 1-41-36 19 22-34-41-2 37-18-34-22 40 6-12-39 30 28z" fill="none" stroke="currentColor" stroke-width="3"/></svg>' +
+    '<svg class="a4" viewBox="0 0 220 60"><path d="M5 30c15-30 30 30 45 0s30 30 45 0 30 30 45 0 30 30 45 0" fill="none" stroke="currentColor" stroke-width="3"/></svg>' +
+    '<svg class="a5" viewBox="0 0 60 120"><path d="M38 0L4 68h22L16 120 56 44H32z" fill="currentColor"/></svg>' +
+    '<svg class="a6" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="currentColor"/></svg>' +
+    '</div>';
   function stickers(lst) {
     return '<div class="stickers">' + lst.map(function (f, i) { return '<img class="st s' + i + '" src="' + esc(f) + '" alt="">'; }).join('') + '</div>';
   }
@@ -87,6 +96,7 @@
       if ((s.lista || s.diagrama) && t !== 'T3') errors.push(p + 'lista/diagrama só no T3');
       if (s.cta && t !== 'T4') errors.push(p + 'cta só no T4');
       if (s.icones && (t !== 'T3' || !Array.isArray(s.icones) || s.icones.length > 4 || s.icones.some(function (k) { return !ICONES[k] && !/\.(png|webp|jpe?g)$/i.test(String(k)) && !/^file:/.test(String(k)); }))) errors.push(p + 'icones: só no T3, até 4, de ' + Object.keys(ICONES).join('/'));
+      if (s.colagem_estilo && (t !== 'T2c' || s.colagem_estilo !== 'zine')) errors.push(p + 'colagem_estilo: só "zine", no T2c');
       if (s.stickers && (t !== 'T2c' || !Array.isArray(s.stickers) || s.stickers.length > 6)) errors.push(p + 'stickers: só no T2c, até 6 PNGs recortados');
       if (s.colagem && (t !== 'T2c' || !Array.isArray(s.colagem) || s.colagem.length < 2 || s.colagem.length > 3)) errors.push(p + 'colagem: só no T2c, 2 ou 3 fotos');
       if (s.referencia && t !== 'T5') errors.push(p + 'referencia só no T5');
@@ -209,7 +219,7 @@
       var texP = s.imagem === undefined ? '<div class="tex-dobra"></div><div class="tex-ht"></div>' : '';
       return '<div class="vinheta"></div>' + texP + '<div class="content">' + texto(s) + corpo(s) + '</div>' + fT2 + recorteDiv(s);
     }
-    if (t === 'T2c') return '<div class="grade"></div><div class="margem"></div><div class="jogo">#</div><div class="vinheta"></div><div class="tex-dobra"></div>' + (s.colagem ? colagem(s.colagem) : '') + (s.stickers ? stickers(s.stickers) : '') + '<div class="content">' + texto(s) + corpo(s) + '</div>';
+    if (t === 'T2c') return '<div class="grade"></div><div class="margem"></div><div class="jogo">#</div><div class="vinheta"></div><div class="tex-dobra"></div>' + (s.colagem ? colagem(s.colagem) : '') + (s.stickers ? stickers(s.stickers) : '') + (s.colagem_estilo === 'zine' ? ACENTOS : '') + '<div class="content">' + texto(s) + corpo(s) + '</div>';
     if (t === 'T3') {
       var extra = '';
       if (s.lista) extra += '<ol class="bloco-lista">' + s.lista.slice(0, 4).map(function (it, i) { return '<li><span class="n">' + pad2(i + 1) + '</span><span>' + marcar(it) + '</span></li>'; }).join('') + '</ol>';
@@ -232,7 +242,7 @@
 
   function montarSlide(s, i, total, data) {
     var el = document.createElement('div');
-    el.className = 'slide ' + String(s.template).toLowerCase() + (s.template === 'T2' && s.imagem !== undefined ? ' com-foto' : '') + (s.template === 'T4' && s.imagem !== undefined ? ' com-foto' : '') + (s.recorte && ['T1', 'T1b', 'T2', 'T4'].indexOf(s.template) >= 0 ? ' camadas' : '') + (s.template === 'T4' && s.recorte && s.texto === 'topo' ? ' texto-topo' : '') + (s.bloco || s.sujeito ? ' lay' : '') + (s.recorte && (s.template === 'T1' || s.template === 'T2' || s.bloco || s.sujeito) ? ' cam2' : '') + (s.template === 'T1b' ? ' fundo-' + (s.fundo === 'papel' ? 'papel' : 'ink') : '') + (s.rodape === 'claro' ? ' rodape-claro' : '') + (s.texto_frente ? ' texto-frente' : '') + (s.colagem && s.template === 'T2c' ? ' com-colagem' : '');
+    el.className = 'slide ' + String(s.template).toLowerCase() + (s.template === 'T2' && s.imagem !== undefined ? ' com-foto' : '') + (s.template === 'T4' && s.imagem !== undefined ? ' com-foto' : '') + (s.recorte && ['T1', 'T1b', 'T2', 'T4'].indexOf(s.template) >= 0 ? ' camadas' : '') + (s.template === 'T4' && s.recorte && s.texto === 'topo' ? ' texto-topo' : '') + (s.bloco || s.sujeito ? ' lay' : '') + (s.recorte && (s.template === 'T1' || s.template === 'T2' || s.bloco || s.sujeito) ? ' cam2' : '') + (s.template === 'T1b' ? ' fundo-' + (s.fundo === 'papel' ? 'papel' : 'ink') : '') + (s.rodape === 'claro' ? ' rodape-claro' : '') + (s.texto_frente ? ' texto-frente' : '') + (s.colagem && s.template === 'T2c' ? ' com-colagem' : '') + (s.colagem_estilo === 'zine' && s.template === 'T2c' ? ' zine' : '');
     el.dataset.n = i + 1;
     var meta = data.meta || {}, tm = tema();
     // topo só com ano/mês; a posição no carrossel fica nas bolinhas do rodapé

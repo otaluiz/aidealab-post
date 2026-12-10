@@ -29,6 +29,7 @@ Linha de metadados (automática): `<nome_meta do tema>` · `<SERIE>` · `<AAAA/M
 | `corpo` | string, opcional | todos (em T1b vira o texto da pill) | até 2 linhas, Inter Tight 400 30u |
 | `lista` | até 4 strings | só T3 | numeradas `01`–`04` em mono na cor de apoio (`--apoio`) |
 | `icones` | até 4: nomes `busca estrela relogio camera mensagem mapa check loja` (contorno SVG) ou PNGs relativos ao JSON | só T3 | ícones grandes e translúcidos no fundo. PNG = recorte com fundo transparente (ex.: 3D holográfico) |
+| `colagem_estilo` | `"zine"` | só T2c | colagem estilo zine: stickers P&B em retícula (gerar com `python sticker_zine.py foto.png saida.png`) + acentos vetoriais azuis (estrelas, elipse, raio, onda, círculo) |
 | `stickers` | até 6 PNGs recortados (fundo transparente), relativos ao JSON | só T2c | adesivos estilo Y2K com borda branca, por cima da `colagem`, ou espalhados nos cantos quando não há colagem |
 | `colagem` | 2 ou 3 caminhos de foto, relativos ao JSON | só T2c | fotos em polaroide inclinadas na metade de baixo; o texto sobe para y 300 |
 | `diagrama` | `{tipo:"barra", partes:[{valor, rotulo, nota, destaque?}]}` | só T3 | barra única dividida por `valor` (%); a parte com `destaque:true` fica preenchida na cor quente (`--quente`) |
