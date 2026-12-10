@@ -24,7 +24,7 @@
    },
    "imagem": "capa_orig.png",
    "bloco": {
-    "y": 450,
+    "y": 280,
     "alinhar": "esquerda",
     "largura": 936,
     "manual": true
@@ -80,10 +80,10 @@
    ],
    "textura": "grain",
    "icones": [
-    "icones/busca.png",
-    "icones/camera.png",
-    "icones/estrela.png",
-    "icones/relogio.png"
+    "icones/cursor.png",
+    "icones/foguete.png",
+    "icones/raio.png",
+    "icones/smile.png"
    ]
   },
   {
@@ -109,11 +109,6 @@
     "posicao": "depois"
    },
    "imagem": null,
-   "colagem": [
-    "colagem1.png",
-    "colagem2.png",
-    "colagem3.png"
-   ],
    "stickers": [
     "stickers/celular.png",
     "stickers/globo.png",
@@ -135,10 +130,10 @@
    ],
    "textura": "led",
    "icones": [
-    "icones/camera.png",
-    "icones/relogio.png",
-    "icones/mensagem.png",
-    "icones/loja.png"
+    "icones/smile.png",
+    "icones/raio.png",
+    "icones/cursor.png",
+    "icones/foguete.png"
    ]
   },
   {
@@ -153,7 +148,7 @@
    },
    "imagem": "cta_orig.png",
    "bloco": {
-    "y": 400,
+    "y": 250,
     "alinhar": "centro",
     "largura": 936,
     "manual": true
