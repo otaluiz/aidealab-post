@@ -26,7 +26,6 @@
     "largura": 936,
     "manual": true
    },
-   "recorte": "capa_recorte.png",
    "sujeito": {
     "rostos": [],
     "cabeca": [
@@ -41,7 +40,8 @@
      711,
      1439
     ]
-   }
+   },
+   "recorte": "capa_recorte.png"
   },
   {
    "template": "T2",
@@ -53,7 +53,7 @@
     "texto": "24, 25, 31 e 1º: abre ou não?",
     "posicao": "depois"
    },
-   "imagem": "slide2_led.png",
+   "imagem": "slide2_orig.png",
    "bloco": {
     "y": 200,
     "alinhar": "esquerda",
@@ -97,7 +97,7 @@
    "textura": "grain"
   },
   {
-   "template": "T2c",
+   "template": "T2",
    "display": [
     "GOOGLE",
     "{PRIMEIRO}"
@@ -105,6 +105,35 @@
    "emocao": {
     "texto": "é lá que o cliente confere antes de sair.",
     "posicao": "depois"
+   },
+   "imagem": "slide4_orig.png",
+   "bloco": {
+    "y": 190,
+    "alinhar": "esquerda",
+    "largura": 720
+   },
+   "recorte": "slide4_recorte.png",
+   "sujeito": {
+    "rostos": [
+     [
+      721,
+      1242,
+      942,
+      1440
+     ]
+    ],
+    "cabeca": [
+     256,
+     794,
+     620,
+     946
+    ],
+    "caixa": [
+     0,
+     800,
+     746,
+     1439
+    ]
    }
   },
   {
@@ -145,28 +174,35 @@
    },
    "imagem": "cta_orig.png",
    "bloco": {
-    "y": 370,
+    "y": 150,
     "alinhar": "centro",
     "largura": 936,
     "manual": true
    },
-   "recorte": "cta_recorte.png",
    "sujeito": {
     "rostos": [],
-    "rostos_sujeito": [],
     "cabeca": [
-     420,
-     577,
-     642,
-     780
+     235,
+     351,
+     512,
+     602
     ],
     "caixa": [
-     349,
-     585,
-     854,
-     1439
+     243,
+     361,
+     954,
+     1416
+    ],
+    "rostos_sujeito": [
+     [
+      346,
+      389,
+      481,
+      524
+     ]
     ]
-   }
+   },
+   "recorte": "cta_recorte.png"
   }
  ]
 }

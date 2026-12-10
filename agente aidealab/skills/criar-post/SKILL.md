@@ -339,6 +339,9 @@ se uma nao pertence a familia das outras, troque a imagem, nao a curva.
   acrescente à biblioteca em vez de repetir os mesmos.
 - Título da capa e do CTA um pouco acima da cabeça: a linha de baixo do display só encosta no topo da cabeça
   (cabelo passando na frente), o rosto fica livre.
+- Ícones 3D só de vidro transparente com refração iridescente (nada de cromado opaco).
+- Rodapé reservado: nenhum ícone, sticker ou acento toca o handle nem a paginação.
+- Personagem sempre calçado e sem brinco/piercing: escrever `wearing shoes, no earrings, bare earlobes` no prompt.
 
 ### Lettering: duas verificacoes obrigatorias
 
