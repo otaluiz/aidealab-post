@@ -1,5 +1,7 @@
 # carrossel-engine
 
+Versão atual: **2.0.0** (ver [CHANGELOG.md](CHANGELOG.md)).
+
 Motor de carrosséis sem marca: um `carrossel.json` vira PNGs 1080x1440 (um por slide), com templates T1, T1b, T2, T2c, T3, T4 e T5 (referência: card de navegador com print de site). Cores, fontes e textos de marca vêm de um **tema**. Contrato dos dados: `carrossel.schema.md`.
 
 ## Tema
