@@ -327,3 +327,5 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .t2c.zine .s1 { width: calc(290 * var(--u)) !important; right: calc(40 * var(--u)) !important; left: auto !important; top: calc(150 * var(--u)) !important; transform: rotate(9deg) !important; }
 .t2c.zine .s2 { width: calc(300 * var(--u)) !important; right: calc(60 * var(--u)) !important; left: auto !important; top: calc(960 * var(--u)) !important; transform: rotate(12deg) !important; }
 .t2c.zine .a6 { left: calc(440 * var(--u)); top: calc(190 * var(--u)); width: calc(70 * var(--u)); }
+/* zine: tamanho pela maior dimensão (sticker alto não invade o texto/rodapé) */
+.t2c.zine .st { width: auto !important; max-width: calc(330 * var(--u)); max-height: calc(300 * var(--u)); }

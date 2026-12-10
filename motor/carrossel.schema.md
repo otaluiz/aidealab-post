@@ -129,3 +129,7 @@ Trama de pano (`assets/pano.png`, soft-light, opacidade `--tex-pano`) por cima d
 ## Guia PDF junto do conteúdo
 
 `meta.guia` opcional seleciona `{"fonte":"guia/guia.json"}` ou `{"reutilizar":"caminho/guia.pdf"}`. Em conteúdo novo, `metadata.py` exige fonte editorial (padrão `guia/guia.json`) ou PDF de reuso e gera `png/guia.pdf`. `metadata.material_pdf` registra arquivo, marca aidealab, template, hash da fonte e estado de revisão. Leia [PDF.md](PDF.md). O cliente/handle do post segue o tema original; gerar PDF não cria registro de DM.
+
+## Enfeites automáticos (render.py)
+
+Todo T2c (papel de caderno) sem `stickers`/`colagem` recebe 3 stickers zine de `assets/stickers/`; todo T3 sem `icones` recebe 4 ícones 3D translúcidos de `assets/icones3d/`. O sorteio usa o `id` do carrossel como semente (cada carrossel tem combinação própria) e não repete elemento entre slides do mesmo carrossel. Para ampliar a variação, adicione PNGs às pastas: stickers com `python sticker_zine.py foto.png assets/stickers/nome.png`; ícones 3D recortados (fundo transparente).

@@ -21,7 +21,7 @@
    },
    "imagem": "capa_orig.png",
    "bloco": {
-    "y": 520,
+    "y": 440,
     "alinhar": "esquerda",
     "largura": 936,
     "manual": true
@@ -94,12 +94,6 @@
     "Mensagem de ausência no WhatsApp",
     "Resposta pronta para quem perguntar"
    ],
-   "icones": [
-    "icones/smile.png",
-    "icones/raio.png",
-    "icones/cursor.png",
-    "icones/foguete.png"
-   ],
    "textura": "grain"
   },
   {
@@ -123,12 +117,7 @@
     "texto": "copie, cole, pronto.",
     "posicao": "depois"
    },
-   "colagem_estilo": "zine",
-   "stickers": [
-    "stickers/megafone.png",
-    "stickers/relogio.png",
-    "stickers/celular.png"
-   ]
+   "colagem_estilo": "zine"
   },
   {
    "template": "T3",
@@ -141,12 +130,6 @@
     "Dia 25: fechado",
     "Dia 31: aberto até 15h",
     "Dia 1º: fechado, voltamos dia 2"
-   ],
-   "icones": [
-    "icones/cursor.png",
-    "icones/foguete.png",
-    "icones/smile.png",
-    "icones/raio.png"
    ],
    "textura": "led"
   },
@@ -162,7 +145,7 @@
    },
    "imagem": "cta_orig.png",
    "bloco": {
-    "y": 430,
+    "y": 370,
     "alinhar": "centro",
     "largura": 936,
     "manual": true
