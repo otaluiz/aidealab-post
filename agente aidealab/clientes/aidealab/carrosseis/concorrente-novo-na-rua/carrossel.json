@@ -24,7 +24,7 @@
    },
    "imagem": "capa_orig.png",
    "bloco": {
-    "y": 450,
+    "y": 280,
     "alinhar": "esquerda",
     "largura": 936,
     "manual": true
