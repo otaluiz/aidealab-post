@@ -1,36 +1,54 @@
 {
-  "atualizado_em": "2026-12-10T11:30:29+00:00",
+  "atualizado_em": "2026-12-10T20:12:23+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | Sistemas com IA | Edição | Gestão de mídia\n📩 Consultoria Gratuita👇",
-    "followers_count": 426,
-    "follows_count": 228,
-    "media_count": 81,
+    "followers_count": 428,
+    "follows_count": 229,
+    "media_count": 82,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
   "conta_28d": {
-    "reach": 380,
+    "reach": 383,
     "profile_views": 30,
     "website_clicks": 0,
     "follows_and_unfollows": null,
-    "accounts_engaged": 29
+    "accounts_engaged": 30
   },
   "posts": [
+    {
+      "data": "2026-12-10",
+      "tipo": "CAROUSEL_ALBUM",
+      "gancho": "Você guarda print de elogio, e quem ainda não comprou de você nunca chega a ver.",
+      "link": "https://www.instagram.com/p/DgxFlRWCZOx/",
+      "likes": 2,
+      "comments": 0,
+      "insights": {
+        "reach": 8,
+        "saved": 0,
+        "shares": 0,
+        "views": 20,
+        "total_interactions": 2,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "score": 25.0
+    },
     {
       "data": "2026-12-09",
       "tipo": "REELS",
       "gancho": "5 sites de componentes que parecem ilegais de tão bons: React Bits, 21st.dev, Magic UI, Aceternity UI e Skiper UI.",
       "link": "https://www.instagram.com/reel/DgusF3fBlgT/",
-      "likes": 5,
+      "likes": 6,
       "comments": 0,
       "insights": {
-        "reach": 49,
+        "reach": 50,
         "saved": 1,
         "shares": 0,
-        "total_interactions": 7
+        "total_interactions": 8
       },
-      "score": 14.29
+      "score": 16.0
     },
     {
       "data": "2026-12-07",
@@ -40,12 +58,12 @@
       "likes": 5,
       "comments": 0,
       "insights": {
-        "reach": 14,
+        "reach": 15,
         "saved": 0,
         "shares": 0,
         "total_interactions": 7
       },
-      "score": 35.71
+      "score": 33.33
     },
     {
       "data": "2026-12-04",
@@ -667,24 +685,6 @@
         "profile_visits": 0
       },
       "score": 25.0
-    },
-    {
-      "data": "2026-10-28",
-      "tipo": "CAROUSEL_ALBUM",
-      "gancho": "Você trocou de ferramenta de IA de novo este mês?",
-      "link": "https://www.instagram.com/p/DfCOfTkFMRo/",
-      "likes": 5,
-      "comments": 0,
-      "insights": {
-        "reach": 22,
-        "saved": 0,
-        "shares": 0,
-        "views": 59,
-        "total_interactions": 5,
-        "follows": 0,
-        "profile_visits": 0
-      },
-      "score": 22.73
     }
   ],
   "top5": [
@@ -736,8 +736,8 @@
       "data": "2026-12-09",
       "tipo": "REELS",
       "gancho": "5 sites de componentes que parecem ilegais de tão bons: React Bits, 21st.dev, Magic UI, Aceternity UI e Skiper UI.",
-      "score": 14.29,
-      "alcance": 49
+      "score": 16.0,
+      "alcance": 50
     },
     {
       "data": "2026-11-21",
