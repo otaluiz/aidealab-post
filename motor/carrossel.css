@@ -310,3 +310,20 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .t2c:not(.com-colagem) .s3 { right: auto; left: calc(110 * var(--u)); top: calc(260 * var(--u)); width: calc(160 * var(--u)); transform: rotate(-16deg); }
 .t2c:not(.com-colagem) .s4 { left: calc(470 * var(--u)); top: calc(1120 * var(--u)); width: calc(150 * var(--u)); }
 .t2c:not(.com-colagem) .s5 { left: calc(560 * var(--u)); top: calc(150 * var(--u)); width: calc(130 * var(--u)); }
+
+/* ---------- T2c colagem "zine": stickers P&B em retícula (borda de papel já no PNG, via sticker_zine.py) + acentos azuis ---------- */
+.t2c.zine .st { filter: none; }
+.t2c.zine .acentos { position: absolute; inset: 0; z-index: 7; pointer-events: none; color: #1d3cff; }
+.t2c.zine .acentos svg { position: absolute; }
+.t2c.zine .a0 { width: calc(150 * var(--u)); left: calc(250 * var(--u)); top: calc(960 * var(--u)); mix-blend-mode: multiply; }
+.t2c.zine .a1 { width: calc(330 * var(--u)); left: calc(640 * var(--u)); top: calc(1010 * var(--u)); }
+.t2c.zine .a2 { width: calc(70 * var(--u)); left: calc(930 * var(--u)); top: calc(420 * var(--u)); }
+.t2c.zine .a3 { width: calc(240 * var(--u)); left: calc(-40 * var(--u)); top: calc(160 * var(--u)); }
+.t2c.zine .a4 { width: calc(240 * var(--u)); left: calc(420 * var(--u)); top: calc(1300 * var(--u)); }
+.t2c.zine .a5 { width: calc(60 * var(--u)); left: calc(820 * var(--u)); top: calc(140 * var(--u)); transform: rotate(14deg); }
+.t2c.zine .a6 { width: calc(90 * var(--u)); left: calc(60 * var(--u)); top: calc(1220 * var(--u)); mix-blend-mode: multiply; opacity: .9; }
+/* zine: stickers maiores, espalhados */
+.t2c.zine .s0 { width: calc(360 * var(--u)) !important; left: calc(30 * var(--u)) !important; top: calc(1000 * var(--u)) !important; transform: rotate(-10deg) !important; }
+.t2c.zine .s1 { width: calc(290 * var(--u)) !important; right: calc(40 * var(--u)) !important; left: auto !important; top: calc(150 * var(--u)) !important; transform: rotate(9deg) !important; }
+.t2c.zine .s2 { width: calc(300 * var(--u)) !important; right: calc(60 * var(--u)) !important; left: auto !important; top: calc(960 * var(--u)) !important; transform: rotate(12deg) !important; }
+.t2c.zine .a6 { left: calc(440 * var(--u)); top: calc(190 * var(--u)); width: calc(70 * var(--u)); }

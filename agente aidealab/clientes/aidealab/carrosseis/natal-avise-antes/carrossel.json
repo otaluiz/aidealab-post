@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-natal-avise-antes",
+ "meta": {
+  "serie": "IA NO BALCÃO",
+  "data": "2026/12",
+  "personagem": {
+   "hook": "luizota",
+   "cta": "wel"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "VAI ABRIR",
+    "NO {NATAL}?"
+   ],
+   "emocao": {
+    "texto": "avise antes que perguntem.",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "bloco": {
+    "y": 520,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "capa_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     396,
+     671,
+     652,
+     852
+    ],
+    "caixa": [
+     389,
+     678,
+     711,
+     1439
+    ]
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "O CLIENTE",
+    "{PERGUNTA}"
+   ],
+   "emocao": {
+    "texto": "24, 25, 31 e 1º: abre ou não?",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 936
+   },
+   "sujeito": {
+    "rostos": [
+     [
+      470,
+      983,
+      584,
+      1097
+     ]
+    ],
+    "cabeca": [
+     476,
+     775,
+     824,
+     868
+    ],
+    "caixa": [
+     489,
+     779,
+     813,
+     1169
+    ]
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "AVISE EM",
+    "{4 LUGARES}"
+   ],
+   "lista": [
+    "Horário especial no Google",
+    "Story fixado no Instagram",
+    "Mensagem de ausência no WhatsApp",
+    "Resposta pronta para quem perguntar"
+   ],
+   "icones": [
+    "icones/smile.png",
+    "icones/raio.png",
+    "icones/cursor.png",
+    "icones/foguete.png"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "GOOGLE",
+    "{PRIMEIRO}"
+   ],
+   "emocao": {
+    "texto": "é lá que o cliente confere antes de sair.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "RESPOSTA",
+    "{PRONTA}"
+   ],
+   "emocao": {
+    "texto": "copie, cole, pronto.",
+    "posicao": "depois"
+   },
+   "colagem_estilo": "zine",
+   "stickers": [
+    "stickers/megafone.png",
+    "stickers/relogio.png",
+    "stickers/celular.png"
+   ]
+  },
+  {
+   "template": "T3",
+   "display": [
+    "MODELO",
+    "{DE AVISO}"
+   ],
+   "lista": [
+    "Dia 24: aberto até 14h",
+    "Dia 25: fechado",
+    "Dia 31: aberto até 15h",
+    "Dia 1º: fechado, voltamos dia 2"
+   ],
+   "icones": [
+    "icones/cursor.png",
+    "icones/foguete.png",
+    "icones/smile.png",
+    "icones/raio.png"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O",
+    "{MODELO}?"
+   ],
+   "cta": {
+    "acao": "Comenta ATENDIMENTO",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "bloco": {
+    "y": 430,
+    "alinhar": "centro",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "cta_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [],
+    "cabeca": [
+     420,
+     577,
+     642,
+     780
+    ],
+    "caixa": [
+     349,
+     585,
+     854,
+     1439
+    ]
+   }
+  }
+ ]
+}
