@@ -329,3 +329,11 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .t2c.zine .a6 { left: calc(440 * var(--u)); top: calc(190 * var(--u)); width: calc(70 * var(--u)); }
 /* zine: tamanho pela maior dimensão (sticker alto não invade o texto/rodapé) */
 .t2c.zine .st { width: auto !important; max-width: calc(330 * var(--u)); max-height: calc(300 * var(--u)); }
+/* área reservada do rodapé (handle + paginação): nenhum ícone/sticker/acento abaixo de ~1300u nem nos cantos de baixo */
+.t3 .ic2 { top: calc(960 * var(--u)); left: calc(-50 * var(--u)); }
+.t3 .ic1 { top: calc(1010 * var(--u)); }
+.t2c.zine .a4 { top: calc(1250 * var(--u)); }
+.t2c.zine .s0 { top: calc(960 * var(--u)) !important; }
+.t2c.zine .s2 { top: calc(930 * var(--u)) !important; }
+.t2c.zine .a3 { left: auto; right: calc(-40 * var(--u)); top: calc(560 * var(--u)); width: calc(180 * var(--u)); }
+.t3 .ic2 { top: calc(1130 * var(--u)); left: calc(-50 * var(--u)); width: calc(150 * var(--u)); }
