@@ -80,10 +80,10 @@
    ],
    "textura": "grain",
    "icones": [
-    "busca",
-    "camera",
-    "estrela",
-    "relogio"
+    "icones/busca.png",
+    "icones/camera.png",
+    "icones/estrela.png",
+    "icones/relogio.png"
    ]
   },
   {
@@ -113,6 +113,12 @@
     "colagem1.png",
     "colagem2.png",
     "colagem3.png"
+   ],
+   "stickers": [
+    "stickers/celular.png",
+    "stickers/globo.png",
+    "stickers/relogio.png",
+    "stickers/brilho.png"
    ]
   },
   {
@@ -129,10 +135,10 @@
    ],
    "textura": "led",
    "icones": [
-    "camera",
-    "relogio",
-    "mensagem",
-    "loja"
+    "icones/camera.png",
+    "icones/relogio.png",
+    "icones/mensagem.png",
+    "icones/loja.png"
    ]
   },
   {

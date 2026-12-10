@@ -80,6 +80,9 @@ def main():
                     f = f2
                 s[k] = f.as_uri()
         # T2c: fotos da colagem, relativas ao JSON
+        for k in ("stickers", "icones"):
+            if s.get(k):
+                s[k] = [(json_path.parent / c).resolve().as_uri() if c.lower().endswith((".png", ".webp", ".jpg", ".jpeg")) else c for c in s[k]]
         if s.get("colagem"):
             s["colagem"] = [(json_path.parent / c).resolve().as_uri() for c in s["colagem"]]
         # T5: print do site, também relativo ao JSON

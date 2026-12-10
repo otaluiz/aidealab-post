@@ -28,7 +28,8 @@ Linha de metadados (automática): `<nome_meta do tema>` · `<SERIE>` · `<AAAA/M
 | `emocao.apos_linha` | inteiro ≥ 1 | só com `entre` | insere o bloco depois da linha N do display (1 ≤ N < nº de linhas) |
 | `corpo` | string, opcional | todos (em T1b vira o texto da pill) | até 2 linhas, Inter Tight 400 30u |
 | `lista` | até 4 strings | só T3 | numeradas `01`–`04` em mono na cor de apoio (`--apoio`) |
-| `icones` | até 4 de `busca estrela relogio camera mensagem mapa check loja` | só T3 | ícones de contorno grandes e translúcidos no fundo, atrás do texto (cor `--quente`) |
+| `icones` | até 4: nomes `busca estrela relogio camera mensagem mapa check loja` (contorno SVG) ou PNGs relativos ao JSON | só T3 | ícones grandes e translúcidos no fundo. PNG = 3D holográfico em fundo preto puro (o preto some por `screen`) |
+| `stickers` | até 6 PNGs recortados (fundo transparente), relativos ao JSON | só T2c | adesivos estilo Y2K com borda branca, espalhados por cima da `colagem` |
 | `colagem` | 2 ou 3 caminhos de foto, relativos ao JSON | só T2c | fotos em polaroide inclinadas na metade de baixo; o texto sobe para y 300 |
 | `diagrama` | `{tipo:"barra", partes:[{valor, rotulo, nota, destaque?}]}` | só T3 | barra única dividida por `valor` (%); a parte com `destaque:true` fica preenchida na cor quente (`--quente`) |
 | `cta` | `{acao, texto}` | só T4 | `acao` = texto da pill; `texto` = linha de apoio abaixo |

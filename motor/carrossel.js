@@ -27,8 +27,12 @@
   };
   function icones(lst) {
     return '<div class="icones">' + lst.map(function (k, i) {
+      if (!ICONES[k]) return '<img class="ic ic' + i + ' holo" src="' + esc(k) + '" alt="">';
       return '<svg class="ic ic' + i + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">' + ICONES[k] + '</svg>';
     }).join('') + '</div>';
+  }
+  function stickers(lst) {
+    return '<div class="stickers">' + lst.map(function (f, i) { return '<img class="st s' + i + '" src="' + esc(f) + '" alt="">'; }).join('') + '</div>';
   }
   function colagem(lst) {
     return '<div class="colagem n' + lst.length + '">' + lst.map(function (f, i) { return '<div class="foto f' + i + '"><img src="' + esc(f) + '" alt=""></div>'; }).join('') + '</div>';
@@ -82,7 +86,8 @@
       if (s.lista && s.lista.length > 4) errors.push(p + 'lista com mais de 4 itens');
       if ((s.lista || s.diagrama) && t !== 'T3') errors.push(p + 'lista/diagrama só no T3');
       if (s.cta && t !== 'T4') errors.push(p + 'cta só no T4');
-      if (s.icones && (t !== 'T3' || !Array.isArray(s.icones) || s.icones.length > 4 || s.icones.some(function (k) { return !ICONES[k]; }))) errors.push(p + 'icones: só no T3, até 4, de ' + Object.keys(ICONES).join('/'));
+      if (s.icones && (t !== 'T3' || !Array.isArray(s.icones) || s.icones.length > 4 || s.icones.some(function (k) { return !ICONES[k] && !/\.(png|webp|jpe?g)$/i.test(String(k)) && !/^file:/.test(String(k)); }))) errors.push(p + 'icones: só no T3, até 4, de ' + Object.keys(ICONES).join('/'));
+      if (s.stickers && (t !== 'T2c' || !Array.isArray(s.stickers) || s.stickers.length > 6)) errors.push(p + 'stickers: só no T2c, até 6 PNGs recortados');
       if (s.colagem && (t !== 'T2c' || !Array.isArray(s.colagem) || s.colagem.length < 2 || s.colagem.length > 3)) errors.push(p + 'colagem: só no T2c, 2 ou 3 fotos');
       if (s.referencia && t !== 'T5') errors.push(p + 'referencia só no T5');
       if (s.imagem != null && ['T1', 'T1b', 'T2', 'T4'].indexOf(t) < 0) errors.push(p + 'imagem só no T1/T1b/T2/T4');
@@ -204,7 +209,7 @@
       var texP = s.imagem === undefined ? '<div class="tex-dobra"></div><div class="tex-ht"></div>' : '';
       return '<div class="vinheta"></div>' + texP + '<div class="content">' + texto(s) + corpo(s) + '</div>' + fT2 + recorteDiv(s);
     }
-    if (t === 'T2c') return '<div class="grade"></div><div class="margem"></div><div class="jogo">#</div><div class="vinheta"></div><div class="tex-dobra"></div>' + (s.colagem ? colagem(s.colagem) : '') + '<div class="content">' + texto(s) + corpo(s) + '</div>';
+    if (t === 'T2c') return '<div class="grade"></div><div class="margem"></div><div class="jogo">#</div><div class="vinheta"></div><div class="tex-dobra"></div>' + (s.colagem ? colagem(s.colagem) : '') + (s.stickers ? stickers(s.stickers) : '') + '<div class="content">' + texto(s) + corpo(s) + '</div>';
     if (t === 'T3') {
       var extra = '';
       if (s.lista) extra += '<ol class="bloco-lista">' + s.lista.slice(0, 4).map(function (it, i) { return '<li><span class="n">' + pad2(i + 1) + '</span><span>' + marcar(it) + '</span></li>'; }).join('') + '</ol>';
