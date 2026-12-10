@@ -272,3 +272,20 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 /* textura grain (slide 3, "textura": "grain"): só o grão forte sobre o fundo liso, sem gradiente nem brilho de cor. */
 .tex-grain { display: none; }
 .slide.grain { --grao: var(--grao-grain, .32); }
+
+/* ---------- T3 icones translúcidos (fundo, atrás do texto) ---------- */
+.t3 .icones { position: absolute; inset: 0; z-index: 1; pointer-events: none; color: var(--quente); }
+.t3 .ic { position: absolute; opacity: .13; }
+.t3 .ic0 { width: calc(380 * var(--u)); right: calc(-60 * var(--u)); top: calc(150 * var(--u)); transform: rotate(-10deg); }
+.t3 .ic1 { width: calc(240 * var(--u)); right: calc(250 * var(--u)); top: calc(1080 * var(--u)); transform: rotate(8deg); opacity: .1; }
+.t3 .ic2 { width: calc(200 * var(--u)); left: calc(-40 * var(--u)); top: calc(1180 * var(--u)); transform: rotate(-6deg); opacity: .09; }
+.t3 .ic3 { width: calc(160 * var(--u)); left: calc(560 * var(--u)); top: calc(110 * var(--u)); transform: rotate(12deg); opacity: .08; }
+/* ---------- T2c colagem de fotos (polaroides inclinadas; texto sobe) ---------- */
+.t2c .colagem { position: absolute; z-index: 3; left: 0; right: 0; top: calc(760 * var(--u)); height: calc(560 * var(--u)); }
+.t2c .colagem .foto { position: absolute; width: calc(340 * var(--u)); height: calc(430 * var(--u)); background: var(--branco); padding: calc(14 * var(--u)) calc(14 * var(--u)) calc(44 * var(--u)); box-shadow: 0 calc(18 * var(--u)) calc(40 * var(--u)) rgba(0,0,0,.28); box-sizing: border-box; }
+.t2c .colagem .foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.t2c .colagem .f0 { left: calc(60 * var(--u)); top: calc(40 * var(--u)); transform: rotate(-7deg); }
+.t2c .colagem .f1 { left: calc(370 * var(--u)); top: 0; transform: rotate(3deg); z-index: 2; }
+.t2c .colagem .f2 { left: calc(680 * var(--u)); top: calc(60 * var(--u)); transform: rotate(9deg); }
+.t2c .colagem.n2 .f0 { left: calc(180 * var(--u)); } .t2c .colagem.n2 .f1 { left: calc(540 * var(--u)); }
+.t2c.com-colagem .content { top: calc(300 * var(--u)) !important; bottom: auto !important; transform: none !important; }

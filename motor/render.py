@@ -79,6 +79,9 @@ def main():
                     aplicar(Image.open(f), tex[i]).save(f2)
                     f = f2
                 s[k] = f.as_uri()
+        # T2c: fotos da colagem, relativas ao JSON
+        if s.get("colagem"):
+            s["colagem"] = [(json_path.parent / c).resolve().as_uri() for c in s["colagem"]]
         # T5: print do site, também relativo ao JSON
         ref = s.get("referencia")
         if ref and ref.get("print"):
