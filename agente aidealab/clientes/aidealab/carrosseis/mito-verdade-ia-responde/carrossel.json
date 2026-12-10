@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-mito-verdade-ia-responde",
+ "meta": {
+  "serie": "MITO OU VERDADE",
+  "data": "2026/12",
+  "guia": {
+   "reutilizar": "../achados-responde-primeiro/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "A IA RESPONDE",
+    "E NINGUÉM {NOTA}?"
+   ],
+   "emocao": {
+    "texto": "mito ou verdade?",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 936
+   },
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     71,
+     533,
+     599,
+     690
+    ],
+    "caixa": [
+     0,
+     539,
+     580,
+     1199
+    ]
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "O CLIENTE",
+    "NOTA {SIM}"
+   ],
+   "emocao": {
+    "texto": "resposta sem regra denuncia o robô.",
+    "posicao": "depois"
+   },
+   "imagem": "slide2_led.png",
+   "bloco": {
+    "y": 880,
+    "alinhar": "esquerda",
+    "largura": 936,
+    "manual": true
+   },
+   "recorte": "slide2_recorte.png",
+   "sujeito": {
+    "rostos": [],
+    "rostos_sujeito": [
+     [
+      190,
+      128,
+      625,
+      563
+     ],
+     [
+      213,
+      890,
+      332,
+      1009
+     ]
+    ],
+    "cabeca": [
+     265,
+     213,
+     760,
+     423
+    ],
+    "caixa": [
+     86,
+     221,
+     991,
+     1107
+    ]
+   },
+   "texto_frente": true
+  },
+  {
+   "template": "T3",
+   "display": [
+    "O QUE {DENUNCIA}",
+    "A IA"
+   ],
+   "lista": [
+    "Resposta genérica demais",
+    "Ignora o que o cliente perguntou",
+    "Preço ou prazo inventado",
+    "Nunca chama um humano"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "MITO: IA NÃO",
+    "PRECISA DE {REGRA}"
+   ],
+   "emocao": {
+    "texto": "precisa. A regra é sua.",
+    "posicao": "depois"
+   }
+  },
+  {
+   "template": "T3",
+   "display": [
+    "A IA PASSA",
+    "{NO TESTE} QUANDO"
+   ],
+   "lista": [
+    "Usa o seu tom de voz",
+    "Responde só o que está na tabela",
+    "Diz quando um humano assume",
+    "Você revisa as conversas"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "VERDADE: ELA",
+    "AJUDA, VOCÊ {DECIDE}"
+   ],
+   "emocao": {
+    "texto": "o cliente sente o cuidado.",
+    "posicao": "depois"
+   },
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O GUIA DE",
+    "ATENDIMENTO?"
+   ],
+   "cta": {
+    "acao": "Comenta ATENDIMENTO",
+    "texto": "a aidealab te manda"
+   },
+   "imagem": "cta_orig.png",
+   "bloco": {
+    "y": 700,
+    "alinhar": "esquerda",
+    "largura": 936
+   },
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     460,
+     529,
+     751,
+     585
+    ],
+    "caixa": [
+     471,
+     532,
+     741,
+     764
+    ]
+   }
+  }
+ ]
+}

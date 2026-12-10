@@ -1,0 +1,96 @@
+{
+  "carousel_id": "2026-12-mito-verdade-ia-responde",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-10",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "MITO OU VERDADE",
+  "tema": "A IA RESPONDE E NINGUÉM NOTA? mito ou verdade?",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T3-T2c-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "A IA RESPONDE E NINGUÉM NOTA? mito ou verdade?",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "O CLIENTE NOTA SIM resposta sem regra denuncia o robô.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE DENUNCIA A IA Resposta genérica demais Ignora o que o cliente perguntou Preço ou prazo inventado Nunca chama um humano",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "MITO: IA NÃO PRECISA DE REGRA precisa. A regra é sua.",
+      "video": "slide-04.mp4"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "A IA PASSA NO TESTE QUANDO Usa o seu tom de voz Responde só o que está na tabela Diz quando um humano assume Você revisa as conversas",
+      "video": "slide-05.mp4"
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "VERDADE: ELA AJUDA, VOCÊ DECIDE o cliente sente o cuidado.",
+      "video": "slide-06.mp4"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER O GUIA DE ATENDIMENTO? Comenta ATENDIMENTO a aidealab te manda",
+      "video": "slide-07.mp4"
+    }
+  ],
+  "legenda": "Mito ou verdade: a IA responde e o cliente nem percebe?\n\nDepende da regra que você deu a ela. Resposta genérica, preço ou prazo inventado e nenhum aviso de quando um humano assume são o que entrega o robô. Com o seu tom de voz, só o que está na tabela e uma pessoa por trás, o cliente sente cuidado, não automação.\n\nTeste antes de ligar: pegue 3 conversas reais, veja se a resposta soaria como a sua e revise as conversas toda semana. A IA ajuda, você decide.\n\nQual dessas falhas você já viu num atendimento automático? Comenta ATENDIMENTO que a aidealab te manda o guia.\n\n#iaparanegocios #atendimentoaocliente #whatsappbusiness #pequenosnegocios #aidealab",
+  "hashtags": [
+    "#iaparanegocios",
+    "#atendimentoaocliente",
+    "#whatsappbusiness",
+    "#pequenosnegocios",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": "",
+  "textura_foto": {
+    "hook": "halftone"
+  },
+  "textura_slide": {
+    "cta": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "marca": "aidealab",
+    "status": "reutilizado",
+    "origem": "../achados-responde-primeiro/png/guia.pdf",
+    "fonte_sha256": "b585f727f9619ec6358ad23d966a76777855232ff418022406a6eda9fc963b3b"
+  },
+  "pilar": "educacional",
+  "fonte_tendencia": null,
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}
