@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-concorrente-novo-na-rua",
+ "meta": {
+  "serie": "PROVA",
+  "data": "2026/12",
+  "personagem": {
+   "hook": "wel",
+   "cta": "luizota"
+  },
+  "guia": {
+   "reutilizar": "../avaliacao-google-3-erros/png/guia.pdf"
+  }
+ },
+ "slides": [
+  {
+   "template": "T1",
+   "display": [
+    "ABRIU UM",
+    "{NOVO} AÍ?"
+   ],
+   "emocao": {
+    "texto": "seu perfil aguenta?",
+    "posicao": "depois"
+   },
+   "imagem": "capa_orig.png",
+   "bloco": {
+    "y": 200,
+    "alinhar": "esquerda",
+    "largura": 560
+   },
+   "sujeito": {
+    "rostos": [
+     [
+      425,
+      558,
+      656,
+      766
+     ]
+    ],
+    "cabeca": [
+     447,
+     538,
+     599,
+     750
+    ],
+    "caixa": [
+     188,
+     546,
+     878,
+     1439
+    ]
+   }
+  },
+  {
+   "template": "T2",
+   "display": [
+    "+14% DE",
+    "NEGÓCIO {NOVO}"
+   ],
+   "emocao": {
+    "texto": "de jan a jul, segundo o Sebrae.",
+    "posicao": "depois"
+   },
+   "imagem": null
+  },
+  {
+   "template": "T3",
+   "display": [
+    "ANTES",
+    "{DE ENTRAR}"
+   ],
+   "lista": [
+    "O cliente procura no Google",
+    "Compara fotos e avaliações",
+    "Confere o horário",
+    "Escolhe quem parece vivo"
+   ],
+   "textura": "grain"
+  },
+  {
+   "template": "T2",
+   "display": [
+    "PERFIL",
+    "PARADO {PERDE}"
+   ],
+   "emocao": {
+    "texto": "foto de 2022 parece porta fechada.",
+    "posicao": "depois"
+   },
+   "imagem": null
+  },
+  {
+   "template": "T2c",
+   "display": [
+    "O NOVO",
+    "CHEGA {ARRUMADO}"
+   ],
+   "emocao": {
+    "texto": "fotos novas, resposta rápida.",
+    "posicao": "depois"
+   },
+   "imagem": null
+  },
+  {
+   "template": "T3",
+   "display": [
+    "ARRUME",
+    "{HOJE}"
+   ],
+   "lista": [
+    "3 fotos atuais do lugar",
+    "Horário de fim de ano",
+    "Responda as avaliações",
+    "Uma postagem no perfil"
+   ],
+   "textura": "led"
+  },
+  {
+   "template": "T4",
+   "display": [
+    "QUER O",
+    "{CHECKLIST}?"
+   ],
+   "cta": {
+    "acao": "Comenta PRESENCA",
+    "texto": "a aidealab te responde"
+   },
+   "imagem": "cta_orig.png",
+   "bloco": {
+    "y": 800,
+    "alinhar": "esquerda",
+    "largura": 936
+   },
+   "sujeito": {
+    "rostos": [],
+    "cabeca": [
+     258,
+     393,
+     633,
+     640
+    ],
+    "caixa": [
+     226,
+     403,
+     986,
+     1439
+    ]
+   }
+  }
+ ]
+}
