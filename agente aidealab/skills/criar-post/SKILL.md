@@ -334,6 +334,11 @@ se uma nao pertence a familia das outras, troque a imagem, nao a curva.
 - Uma variacao de miolo por carrossel. Moldura e para FOTO -- gradiente dentro de
   moldura nao vale.
 - Caixa alta so na capa e no CTA. Personagem na capa e no CTA (um @luizota, outro @wel, alternando), nunca no miolo.
+- Slide de papel de caderno (T2c) sempre com stickers zine (P&B em retícula + acentos azuis); T3 sempre com ícones 3D
+  translúcidos. O motor preenche sozinho da biblioteca `motor/assets/` e varia por carrossel; ao criar elementos novos,
+  acrescente à biblioteca em vez de repetir os mesmos.
+- Título da capa e do CTA um pouco acima da cabeça: a linha de baixo do display só encosta no topo da cabeça
+  (cabelo passando na frente), o rosto fica livre.
 
 ### Lettering: duas verificacoes obrigatorias
 

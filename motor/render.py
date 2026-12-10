@@ -33,6 +33,31 @@ def falhar(msg):
     sys.exit(1)
 
 
+def auto_enfeites(data):
+    """Slide de papel de caderno (T2c) sempre leva stickers zine; T3 sempre leva ícones 3D translúcidos.
+    Se o JSON não define, sorteia da biblioteca (assets/stickers, assets/icones3d) com semente = id do carrossel:
+    cada carrossel tem combinação própria e, dentro dele, nenhum elemento se repete entre slides."""
+    import random
+    rnd = random.Random(data.get("id", ""))
+    lib = {k: sorted(str(f) for f in (AQUI / "assets" / k).glob("*.png")) for k in ("stickers", "icones3d")}
+    for k in lib:
+        rnd.shuffle(lib[k])
+    usados = {"stickers": [], "icones3d": []}
+
+    def tirar(k, n):
+        livres = [f for f in lib[k] if f not in usados[k]] or lib[k]
+        esc = livres[:n]
+        usados[k] += esc
+        return esc
+
+    for s in data["slides"]:
+        if s.get("template") == "T2c" and not s.get("stickers") and not s.get("colagem"):
+            s["stickers"] = tirar("stickers", 3)
+            s.setdefault("colagem_estilo", "zine")
+        if s.get("template") == "T3" and not s.get("icones"):
+            s["icones"] = tirar("icones3d", 4)
+
+
 def personagem(data, out_dir):
     if data.get("meta", {}).get("personagem"):
         return True
@@ -69,6 +94,7 @@ def main():
     tper = tema.get("textura_personagem", {}) if personagem(data, out_dir) else {}
     if tper.get("hook"):
         tex[1] = None
+    auto_enfeites(data)
     tmp = Path(tempfile.mkdtemp(prefix="textura_foto_"))
     for i, s in enumerate(data["slides"], 1):
         for k in ("imagem", "recorte"):
