@@ -289,3 +289,19 @@ body.single #carrossel { padding: 0; gap: 0; display: block; }
 .t2c .colagem .f2 { left: calc(680 * var(--u)); top: calc(60 * var(--u)); transform: rotate(9deg); }
 .t2c .colagem.n2 .f0 { left: calc(180 * var(--u)); } .t2c .colagem.n2 .f1 { left: calc(540 * var(--u)); }
 .t2c.com-colagem .content { top: calc(300 * var(--u)) !important; bottom: auto !important; transform: none !important; }
+
+/* ícone em imagem (holográfico 3D em fundo preto): o preto some com screen */
+.t3 .ic.holo { mix-blend-mode: screen; opacity: .5; height: auto; }
+/* ---------- T2c stickers (recortes PNG com borda branca de adesivo, por cima da colagem) ---------- */
+.t2c .stickers { position: absolute; inset: 0; z-index: 6; pointer-events: none; }
+.t2c .st { position: absolute; width: calc(210 * var(--u)); filter: drop-shadow(calc(5 * var(--u)) 0 0 #fff) drop-shadow(calc(-5 * var(--u)) 0 0 #fff) drop-shadow(0 calc(5 * var(--u)) 0 #fff) drop-shadow(0 calc(-5 * var(--u)) 0 #fff) drop-shadow(0 calc(10 * var(--u)) calc(14 * var(--u)) rgba(0,0,0,.3)); }
+.t2c .s0 { left: calc(10 * var(--u)); top: calc(700 * var(--u)); transform: rotate(-14deg); }
+.t2c .s1 { right: calc(20 * var(--u)); top: calc(660 * var(--u)); transform: rotate(10deg); width: calc(190 * var(--u)); }
+.t2c .s2 { left: calc(330 * var(--u)); top: calc(1150 * var(--u)); transform: rotate(-6deg); width: calc(180 * var(--u)); }
+.t2c .s3 { right: calc(60 * var(--u)); top: calc(1170 * var(--u)); transform: rotate(16deg); width: calc(140 * var(--u)); }
+.t2c .s4 { left: calc(860 * var(--u)); top: calc(190 * var(--u)); transform: rotate(8deg); width: calc(150 * var(--u)); }
+.t2c .s5 { left: calc(60 * var(--u)); top: calc(250 * var(--u)); transform: rotate(-10deg); width: calc(130 * var(--u)); }
+.t3 .icones:has(.holo) { mix-blend-mode: screen; }
+.t3 .ic.holo { mix-blend-mode: normal; }
+.t2c .s0 { top: calc(880 * var(--u)); left: calc(0 * var(--u)); }
+.t2c .s1 { top: calc(880 * var(--u)); right: calc(0 * var(--u)); }
