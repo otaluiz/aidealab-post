@@ -1,0 +1,89 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_aponta.png",
+  "../../../../../motor/canvas/personagens/wel_celular.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "só 2%",
+    "ainda é",
+    "[iniciante digital]"
+   ],
+   "pilula": "segundo o Sebrae",
+   "fantasma": "2%"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "estar online",
+    "já não",
+    "[diferencia]"
+   ],
+   "recorte": "../../../../../motor/canvas/personagens/wel_aponta.png",
+   "forma": "circulo",
+   "icones": [
+    "asterisco"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "o que separa",
+    "[agora]"
+   ],
+   "itens": [
+    "Responder o WhatsApp na hora",
+    "Perfil do Google em dia",
+    "Horário e preço sempre certos",
+    "Post que responde a dúvida"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "vender pelo",
+    "digital é o",
+    "[ponto fraco]"
+   ],
+   "pilula": "Sebrae, pesquisa 2026",
+   "icones": [
+    "seta"
+   ],
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/celular.png",
+     "x": 720,
+     "y": 1000,
+     "h": 520,
+     "rot": -8,
+     "meio_tom": true
+    },
+    {
+     "png": "../../../../../motor/canvas/assets_mix/estrela3d.png",
+     "x": 260,
+     "y": 1060,
+     "h": 240,
+     "rot": 10
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fundo": "papel",
+   "palavras": [
+    "manda pra",
+    "quem atende",
+    "[no zap]"
+   ],
+   "pilula": "segue @idea_lab7",
+   "forma": "estrela"
+  }
+ ]
+}

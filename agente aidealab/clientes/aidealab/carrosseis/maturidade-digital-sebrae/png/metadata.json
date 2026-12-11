@@ -1,0 +1,63 @@
+{
+  "carousel_id": "2026-12-maturidade-digital-sebrae",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-11",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": null,
+  "tema": "SÓ 2% AINDA É INICIANTE DIGITAL",
+  "familia_cor": "azul-tinta",
+  "template": "editorial",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "SÓ 2% AINDA É INICIANTE DIGITAL segundo o Sebrae"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "ESTAR ONLINE JÁ NÃO DIFERENCIA"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE SEPARA AGORA Responder o WhatsApp na hora Perfil do Google em dia Horário e preço sempre certos Post que responde a dúvida"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "VENDER PELO DIGITAL É O PONTO FRACO Sebrae, pesquisa 2026"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "cta",
+      "texto": "MANDA PRA QUEM ATENDE NO ZAP segue @idea_lab7"
+    }
+  ],
+  "legenda": "Só 2% dos pequenos negócios ainda são iniciantes no digital. Estar online já não diferencia ninguém.\n\nSegundo o Sebrae (Pesquisa de Maturidade Digital dos Pequenos Negócios 2026), o grupo de iniciantes caiu de 17% em 2024 para 2% em 2026. Já vender por plataformas digitais está entre os quesitos com menor pontuação. Ou seja: todo mundo tem perfil e WhatsApp, quem vende mais é quem usa bem.\n\nComece por 4 coisas: responder o WhatsApp na hora, perfil do Google em dia, horário e preço sempre certos e um post que responde a dúvida do cliente.\n\nFonte: Sebrae, https://agenciasebrae.com.br/dados/maturidade-digital-dos-pequenos-negocios-brasileiros-cresce-10-em-dois-anos/\n\nQual dessas 4 você ainda não faz? Manda pra quem atende no zap e precisa ver isso.\n\n#pequenosnegocios #iaparanegocios #marketinglocal #whatsappbusiness #aidealab",
+  "hashtags": [
+    "#pequenosnegocios",
+    "#iaparanegocios",
+    "#marketinglocal",
+    "#whatsappbusiness",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "origem": "carrossel-editorial",
+  "pilar": "tendência",
+  "fonte_tendencia": "https://agenciasebrae.com.br/dados/maturidade-digital-dos-pequenos-negocios-brasileiros-cresce-10-em-dois-anos/",
+  "personagens": [
+    "luiz",
+    "wel"
+  ]
+}
