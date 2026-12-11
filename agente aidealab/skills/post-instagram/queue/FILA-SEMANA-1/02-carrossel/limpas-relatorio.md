@@ -173,3 +173,15 @@
 | Dia88-site-3-segundos | 1 | dreamcore_surrealism_moody_atmospheric_lighti_ddbd49324c83cff678d2ab7b73b4f3d0.png | 0.57 | — (abaixo do limiar, sem foto limpa) |
 | Dia88-site-3-segundos | 2 | dreamcore_surrealism_moody_atmospheric_lighti_c6b96d1a477a884c15bc67f170372558.png | 0.39 | — (abaixo do limiar, sem foto limpa) |
 | Dia88-site-3-segundos | 7 | dark_surrealism_visual_art_dreamscape_79fd8cda7c70479fb0ff02ac42259274.png | 0.48 | — (abaixo do limiar, sem foto limpa) |
+| Dia73-ia-recomenda-perfil | 1 | dark_futurism_surreal_lighting_3d_art_a1e0b34ccdf10bbd10b06fcaa0ed56a7.png | 0.52 | — (abaixo do limiar, sem foto limpa) |
+| Dia73-ia-recomenda-perfil | 2 | dreamcore_surrealism_moody_atmospheric_lighti_070b9e9ad5b347958423bb30aec68f75.png | 0.59 | — (abaixo do limiar, sem foto limpa) |
+| Dia73-ia-recomenda-perfil | 7 | surrealist_conceptual_photography_dark_mood_665f39d4e25f2948f63ae0f49b743ee1.png | 0.39 | — (abaixo do limiar, sem foto limpa) |
+| Dia87-prompt-salto | 1 | soul_editorial_creative_photography_men_single_mod_20261127_43d877a80e359ffc8b51eb5e929b7e08.jpg | 0.55 | — (abaixo do limiar, sem foto limpa) |
+| Dia87-prompt-salto | 2 | Lua_Wallpaper_0e4a544d04ae3abb32641cfe3fce67a4.png | 0.46 | — (abaixo do limiar, sem foto limpa) |
+| Dia87-prompt-salto | 7 | retro_y2k_futuristic_tech_digital_art_aesthet_e6fd2f58787f3bc2490fddf3b9ad02ab.png | 0.60 | — (abaixo do limiar, sem foto limpa) |
+| Dia88-site-3-segundos | 1 | dreamcore_surrealism_moody_atmospheric_lighti_ddbd49324c83cff678d2ab7b73b4f3d0.png | 0.57 | — (abaixo do limiar, sem foto limpa) |
+| Dia88-site-3-segundos | 2 | dreamcore_surrealism_moody_atmospheric_lighti_c6b96d1a477a884c15bc67f170372558.png | 0.39 | — (abaixo do limiar, sem foto limpa) |
+| Dia88-site-3-segundos | 7 | dark_surrealism_visual_art_dreamscape_79fd8cda7c70479fb0ff02ac42259274.png | 0.48 | — (abaixo do limiar, sem foto limpa) |
+| Dia89-2026-12-10-ninguem-assiste-seu-video | 1 | dreamcore_surrealism_moody_atmospheric_lighti_7188913706ca1bf636a50ea7b2c346fd.png | 0.48 | — (abaixo do limiar, sem foto limpa) |
+| Dia89-2026-12-10-ninguem-assiste-seu-video | 2 | soul_creative_editorial_portrait_men_solo_model_20261121_772e9421da3bd1d820739a86f935ec4e.jpg | 0.57 | — (abaixo do limiar, sem foto limpa) |
+| Dia89-2026-12-10-ninguem-assiste-seu-video | 4 | surrealism_moody_cinematic_portrait_aesthetic_6403d083e46eccab9fff6e3bef7dd114.png | 0.66 | — (abaixo do limiar, sem foto limpa) |

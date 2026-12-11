@@ -1,0 +1,66 @@
+{
+  "carousel_id": "2026-12-10-ninguem-assiste-seu-video",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-10",
+  "status": "aprovado",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "CONTEÚDO",
+  "tema": "Ninguém assiste seu vídeo",
+  "familia_cor": "azul-tinta",
+  "template": "editorial-mix capa-frase-lista-cta",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "NINGUÉM ASSISTE seu vídeo. E não é falta de post.",
+      "video": "slide-01.mp4"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "POSTOU E ninguém VIU? Gancho fraco = scroll.",
+      "video": "slide-02.mp4"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "O QUE PRENDE de verdade: Rosto nos 2 primeiros segundos. Uma ideia por vídeo. Legenda que dá pra ler. Final que pede ação.",
+      "video": "slide-03.mp4"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "cta",
+      "texto": "MANDA PRA QUEM grava. Segue @idea_lab7.",
+      "video": "slide-04.mp4"
+    }
+  ],
+  "legenda": "Você posta, edita, publica e o vídeo morre no meio. Na maioria das vezes não falta post, falta gancho.\n\nQuem rola o feed decide em dois segundos. Se o rosto não aparece logo e a ideia não é uma só, o polegar continua descendo.\n\nRosto no começo, uma ideia por vídeo, legenda que dá pra ler e um final que pede ação. Só isso já muda a retenção.\n\nManda pra quem grava com você e segue @idea_lab7 pra mais.",
+  "hashtags": [
+    "#marketingdigital",
+    "#reels",
+    "#criacaodeconteudo",
+    "#pequenosnegocios",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "origem": "carrossel-editorial (engine Índice Brutal v3-mix)",
+  "textura_foto": {
+    "hook": "halftone"
+  },
+  "textura_slide": {
+    "cta": "cloth_letras"
+  },
+  "formato_motion": {
+    "fps": 30,
+    "segundos_por_slide": 6,
+    "motor": "hyperframes@0.8.181"
+  }
+}
