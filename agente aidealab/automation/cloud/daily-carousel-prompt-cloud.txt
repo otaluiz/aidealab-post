@@ -1,16 +1,10 @@
 Rotina diária na nuvem (rotina do Claude em claude.ai, sem humano para responder). Cliente: aidealab.
 Siga ao pé da letra; na dúvida, escolha a leitura mais conservadora.
 
-INTERCALAR (2 com personagem para 1 sem: post com @luizota/@wel converte mais visualização): veja o
-`png/metadata.json` dos DOIS carrosséis mais recentes da rotina em `agente aidealab/clientes/aidealab/carrosseis/`
-(pelo `git log`). Se os dois têm `personagem`, este sai SEM personagem:
-capa e CTA com cena gerada no `gpt_image_2_5` no estilo do banco img-ref (surreal editorial, objeto em escala, navy/
-ciano, sem pessoas reconhecíveis) e `personagem` vazio no metadata. Senão, este sai COM personagem.
-A fila de publicação segue o mesmo ritmo (2 com, 1 sem) sozinha pelo campo `personagem`.
-
-Gere 1 carrossel de Instagram novo no MOTOR NOVO (pasta `motor/` = carrossel-engine, tema aidealab), com os
-PERSONAGENS gerados no Higgsfield Soul 2.0. NÃO use a skill `criar-post` nem nada em
-`agente aidealab/skills/criar-post/` (é o motor antigo).
+FORMATO FIXO desde 10/12/2026: CARROSSEL EDITORIAL (engine `motor/canvas/`, skill de referência
+"carrossel-editorial"). Todo carrossel tem Luiz e Wel, alternando hook e CTA (seção 3). A regra antiga de
+intercalar "2 com personagem, 1 sem" e o `gpt_image_2_5` de capa/slide 2 não valem mais.
+NÃO use a skill `criar-post`, nem `motor/compor.py`/`motor/render.py` (motor antigo).
 
 ## 0. Ambiente
 - Raiz do repositório = diretório atual. Rode `bash "agente aidealab/automation/cloud/setup-motor.sh"`
@@ -65,63 +59,39 @@ Não repita tema de nenhum nome em `rascunhos_04`, `fila`, `postados` nem das pa
 inclua esse arquivo no commit. Grave no `png/metadata.json` os campos `pilar`, `serie` (ou null) e
 `fonte_tendencia` (URL da notícia usada ou null).
 
-## 3. Formato (leia antes de começar)
-- `motor/README.md`, `motor/carrossel.schema.md`, `agente aidealab/clientes/aidealab/design-system/templates/templates.md`.
-- Modelo com personagens para copiar o formato:
-  `agente aidealab/clientes/aidealab/exemplos/2026-10-led-caixa-registradora/` (outros em `exemplos/`).
-- Pasta de trabalho: `agente aidealab/clientes/aidealab/carrosseis/<slug>/` com `carrossel.json`, `legenda.md` e
-  as imagens. O texto NUNCA vai dentro da imagem: o motor desenha.
-- 7 ou 8 slides: capa T1 com o personagem (como no exemplo) → slide 2 T2 com imagem (a tensão) → miolo SÓ TEXTO (T3 com `lista`
-  até 4 itens, T2 papel, T2c caderno; destaque `{palavra}` um por slide; nunca mais de 3 fundos iguais
-  seguidos) → último T4 CTA com personagem e "Comenta PALAVRA".
+## 3. Formato: CARROSSEL EDITORIAL (padrão desde 10/12/2026)
+- Estilo "editorial colagem" (engine Índice Brutal). Leia `motor/canvas/README.md`, `motor/canvas/FILOSOFIA.md`,
+  a docstring de `motor/canvas/engine.py` e o exemplo aprovado `motor/canvas/exemplo.json`.
+- Isto SUBSTITUI o motor antigo (`compor.py`, `render.py`, templates T1-T5, `capa_grande.py`, LED, cloth, motion).
+- Pasta de trabalho: `agente aidealab/clientes/aidealab/carrosseis/<slug>/` com `carrossel.json` (formato do
+  `exemplo.json`, `"tema": "aidealab"`) e `legenda.md`. Caminhos de imagem são relativos ao JSON
+  (ex.: `../../../../../motor/canvas/personagens/wel_bracos.png`).
+- 5 a 8 slides: `capa` (hook) → `frase` (tensão) → miolo `lista`/`frase` → `cta`. Título 2 a 4 linhas, uma linha
+  `[entre colchetes]` vira serifa itálica azul. Fundos alternando grita/papel/tinta, nunca 3 iguais seguidos.
+- PERSONAGENS: Luiz e Wel nos dois, alternando. `"personagens": [hook, cta]` no topo do JSON; inverta a ordem em
+  relação ao último carrossel (campo `personagens` no `png/metadata.json` dele). Pode pôr um deles também
+  num `frase` com `recorte`.
+- Mistura por slide (no máximo): 1 pessoa + 2 `objetos` + 1 `janela` ou `pilula` + 1-2 `icones`; `fantasma` e
+  `forma` à vontade. `meio_tom` só em objetos, NUNCA em pessoa. Texto nunca sobre rosto; objeto nunca cobre o título.
 
-## 4. Imagens (Higgsfield)
-- Capa e CTA: personagem com `soul_2` + `soul_id`, `aspect_ratio` "3:4", `quality` "2k":
-  @luizota = `f752ac25-65a0-4930-a628-722af0508c5b`, @wel = `68f715ee-167c-4c8f-92eb-16bbd177f7d3`.
-  Os DOIS são homens. @luizota: homem jovem, cabelo escuro curto e texturizado. @wel: homem jovem, cabelo
-  escuro cacheado e barba. No prompt escreva sempre "a young man" (nunca "woman", "person" ou "she") e descreva o
-  cabelo dele; o texto do prompt manda mais que o soul_id.
-  Alterne o personagem em relação ao último carrossel (campo `personagem` no `png/metadata.json` dele);
-  capa e CTA podem ser o mesmo personagem ou um em cada. Prompt descritivo, editorial, paleta navy/ciano da
-  marca, pose e cenário ligados ao tema e diferentes do último carrossel; sempre
-  "no text, no letters, no logos". Mantenha o cabelo visível, sem chapéu nem óculos.
-- `soul_2` é só para os personagens (@luizota/@wel). E ele desenha letra falsa em qualquer objeto que lembre
-  texto: NÃO peça balão de conversa, tela de celular acesa, placa, letreiro, cartaz, documento, embalagem com
-  rótulo nem camiseta estampada (celular só "plain dark smartphone with a blank dark screen"). Texto e interface
-  ficam no carrossel, nunca na imagem. Imagem com letra = refaça.
-- Direção de arte dos personagens: siga `agente aidealab/clientes/aidealab/design-system/personagens.md` (nunca
-  sorrindo, pose editorial da biblioteca da soul-ref descrita no prompt, título grande atrás do sujeito com
-  `motor/capa_grande.py`). Ele manda sobre as regras de enquadramento abaixo quando houver conflito.
-- Enquadramento grande: retrato do peito para cima, cabeça inteira dentro do quadro, o personagem levemente
-  deslocado para um lado, num cenário real e simples (estúdio com fundo liso navy, escritório, café, rua) que
-  continua atrás dele. Capa e CTA com folga acima da cabeça: o topo da cabeça em cerca de 1/3 da altura do quadro
-  (no prompt: "generous headroom, the top of his head about one third down the frame"). É ali que o título entra,
-  ATRÁS DA CABEÇA (capa de revista), e nunca atrás do tronco/costas;
-  a frase handwritten (`emocao`) vai NA FRENTE do sujeito, sobre o corpo, nunca no rosto. Cabeça colada no topo = refaça a imagem.
-- NUNCA escreva no prompt "left/right half empty", "empty side", "negative space", "magazine", "cover" ou
-  "border": o Soul 2.0 responde a isso com imagem partida ao meio, rosto cortado na borda, moldura ou logotipo
-  de revista. Peça "plain t-shirt without print". Use `generate_image` com `model` "soul_2", `soul_id`,
-  `aspect_ratio` "3:4" e `quality` "2k" em toda chamada de personagem.
-- Rejeite e refaça se: rosto ou cabeça cortados pela borda, imagem dividida/emendada, moldura ou borda de
-  papel, texto ou logo na roupa ou no fundo.
-- Slide 2: `gpt_image_2_5` (3:4), surreal editorial, paleta navy/ciano, sem pessoas reconhecíveis,
-  "no text, no letters, no logos".
-- Se um job falhar (429/erro), reenvie só o que falhou. Baixe com curl, corte em 3:4 1080x1440
-  (Pillow: cover + Lanczos + unsharp leve). Nunca upscale pago. Confira cada imagem: sem texto, logo ou
-  marca d'água; rosto do personagem coerente. Refaça a que estiver ruim (no máximo 2 vezes).
+## 4. Imagens
+- Banco pronto (use primeiro, sem gastar crédito): `motor/canvas/personagens/` (luiz_camera, luiz_telefone,
+  luiz_jornal, wel_bracos, wel_aponta) e `motor/canvas/assets_mix/` (tv, estrela3d, celular, mao).
+- Pose nova de personagem (no máximo 2 por carrossel): Higgsfield `generate_image`, `model` "soul_2", `soul_id`,
+  `aspect_ratio` "3:4": @luizota = `f752ac25-65a0-4930-a628-722af0508c5b`, @wel = `68f715ee-167c-4c8f-92eb-16bbd177f7d3`.
+  Os DOIS são homens: escreva "the man"/"a young man" (nunca "woman"); @wel tem cabelo cacheado e barba.
+  Prompt: "waist-up portrait of the man <pose ligada ao tema>, plain black t-shirt, plain light grey seamless studio
+  background, soft even studio light, sharp focus, full head and both arms inside the frame, no text, no logos".
+  O element @wel NÃO funciona no soul_2. Recorte: `python motor/canvas/recorte.py foto.png saida.png` (rembg);
+  se sair com código 2, refaça a foto. Salve o recorte em `motor/canvas/personagens/` e inclua no commit.
+- Objeto novo (no máximo 2): `soul_2` sem soul_id, "a single <objeto>, isolated on a plain white seamless background,
+  studio product photo, no text, no logos"; recorte com rembg e salve em `motor/canvas/assets_mix/`.
+- Confira cada imagem: sem texto, logo ou marca d'água; pessoa certa. Nunca upscale pago.
 
-## 5. Composição, render e conferência (a partir da pasta do carrossel)
-- `python ../../../../../motor/compor.py carrossel.json --led slide2` (recorte rembg só se limpo, sujeito na frente
-  do título, área vazia para o texto, LED no slide 2, grain no slide 3, LED nas listas e na conclusão).
-- Com personagem: ANTES do render ponha `"personagem": "luizota" | "wel" | "ambos"` em `meta` do `carrossel.json`;
-  o render aplica a textura cloth no hook inteiro (letras incluídas, como no CTA). Banco: sem o campo (halftone na foto).
-- `python ../../../../../motor/render.py carrossel.json png --tema ../../design-system/tema`
-  O compor põe o título atrás da cabeça sempre que couber (nunca atrás do corpo). Só se o log disser "sem espaço
-  para o display atrás do sujeito" (cabeça colada no topo), prefira refazer a imagem com mais folga acima da cabeça;
-  em último caso use `"texto_frente": true` + `bloco` manual no lado livre (texto na frente do corpo, nunca do rosto,
-  `sujeito.cabeca_manual` cobrindo a cabeça). Se falhar por texto sobre cabeça/rosto, ajuste `bloco` e renderize de novo.
-- Abra capa, slide 2 e CTA em tamanho cheio: título legível, nenhuma palavra escondida atrás do sujeito,
-  nenhuma palavra sozinha numa linha, nada cortado, texto acima do rodapé. Corrija e renderize de novo.
+## 5. Render e conferência
+- `python ../../../../../motor/canvas/engine.py carrossel.json png` gera `png/slide-NN.png` (1080x1440).
+- Monte uma tira com os slides e olhe tudo: nada sobre rosto, nada cortado, nenhuma palavra sozinha numa linha,
+  objeto não cobre título, texto acima do rodapé. Corrija posições no JSON e renderize de novo.
 - Copy (antes de renderizar): use a skill `instagram-skills` (`.claude/skills/instagram-skills/`) no lugar de
   `copywriting`/`humanizer`. Leia antes `references/voice-profile.md` (voz da aidealab, já preenchida) e
   `references/hook-formulas.md`. Slides: `skills/ig-carousel-planner/SKILL.md` (escolha IG5, IG6, IG7 ou IG8
@@ -131,17 +101,11 @@ inclua esse arquivo no commit. Grave no `png/metadata.json` os campos `pilar`, `
   `skills/ig-humanizer/SKILL.md` em modo audit, adaptando as regras para português. Ignore toda parte de
   publicação (Publora/Apify) e os passos de "esperar aprovação": aqui só se escreve. Hook até 10 palavras, sem número inventado; dado de notícia
   leva a fonte na legenda. Handle `@idea_lab7`.
-- Metadata: `python ../../../../../motor/metadata.py carrossel.json 0 --tema ../../design-system/tema #tag1 ... #tag5`;
-  depois, no `png/metadata.json`, `status` = `"rascunho"` (o `personagem` já vem do `meta` do `carrossel.json`).
-- CARROSSEL ANIMADO (formato padrão aprovado em 21/10/2026, skill `agente aidealab/skills/criar-motion/SKILL.md`),
-  depois do metadata: `python ../../../../../motor/motion/limpas_locais.py . && python ../../../../../motor/motion/motion.py png`
-  — a foto limpa de capa/slide 2/CTA recebe o filtro e a cor da arte (png/limpas/) e o texto entra em HTML por cima,
-  na mesma posição do PNG estático (nada é apagado da arte); gera `png/slide-NN.mp4` (6 s, com trilha muda) e grava
-  `slides[].video` no `png/metadata.json`. Animação padrão otalogia, sem blur; zoom curto terminando em 100%. NUNCA gere vídeo no Higgsfield nem gaste crédito para
-  animar personagem. Precisa de node, ffmpeg, rembg e OpenCV (~5 min). Antes do commit, extraia com ffmpeg o
-  último quadro da capa, de um slide do miolo e do CTA e confira: nenhum texto sobre rosto, nada cortado.
-  Inclua `motion/` e os `png/slide-NN.mp4` no commit. Se o render falhar, siga sem os vídeos e diga no resumo:
-  o publicador posta os PNGs.
+- Metadata: escreva `png/metadata.json` à mão no mesmo schema dos itens da FILA (carousel_id, cliente "aidealab",
+  data_criacao, status "rascunho", postado false, postado_em null, post_id null, ordem_fila 0, serie, tema,
+  familia_cor "azul-tinta", template "editorial", formato "1080x1440", slides[{ordem, arquivo, papel, texto}],
+  legenda, hashtags, handle "@idea_lab7", origem "carrossel-editorial", pilar, fonte_tendencia,
+  personagens [hook, cta]). Sem motion e sem vídeo neste formato: o publicador posta os PNGs.
 
 ## 6. Entrega
 `git add` só a pasta do carrossel (e `pauta.md` ou o arquivo da semana se marcou tema), commit `content: <slug> (rotina nuvem)` e `git push`. Se a sessão só
@@ -163,4 +127,4 @@ ANTES de gerar/carregar novo carrossel, Reels ou PDF, leia `iscas/categorias.jso
 
 
 ## PDF obrigatório na entrega de conteúdo novo
-Antes de `metadata.py`, prepare `guia/guia.json` com redação editorial independente e fontes, ou configure `meta.guia.reutilizar` para um guia canônico já aprovado. Siga `motor/PDF.md`. O metadata gera `png/guia.pdf` no template aprovado (azul aidealab + laranja, assinatura apenas aidealab), HTML e previews. Revise todas as páginas e inclua guia/PDF no commit. Para Reels, execute `motor/guia_pdf.py` conforme o mesmo documento. Nunca copie slides para preencher o PDF, nunca ative DM só porque o render passou. Posts seguem rascunho e preservam a marca/handle próprios no metadata.
+Antes de fechar o `png/metadata.json`, prepare `guia/guia.json` com redação editorial independente e fontes, ou configure `meta.guia.reutilizar` para um guia canônico já aprovado. Siga `motor/PDF.md`. No formato editorial gere `png/guia.pdf` com `motor/guia_pdf.py` (não há metadata.py), no template no template aprovado (azul aidealab + laranja, assinatura apenas aidealab), HTML e previews. Revise todas as páginas e inclua guia/PDF no commit. Para Reels, execute `motor/guia_pdf.py` conforme o mesmo documento. Nunca copie slides para preencher o PDF, nunca ative DM só porque o render passou. Posts seguem rascunho e preservam a marca/handle próprios no metadata.

@@ -1,0 +1,109 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "personagens/luiz_camera.png",
+  "personagens/wel_bracos.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "ninguém",
+    "assiste",
+    "[seu vídeo]"
+   ],
+   "pilula": "e não é falta de post",
+   "fantasma": "play",
+   "objetos": [
+    {
+     "png": "assets_mix/tv.png",
+     "x": 250,
+     "y": 1080,
+     "h": 420,
+     "rot": 8,
+     "meio_tom": true
+    },
+    {
+     "png": "assets_mix/estrela3d.png",
+     "x": 920,
+     "y": 620,
+     "h": 210,
+     "rot": -12
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "postou e",
+    "[ninguém]",
+    "viu?"
+   ],
+   "recorte": "personagens/wel_aponta.png",
+   "meio_tom": false,
+   "forma": "circulo",
+   "janela": {
+    "titulo": "conteudo_final_v7.psd",
+    "texto": "gancho fraco = scroll",
+    "x": 72,
+    "y": 760,
+    "w": 520,
+    "tam": 72,
+    "rot": 3
+   },
+   "objetos": [
+    {
+     "png": "assets_mix/celular.png",
+     "x": 880,
+     "y": 330,
+     "h": 330,
+     "rot": -14,
+     "pb": true
+    }
+   ],
+   "icones": [
+    "cursor"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "o que prende",
+    "[de verdade]"
+   ],
+   "itens": [
+    "Rosto nos 2 primeiros segundos",
+    "Uma ideia por vídeo",
+    "Legenda que dá pra ler",
+    "Final que pede ação"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fundo": "papel",
+   "palavras": [
+    "manda",
+    "pra quem",
+    "[grava]"
+   ],
+   "pilula": "segue @idea_lab7",
+   "forma": "estrela",
+   "objetos": [
+    {
+     "png": "assets_mix/mao.png",
+     "x": 330,
+     "y": 1060,
+     "h": 200,
+     "rot": 0,
+     "pb": true
+    }
+   ],
+   "icones": [
+    "seta"
+   ]
+  }
+ ]
+}
