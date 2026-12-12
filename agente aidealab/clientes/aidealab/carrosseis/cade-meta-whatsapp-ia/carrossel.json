@@ -1,0 +1,84 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_preocupado.png",
+  "../../../../../motor/canvas/personagens/luiz_telefone.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "o Cade",
+    "foi atrás da",
+    "[Meta]"
+   ],
+   "pilula": "robô de IA no WhatsApp",
+   "fantasma": "CADE"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "a regra do",
+    "seu robô pode",
+    "[mudar]"
+   ],
+   "icones": [
+    "asterisco"
+   ],
+   "pilula": "segundo Valor e Estadão",
+   "recorte": "../../../../../motor/canvas/personagens/wel_aponta.png",
+   "forma": "circulo",
+   "meio_tom": false
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "não dependa",
+    "de uma",
+    "[regra só]"
+   ],
+   "itens": [
+    "Robô sempre com saída pra humano",
+    "Lista de clientes sua, não da ferramenta",
+    "Resposta pronta de reserva",
+    "Horário e preço no Google também"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "quem atende",
+    "bem não",
+    "[precisa de sorte]"
+   ],
+   "icones": [
+    "seta"
+   ],
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/celular.png",
+     "x": 800,
+     "y": 1080,
+     "h": 480,
+     "rot": -8,
+     "meio_tom": true
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fundo": "papel",
+   "palavras": [
+    "manda pra",
+    "quem usa robô",
+    "[no zap]"
+   ],
+   "pilula": "segue @idea_lab7",
+   "forma": "estrela"
+  }
+ ]
+}
