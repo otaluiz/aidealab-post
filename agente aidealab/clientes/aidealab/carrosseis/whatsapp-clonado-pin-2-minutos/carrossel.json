@@ -1,0 +1,11 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/luiz_telefone.png", "../../../../../motor/canvas/personagens/wel_aponta.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"grita","palavras":["seu zap","pode ser","[clonado]"],"pilula":"o PIN leva 2 minutos","fantasma":"PIN"},
+  {"tipo":"frase","fundo":"papel","palavras":["o golpista","só precisa de","[um código]"],"icones":["asterisco"],"pilula":"o que chega por SMS","recorte":"../../../../../motor/canvas/personagens/wel_preocupado.png","forma":"circulo","meio_tom":false},
+  {"tipo":"lista","fundo":"tinta","palavras":["4 passos","[no celular]"],"itens":["Configurações > Conta","Ligar a verificação em duas etapas","Criar PIN e e-mail de recuperação","Conferir Aparelhos conectados"]},
+  {"tipo":"frase","fundo":"grita","palavras":["código do SMS","não se passa","[pra ninguém]"],"icones":["seta"],"objetos":[{"png":"../../../../../motor/canvas/assets_mix/celular.png","x":800,"y":1080,"h":480,"rot":-8,"meio_tom":true}]},
+  {"tipo":"cta","fundo":"papel","palavras":["manda pra","quem atende","[no zap]"],"pilula":"segue @idea_lab7","forma":"estrela"}
+ ]
+}

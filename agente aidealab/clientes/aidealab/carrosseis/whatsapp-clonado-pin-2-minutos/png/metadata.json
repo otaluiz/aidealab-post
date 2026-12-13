@@ -1,0 +1,64 @@
+{
+  "carousel_id": "2026-12-whatsapp-clonado-pin-2-minutos",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-13",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": null,
+  "tema": "SEU ZAP PODE SER CLONADO",
+  "familia_cor": "azul-tinta",
+  "template": "editorial",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "SEU ZAP PODE SER CLONADO o PIN leva 2 minutos"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "O GOLPISTA SÓ PRECISA DE UM CÓDIGO o que chega por SMS"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "4 PASSOS NO CELULAR Configurações > Conta; Ligar a verificação em duas etapas; Criar PIN e e-mail de recuperação; Conferir Aparelhos conectados"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "CÓDIGO DO SMS NÃO SE PASSA PRA NINGUÉM"
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "cta",
+      "texto": "MANDA PRA QUEM ATENDE NO ZAP segue @idea_lab7"
+    }
+  ],
+  "legenda": "Seu zap pode ser clonado com um código de SMS. O PIN leva 2 minutos.\n\nGolpista pede o código que chega por SMS, entra no seu número e se passa por você para pedir dinheiro aos seus clientes. A verificação em duas etapas cria um PIN que o WhatsApp pede ao registrar o número em outro aparelho.\n\nComo ligar: Configurações > Conta > Verificação em duas etapas, crie o PIN e coloque um e-mail de recuperação. Depois confira em Aparelhos conectados se não há sessão que você não reconhece. O caminho pode variar um pouco na versão Business.\n\nVocê já passou algum código por engano? Conta nos comentários.\n\nFonte: Central de Ajuda do WhatsApp, https://faq.whatsapp.com/1278661389576337\n\nManda pra quem atende cliente no zap.\n\n#whatsappbusiness #pequenosnegocios #iaparanegocios #marketinglocal #aidealab",
+  "hashtags": [
+    "#whatsappbusiness",
+    "#pequenosnegocios",
+    "#iaparanegocios",
+    "#marketinglocal",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "origem": "carrossel-editorial",
+  "pilar": "educacional",
+  "fonte_tendencia": null,
+  "personagens": [
+    "luiz",
+    "wel"
+  ],
+  "guia_pdf": "nao_gerado: sem promessa de PDF; reutilizar guia aprovado da categoria ATENDIMENTO apos aprovacao humana"
+}
