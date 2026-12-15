@@ -1,0 +1,11 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/wel_bracos.png", "../../../../../motor/canvas/personagens/luiz_camera.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"grita","palavras":["o instagram","entrou","[na TV]"],"pilula":"seu vídeo aguenta?","fantasma":"play","objetos":[{"png":"../../../../../motor/canvas/assets_mix/tv.png","x":250,"y":1080,"h":420,"rot":8,"meio_tom":true}]},
+  {"tipo":"frase","fundo":"papel","palavras":["seu Reel agora","passa na sala","[do cliente]"],"icones":["cursor"],"pilula":"tela grande não perdoa","recorte":"../../../../../motor/canvas/personagens/wel_aponta.png","forma":"circulo","meio_tom":false},
+  {"tipo":"lista","fundo":"tinta","palavras":["4 ajustes","[pra tela grande]"],"itens":["Gancho no 1º segundo","Legenda na tela","Uma ideia só por vídeo","Perfil em ordem"]},
+  {"tipo":"frase","fundo":"grita","palavras":["se não prende","no 1º segundo","[ele passa]"],"icones":["seta"],"objetos":[{"png":"../../../../../motor/canvas/assets_mix/celular.png","x":800,"y":1080,"h":480,"rot":-8,"meio_tom":true}]},
+  {"tipo":"cta","fundo":"papel","palavras":["manda pra","quem posta","[vídeo]"],"pilula":"segue @idea_lab7","forma":"estrela"}
+ ]
+}
