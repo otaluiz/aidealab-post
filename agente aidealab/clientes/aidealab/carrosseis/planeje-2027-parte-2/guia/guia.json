@@ -1,0 +1,63 @@
+{
+  "titulo": "Auditoria de hábitos: o que cortar antes de planejar 2027",
+  "subtitulo": "Um roteiro de uma hora para separar o que dá retorno do que só consome tempo no marketing do pequeno negócio.",
+  "categoria": "CONTEUDO",
+  "como_usar": "Faça na ordem, com a planilha de vendas e o histórico de posts do ano abertos. Cada etapa termina com uma decisão escrita: manter, ajustar ou parar.",
+  "paginas": [
+    {
+      "titulo": "Por que cortar vem antes de somar",
+      "texto": "Quem planeja o ano só acrescentando tarefas termina dezembro com a mesma agenda cheia e o mesmo resultado. O Sebrae registrou que a abertura de pequenos negócios cresceu quase 14% de janeiro a julho de 2026, o que indica mais concorrência por atenção no mesmo bairro e no mesmo feed.\n\nCom mais gente disputando o cliente, o tempo da equipe precisa ir para o que traz conversa e pedido. A auditoria abaixo ajuda a decidir o que sai da rotina.",
+      "dica": "Regra simples: toda tarefa nova de 2027 precisa tirar outra da lista."
+    },
+    {
+      "titulo": "Passo 1: liste o que você fez em 2026",
+      "texto": "Abra o calendário de posts, o histórico do WhatsApp Business e a planilha de vendas. Anote só fatos, sem julgar ainda.",
+      "itens": [
+        "Quantos posts saíram por mês e de que tipo (foto de produto, Reels, carrossel, story).",
+        "Quais mensagens você respondeu quase igual, várias vezes (preço, horário, prazo, endereço).",
+        "De onde veio cada pedido que você consegue rastrear (indicação, direct, WhatsApp, Google, loja).",
+        "Quais ações custaram dinheiro ou horas e quanto retorno você consegue comprovar."
+      ],
+      "dica": "Se um item não tem registro, anote como 'sem dado'. Isso já é uma decisão para 2027: passar a registrar."
+    },
+    {
+      "titulo": "Passo 2: teste os três hábitos",
+      "texto": "Esses três hábitos aparecem com frequência em pequenos negócios. Confira cada um contra a sua lista.",
+      "itens": [
+        "Postar só para não ficar parado: o post tinha um objetivo (vender, tirar dúvida, mostrar bastidor, pedir avaliação)? Se a resposta é não para a maioria, corte esses posts e use o tempo nos que têm objetivo.",
+        "Responder tudo do zero: perguntas repetidas merecem resposta pronta. No WhatsApp Business, use respostas rápidas para preço, horário, prazo e formas de pagamento.",
+        "Medir só curtida: curtida mostra simpatia, não venda. Compare com conversas iniciadas, orçamentos pedidos e pedidos fechados."
+      ],
+      "dica": "Um hábito só vale manter se você consegue ligar ele a uma conversa ou a um pedido."
+    },
+    {
+      "titulo": "Passo 3: use a IA para achar o padrão",
+      "texto": "Cole na IA o resumo do que você registrou (sem dados pessoais de clientes) e peça uma análise. Depois confira você mesmo os números e decida.\n\nPerguntas úteis:",
+      "itens": [
+        "Quais tipos de post e de ação aparecem junto de mais conversas e pedidos?",
+        "Quais tarefas consumiram mais horas e deixaram menos sinal de retorno?",
+        "Quais perguntas de clientes se repetem e já poderiam ter resposta pronta?",
+        "O que eu poderia parar por 90 dias sem risco para as vendas?"
+      ],
+      "dica": "A IA organiza e sugere. A decisão do que cortar é sua, porque só você conhece o negócio."
+    },
+    {
+      "titulo": "Passo 4: decida e ponha no calendário",
+      "texto": "Transforme a análise em três decisões curtas e agende a primeira revisão.",
+      "itens": [
+        "Parar: 1 a 2 hábitos que saem da rotina agora.",
+        "Ajustar: 1 hábito que continua, com objetivo e forma de medir definidos.",
+        "Criar: respostas prontas para as 5 perguntas mais frequentes.",
+        "Revisar: marque 30 minutos no fim de cada mês para comparar conversas e pedidos."
+      ],
+      "dica": "Comece pequeno. Cortar um hábito e medir direito vale mais que lançar cinco tarefas novas."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agência Sebrae — Empreendedorismo em alta: abertura de novos pequenos negócios cresce 14% em 2026",
+      "url": "https://agenciasebrae.com.br/dados/empreendedorismo-em-alta-abertura-de-novos-pequenos-negocios-cresce-14-em-2026/"
+    }
+  ],
+  "nota_fontes": "Os passos são um método de trabalho da aidealab, não resultado de pesquisa. O dado de mercado vem da fonte citada; confira antes de distribuir."
+}

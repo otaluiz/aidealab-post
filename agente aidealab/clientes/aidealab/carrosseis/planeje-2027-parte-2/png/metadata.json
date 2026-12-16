@@ -1,0 +1,69 @@
+{
+ "carousel_id": "2026-12-planeje-2027-parte-2",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-16",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "IA NO BALCÃO",
+ "tema": "O QUE PARAR DE FAZER EM 2027",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "o que parar / de fazer / [em 2027]"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "plano novo / com hábito / [velho]"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "3 hábitos / [pra cortar] / Postar só pra não ficar parado / Responder tudo do zero / Medir só curtida"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "frase",
+   "texto": "a IA / ajuda a / [achar] / Cole o que fez no ano e pergunte: o que deu retorno e o que só deu trabalho?"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "lista",
+   "texto": "o que fazer / [no lugar] / Um objetivo por post / Respostas prontas salvas / Contar pedido e conversa"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "cta",
+   "texto": "manda pra / quem posta / [no automático]"
+  }
+ ],
+ "legenda": "Antes de planejar 2027, decida o que parar de fazer.\n\nPlano novo em cima de hábito velho dá o mesmo resultado. Três hábitos para olhar com carinho: postar só para não ficar parado, responder tudo do zero e medir só curtida.\n\nCole na IA o que você fez no ano e pergunte o que deu retorno e o que só deu trabalho. Ela organiza, você confere e decide. No lugar do que sai, entra um objetivo por post, respostas prontas salvas e a conta de conversas e pedidos.\n\nQuer o roteiro da auditoria, passo a passo? Comenta CONTEUDO que a aidealab te responde no direct.\n\n#iaparanegocios #planejamento2027 #pequenosnegocios #marketinglocal #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#planejamento2027",
+  "#pequenosnegocios",
+  "#marketinglocal",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://agenciasebrae.com.br/dados/empreendedorismo-em-alta-abertura-de-novos-pequenos-negocios-cresce-14-em-2026/",
+ "personagens": [
+  "luiz",
+  "wel"
+ ]
+}

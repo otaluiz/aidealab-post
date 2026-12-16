@@ -1,0 +1,107 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_camera.png",
+  "../../../../../motor/canvas/personagens/wel_bracos.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "o que parar",
+    "de fazer",
+    "[em 2027]"
+   ],
+   "pilula": "antes de planejar",
+   "fantasma": "parar",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/estrela3d.png",
+     "x": 900,
+     "y": 560,
+     "h": 200,
+     "rot": -12
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "plano novo",
+    "com hábito",
+    "[velho]"
+   ],
+   "icones": [
+    "cursor"
+   ],
+   "pilula": "não funciona",
+   "recorte": "../../../../../motor/canvas/personagens/wel_aponta.png",
+   "forma": "circulo",
+   "meio_tom": false
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "3 hábitos",
+    "[pra cortar]"
+   ],
+   "itens": [
+    "Postar só pra não ficar parado",
+    "Responder tudo do zero",
+    "Medir só curtida"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "a IA",
+    "ajuda a",
+    "[achar]"
+   ],
+   "apoio": "Cole o que fez no ano e pergunte: o que deu retorno e o que só deu trabalho?",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/celular.png",
+     "x": 820,
+     "y": 1080,
+     "h": 440,
+     "rot": -8,
+     "meio_tom": true
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "papel",
+   "palavras": [
+    "o que fazer",
+    "[no lugar]"
+   ],
+   "itens": [
+    "Um objetivo por post",
+    "Respostas prontas salvas",
+    "Contar pedido e conversa"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fundo": "tinta",
+   "palavras": [
+    "manda pra",
+    "quem posta",
+    "[no automático]"
+   ],
+   "pilula": "segue @idea_lab7",
+   "forma": "estrela"
+  }
+ ],
+ "meta": {
+  "guia": {
+   "fonte": "guia/guia.json"
+  }
+ }
+}
