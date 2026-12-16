@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-15T11:17:41+00:00",
+  "atualizado_em": "2026-12-16T04:50:08+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | Sistemas com IA | Edição | Gestão de mídia\n📩 Consultoria Gratuita👇",
-    "followers_count": 423,
+    "followers_count": 415,
     "follows_count": 229,
     "media_count": 85,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
   "conta_28d": {
-    "reach": 556,
-    "profile_views": 22,
+    "reach": 560,
+    "profile_views": 23,
     "website_clicks": 0,
     "follows_and_unfollows": null,
     "accounts_engaged": 33
@@ -25,15 +25,15 @@
       "likes": 3,
       "comments": 0,
       "insights": {
-        "reach": 17,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 41,
+        "views": 50,
         "total_interactions": 3,
         "follows": 0,
         "profile_visits": 0
       },
-      "score": 17.65
+      "score": 15.0
     },
     {
       "data": "2026-12-13",
@@ -43,12 +43,12 @@
       "likes": 3,
       "comments": 1,
       "insights": {
-        "reach": 145,
+        "reach": 147,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4
       },
-      "score": 3.45
+      "score": 3.4
     },
     {
       "data": "2026-12-11",
@@ -58,12 +58,12 @@
       "likes": 7,
       "comments": 0,
       "insights": {
-        "reach": 111,
+        "reach": 112,
         "saved": 5,
         "shares": 1,
         "total_interactions": 16
       },
-      "score": 18.02
+      "score": 17.86
     },
     {
       "data": "2026-12-10",
@@ -91,12 +91,12 @@
       "likes": 8,
       "comments": 0,
       "insights": {
-        "reach": 52,
+        "reach": 53,
         "saved": 1,
         "shares": 0,
         "total_interactions": 10
       },
-      "score": 19.23
+      "score": 18.87
     },
     {
       "data": "2026-12-07",
@@ -154,15 +154,15 @@
       "likes": 3,
       "comments": 0,
       "insights": {
-        "reach": 22,
+        "reach": 23,
         "saved": 0,
         "shares": 0,
-        "views": 56,
+        "views": 58,
         "total_interactions": 3,
         "follows": 0,
         "profile_visits": 0
       },
-      "score": 13.64
+      "score": 13.04
     },
     {
       "data": "2026-12-01",
@@ -751,8 +751,8 @@
       "data": "2026-12-13",
       "tipo": "REELS",
       "gancho": "Esse reels foi editado inteiramente por IA.",
-      "score": 3.45,
-      "alcance": 145
+      "score": 3.4,
+      "alcance": 147
     }
   ]
 }
