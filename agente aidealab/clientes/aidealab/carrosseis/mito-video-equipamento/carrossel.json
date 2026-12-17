@@ -1,0 +1,19 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/wel_celular.png", "../../../../../motor/canvas/personagens/luiz_camera.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"grita","palavras":["vídeo bom","precisa de","[câmera cara?]"],"pilula":"mito ou verdade","fantasma":"mito",
+   "objetos":[{"png":"../../../../../motor/canvas/assets_mix/estrela3d.png","x":115,"y":1150,"h":170,"rot":-12}]},
+  {"tipo":"frase","fundo":"papel","palavras":["câmera cara","[não salva]","vídeo sem ideia"],
+   "janela":{"titulo":"gancho_fraco.mp4","texto":"scroll","x":72,"y":800,"w":480,"tam":72,"rot":3},
+   "objetos":[{"png":"../../../../../motor/canvas/assets_mix/celular.png","x":850,"y":1040,"h":340,"rot":-12,"pb":true}],"icones":["cursor"]},
+  {"tipo":"lista","fundo":"tinta","palavras":["o que pesa","[mais]"],
+   "itens":["Gancho nos 2 primeiros segundos","Som limpo, sem eco","Luz de janela, de frente","Uma ideia por vídeo"]},
+  {"tipo":"frase","fundo":"grita","palavras":["o celular","que você tem","[já basta]"],"apoio":"Lente limpa, câmera firme e o rosto no centro resolvem o começo.","forma":"circulo",
+   "objetos":[{"png":"../../../../../motor/canvas/assets_mix/tv.png","x":800,"y":1090,"h":330,"rot":8,"meio_tom":true}]},
+  {"tipo":"lista","fundo":"papel","palavras":["antes de","[gastar]"],
+   "itens":["Grave 3 vídeos com o celular","Veja qual segurou mais gente até o fim","Só então decida o que comprar"]},
+  {"tipo":"frase","fundo":"tinta","palavras":["veredito:","[mito]"],"apoio":"Equipamento ajuda. Ideia e gancho vendem.","fantasma":"mito","forma":"estrela"},
+  {"tipo":"cta","fundo":"papel","palavras":["manda pra","quem acha que","[precisa comprar]"],"pilula":"segue @idea_lab7"}
+ ]
+}

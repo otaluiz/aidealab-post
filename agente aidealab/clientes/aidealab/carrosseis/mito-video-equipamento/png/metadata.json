@@ -1,0 +1,75 @@
+{
+ "carousel_id": "2026-12-mito-video-equipamento",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-17",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "MITO OU VERDADE",
+ "tema": "VÍDEO BOM PRECISA DE CÂMERA CARA?",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "vídeo bom / precisa de / [câmera cara?]"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "câmera cara / [não salva] / vídeo sem ideia"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "o que pesa / [mais] / Gancho nos 2 primeiros segundos / Som limpo, sem eco / Luz de janela, de frente / Uma ideia por vídeo"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "frase",
+   "texto": "o celular / que você tem / [já basta] / Lente limpa, câmera firme e o rosto no centro resolvem o começo."
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "lista",
+   "texto": "antes de / [gastar] / Grave 3 vídeos com o celular / Veja qual segurou mais gente até o fim / Só então decida o que comprar"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "frase",
+   "texto": "veredito: / [mito] / Equipamento ajuda. Ideia e gancho vendem."
+  },
+  {
+   "ordem": 7,
+   "arquivo": "slide-07.png",
+   "papel": "cta",
+   "texto": "manda pra / quem acha que / [precisa comprar]"
+  }
+ ],
+ "legenda": "Mito ou verdade: vídeo bom precisa de câmera cara?\n\nMito. Câmera cara não salva vídeo sem ideia. O que mais pesa é o gancho nos 2 primeiros segundos, o som limpo, a luz de janela de frente e uma ideia só por vídeo. O celular que você já tem dá conta de começar.\n\nAntes de gastar, grave 3 vídeos com o celular, veja qual segurou mais gente até o fim e só então decida o que comprar. Equipamento ajuda, mas quem vende é a ideia.\n\nManda pra quem acha que precisa comprar antes de gravar. E segue @idea_lab7 para mais dicas de IA e marketing para pequeno negócio.\n\n#iaparanegocios #videoparanegocios #reels #pequenosnegocios #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#videoparanegocios",
+  "#reels",
+  "#pequenosnegocios",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://about.fb.com/br/news/2026/12/instagram-para-tv-chega-ao-brasil-novas-formas-de-assistir-a-reels-juntos/",
+ "personagens": [
+  "wel",
+  "luiz"
+ ]
+}
