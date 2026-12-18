@@ -6,6 +6,9 @@
   "personagem": {
    "hook": "luizota",
    "cta": "wel"
+  },
+  "guia": {
+   "reutilizar": "../prazo-natal-resposta-pronta/png/guia.pdf"
   }
  },
  "slides": [

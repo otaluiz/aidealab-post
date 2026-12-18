@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-natal-avise-antes",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-18",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "IA NO BALCÃO",
+  "tema": "VAI ABRIR NO NATAL? avise antes que perguntem.",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T2c-T3-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "VAI ABRIR NO NATAL? avise antes que perguntem."
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "O CLIENTE PERGUNTA 24, 25, 31 e 1º: abre ou não?"
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "AVISE EM 4 LUGARES Horário especial no Google Story fixado no Instagram Mensagem de ausência no WhatsApp Resposta pronta para quem perguntar"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "GOOGLE PRIMEIRO é lá que o cliente confere antes de sair."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "RESPOSTA PRONTA copie, cole, pronto."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "MODELO DE AVISO Dia 24: aberto até 14h Dia 25: fechado Dia 31: aberto até 15h Dia 1º: fechado, voltamos dia 2"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER O MODELO? Comenta ATENDIMENTO a aidealab te responde"
+    }
+  ],
+  "legenda": "Vai abrir no Natal? Avise antes que perguntem.\n\nEntre 24 de dezembro e 1º de janeiro, a pergunta que mais chega é a mesma: \"abre hoje?\". Quem não avisa responde um por um, ou perde o cliente que foi até a porta e encontrou fechado.\n\nAvise em 4 lugares: horário especial no Perfil da Empresa no Google, story fixado no Instagram, mensagem de ausência no WhatsApp Business e uma resposta pronta para quem perguntar.\n\nQuer o modelo de aviso pronto? Comenta ATENDIMENTO que a aidealab te responde no direct.\n\n#natal #pequenosnegocios #atendimento #whatsappbusiness #aidealab",
+  "hashtags": [
+    "#natal",
+    "#pequenosnegocios",
+    "#atendimento",
+    "#whatsappbusiness",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": {
+    "hook": "luizota",
+    "cta": "wel"
+  },
+  "textura_foto": {},
+  "textura_slide": {
+    "cta": "cloth_letras",
+    "hook": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "marca": "aidealab",
+    "status": "reutilizado",
+    "origem": "../prazo-natal-resposta-pronta/png/guia.pdf",
+    "fonte_sha256": "94c6ac1acc86155994f7024af1cee3d5b8a4f95e7604e85ab45a1ce2cae2c0b5"
+  }
+}

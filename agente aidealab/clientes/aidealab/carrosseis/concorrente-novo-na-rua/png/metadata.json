@@ -1,0 +1,84 @@
+{
+  "carousel_id": "2026-12-concorrente-novo-na-rua",
+  "cliente": "aidealab",
+  "data_criacao": "2026-12-18",
+  "status": "rascunho",
+  "postado": false,
+  "postado_em": null,
+  "post_id": null,
+  "ordem_fila": 0,
+  "serie": "PROVA",
+  "tema": "ABRIU UM NOVO AÍ? seu perfil aguenta?",
+  "familia_cor": "navy-ciano",
+  "template": "T1-T2-T3-T2-T2c-T3-T4",
+  "formato": "1080x1440",
+  "slides": [
+    {
+      "ordem": 1,
+      "arquivo": "slide-01.png",
+      "papel": "hook",
+      "texto": "ABRIU UM NOVO AÍ? seu perfil aguenta?"
+    },
+    {
+      "ordem": 2,
+      "arquivo": "slide-02.png",
+      "papel": "tensao",
+      "texto": "+14% DE NEGÓCIO NOVO de jan a jul, segundo o Sebrae."
+    },
+    {
+      "ordem": 3,
+      "arquivo": "slide-03.png",
+      "papel": "desenvolvimento",
+      "texto": "ANTES DE ENTRAR O cliente procura no Google Compara fotos e avaliações Confere o horário Escolhe quem parece vivo"
+    },
+    {
+      "ordem": 4,
+      "arquivo": "slide-04.png",
+      "papel": "desenvolvimento",
+      "texto": "PERFIL PARADO PERDE foto de 2022 parece porta fechada."
+    },
+    {
+      "ordem": 5,
+      "arquivo": "slide-05.png",
+      "papel": "desenvolvimento",
+      "texto": "O NOVO CHEGA ARRUMADO fotos novas, resposta rápida."
+    },
+    {
+      "ordem": 6,
+      "arquivo": "slide-06.png",
+      "papel": "desenvolvimento",
+      "texto": "ARRUME HOJE 3 fotos atuais do lugar Horário de fim de ano Responda as avaliações Uma postagem no perfil"
+    },
+    {
+      "ordem": 7,
+      "arquivo": "slide-07.png",
+      "papel": "cta",
+      "texto": "QUER O CHECKLIST? Comenta PRESENCA a aidealab te responde"
+    }
+  ],
+  "legenda": "Concorrente novo abriu na sua rua. Seu perfil aguenta?\n\nSegundo o Sebrae, a abertura de pequenos negócios cresceu quase 14% de janeiro a julho de 2026. Antes de entrar, o cliente procura no Google, compara fotos e avaliações e escolhe quem parece vivo. Perfil parado, com foto antiga e avaliação sem resposta, perde para quem chegou arrumado.\n\nArrume hoje: 3 fotos atuais, horário de fim de ano, resposta nas avaliações e uma postagem no perfil.\n\nQuer o checklist? Comenta PRESENCA que a aidealab te responde no direct.\n\nFonte: https://agenciasebrae.com.br/dados/empreendedorismo-em-alta-abertura-de-novos-pequenos-negocios-cresce-14-em-2026/\n\n#googlemeunegocio #pequenosnegocios #presencadigital #iaparanegocios #aidealab",
+  "hashtags": [
+    "#googlemeunegocio",
+    "#pequenosnegocios",
+    "#presencadigital",
+    "#iaparanegocios",
+    "#aidealab"
+  ],
+  "handle": "@idea_lab7",
+  "personagem": {
+    "hook": "wel",
+    "cta": "luizota"
+  },
+  "textura_foto": {},
+  "textura_slide": {
+    "cta": "cloth_letras",
+    "hook": "cloth_letras"
+  },
+  "material_pdf": {
+    "arquivo": "guia.pdf",
+    "marca": "aidealab",
+    "status": "reutilizado",
+    "origem": "../avaliacao-google-3-erros/png/guia.pdf",
+    "fonte_sha256": "e3707da860d184a426a92fb95b24ba6ac9eba2b69575855494c85ffcc1c910cd"
+  }
+}
