@@ -1,0 +1,64 @@
+{
+ "carousel_id": "2026-12-golpe-pausa-antes-de-pagar",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-18",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "44% JÁ FORAM ALVO DE GOLPE",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "44% JÁ FORAM ALVO DE GOLPE. e você?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensao",
+   "texto": "O GOLPE NÃO BATE À PORTA. ele pede Pix"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "ANTES DE PAGAR, 3 pausas: Ligue de volta no número oficial / Nunca divida a tela com ninguém / Confira o nome do favorecido"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "frase",
+   "texto": "ATÉ O BANCO JÁ MANDA o alerta"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "cta",
+   "texto": "MANDA PRA QUEM PAGA as contas"
+  }
+ ],
+ "legenda": "44% dos pequenos negócios já foram alvo de golpe. O seu pode ser o próximo.\n\nSegundo levantamento do Sebrae com o Ibre-FGV, 44% dos pequenos negócios foram alvo de tentativa de golpe pela internet ou telefone em 12 meses. O Itaú já mostra um alerta feito com IA antes de confirmar transferências de clientes PJ. O alerta não bloqueia: quem decide é você.\n\n3 pausas antes de pagar: ligue de volta no número oficial, nunca divida a tela com ninguém e confira o nome do favorecido.\n\nQuem paga as contas aí na sua empresa? Conta nos comentários.\n\nFonte: https://www.letsmoney.com.br/noticias/itau-alerta-seguranca-ia-golpes-pj/\n\nManda pra quem paga as contas.\n\n#pequenosnegocios #seguranca #marketinglocal #iaparanegocios #aidealab",
+ "hashtags": [
+  "#pequenosnegocios",
+  "#seguranca",
+  "#marketinglocal",
+  "#iaparanegocios",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "tendência",
+ "fonte_tendencia": "https://www.letsmoney.com.br/noticias/itau-alerta-seguranca-ia-golpes-pj/",
+ "personagens": [
+  "wel",
+  "luiz"
+ ],
+ "guia_pdf": "nao_gerado: sem promessa de PDF; reutilizar guia aprovado da categoria ATENDIMENTO apos aprovacao humana"
+}

@@ -1,0 +1,11 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/wel_preocupado.png", "../../../../../motor/canvas/personagens/luiz_aponta.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"tinta","palavras":["44% já foram","alvo de golpe.","[e você?]"],"pilula":"pequeno negócio, segundo o Sebrae","fantasma":"alerta"},
+  {"tipo":"frase","fundo":"papel","palavras":["o golpe","não bate à porta.","[ele pede Pix]"],"icones":["cursor"],"pilula":"internet ou telefone","recorte":"../../../../../motor/canvas/personagens/luiz_telefone.png","forma":"circulo","meio_tom":false},
+  {"tipo":"lista","fundo":"grita","palavras":["antes de pagar,","[3 pausas]"],"itens":["Ligue de volta no número oficial","Nunca divida a tela com ninguém","Confira o nome do favorecido"]},
+  {"tipo":"frase","fundo":"papel","palavras":["até o banco","já manda","[o alerta]"],"pilula":"Itaú, no app para empresas","icones":["seta"],"objetos":[{"png":"../../../../../motor/canvas/assets_mix/celular.png","x":800,"y":1080,"h":480,"rot":-8,"meio_tom":true}]},
+  {"tipo":"cta","fundo":"tinta","palavras":["manda pra","quem paga","[as contas]"],"pilula":"segue @idea_lab7","forma":"estrela"}
+ ]
+}
