@@ -1,0 +1,75 @@
+{
+ "carousel_id": "2026-12-troca-de-presente-resposta-pronta",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-19",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "IA NO BALCÃO",
+ "tema": "CLIENTE QUER TROCAR O PRESENTE? resposta pronta",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "CLIENTE QUER trocar o PRESENTE? resposta pronta"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensao",
+   "texto": "SEM REGRA CLARA, VIRA discussão"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "desenvolvimento",
+   "texto": "DEFINA ANTES 4 pontos: Prazo para trocar; Com etiqueta ou nota; Troca ou crédito na loja; Quem paga o frete"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "desenvolvimento",
+   "texto": "ESCREVA UMA VEZ, cole sempre"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "desenvolvimento",
+   "texto": "A RESPOSTA PRONTA: Oi! Claro, a gente troca. Traga o produto com etiqueta até dia X. Pode ser outro tamanho ou crédito. Qualquer dúvida, é só chamar."
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "desenvolvimento",
+   "texto": "SALVE EM respostas rápidas"
+  },
+  {
+   "ordem": 7,
+   "arquivo": "slide-07.png",
+   "papel": "cta",
+   "texto": "MANDA PRA QUEM VENDE presente"
+  }
+ ],
+ "legenda": "Cliente quer trocar o presente? Tenha a resposta pronta.\n\nDepois do Natal, a pergunta chega no WhatsApp: \"dá para trocar?\". Sem regra clara, cada troca vira uma conversa longa e, às vezes, uma discussão.\n\nDefina antes 4 pontos: o prazo, se precisa de etiqueta ou nota, se a troca é por outro produto ou crédito na loja e quem paga o frete. Escreva a resposta uma vez e salve em Respostas rápidas no WhatsApp Business (Ferramentas, Respostas rápidas). Depois é só digitar a barra e escolher.\n\nManda pra quem vende presente e vai receber troca na semana que vem. E segue @idea_lab7 para mais dicas de IA e marketing para pequeno negócio.\n\n#atendimento #whatsappbusiness #pequenosnegocios #iaparanegocios #aidealab",
+ "hashtags": [
+  "#atendimento",
+  "#whatsappbusiness",
+  "#pequenosnegocios",
+  "#iaparanegocios",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": null,
+ "personagens": [
+  "luiz",
+  "wel"
+ ]
+}

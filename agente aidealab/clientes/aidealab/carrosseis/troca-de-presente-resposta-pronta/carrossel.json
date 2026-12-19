@@ -1,0 +1,19 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/luiz_telefone.png", "../../../../../motor/canvas/personagens/wel_confiante.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"grita","palavras":["cliente quer","[trocar o]","presente?"],"pilula":"resposta pronta",
+   "objetos":[{"png":"../../../../../motor/canvas/assets_mix/estrela3d.png","x":930,"y":1180,"h":190,"rot":-12}]},
+  {"tipo":"frase","fundo":"papel","palavras":["sem regra","clara, vira","[discussão]"],
+   "janela":{"titulo":"troca_ontem.chat","texto":"e agora?","x":72,"y":800,"w":480,"tam":72,"rot":3},
+   "objetos":[{"png":"../../../../../motor/canvas/assets_mix/celular.png","x":880,"y":1050,"h":340,"rot":-12,"pb":true}],"icones":["cursor"]},
+  {"tipo":"lista","fundo":"tinta","palavras":["defina antes","[4 pontos]"],
+   "itens":["Prazo para trocar","Com etiqueta ou nota","Troca ou crédito na loja","Quem paga o frete"]},
+  {"tipo":"frase","fundo":"grita","palavras":["escreva","uma vez,","[cole sempre]"],"apoio":"A resposta fica igual para todo cliente, e você não improvisa na pressa.","forma":"circulo",
+   "objetos":[{"png":"../../../../../motor/canvas/assets_mix/tv.png","x":820,"y":1100,"h":300,"rot":8,"meio_tom":true}]},
+  {"tipo":"lista","fundo":"papel","palavras":["a resposta","[pronta]"],
+   "itens":["Oi! Claro, a gente troca.","Traga o produto com etiqueta até dia X.","Pode ser outro tamanho ou crédito.","Qualquer dúvida, é só chamar."]},
+  {"tipo":"frase","fundo":"tinta","palavras":["salve em","[respostas rápidas]"],"apoio":"No WhatsApp Business: Ferramentas, Respostas rápidas. Depois é só digitar a barra.","forma":"estrela"},
+  {"tipo":"cta","fundo":"papel","palavras":["manda pra","quem vende","[presente]"],"pilula":"segue @idea_lab7"}
+ ]
+}
