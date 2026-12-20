@@ -1,0 +1,117 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_celular_tela.png",
+  "../../../../../motor/canvas/personagens/luiz_bracos_cruzados.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "a vivo lançou",
+    "[agentes de IA]",
+    "pra PME"
+   ],
+   "pilula": "teste antes de pagar",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/estrela3d.png",
+     "x": 150,
+     "y": 1130,
+     "h": 190,
+     "rot": -12
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "cinco agentes",
+    "prontos.",
+    "[mágica? não.]"
+   ],
+   "apoio": "Conteúdo, anúncios, propostas, tarefas e fluxo de caixa. Segundo o Teletime, o Gemini sai a partir de R$ 90 por mês por licença.",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/celular.png",
+     "x": 880,
+     "y": 1080,
+     "h": 330,
+     "rot": -12,
+     "pb": true
+    }
+   ],
+   "icones": [
+    "cursor"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "teste antes",
+    "[de pagar]"
+   ],
+   "itens": [
+    "Peça uma proposta com dados reais",
+    "Veja se o texto soa como você",
+    "Confira cada número que ele gerar",
+    "Conte quanto tempo você poupou"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "a IA rascunha,",
+    "[você aprova]"
+   ],
+   "apoio": "Proposta com valor errado ou caixa mal lido custa mais do que o tempo poupado. Revise antes de enviar.",
+   "forma": "circulo",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/tv.png",
+     "x": 820,
+     "y": 1100,
+     "h": 300,
+     "rot": 8,
+     "meio_tom": true
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "só 24% usam",
+    "IA todo dia,",
+    "[integrada]"
+   ],
+   "apoio": "Pesquisa do Vivo ID com cerca de mil micro e pequenas empresas: 53% só experimentam ou usam de vez em quando.",
+   "forma": "estrela"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "tinta",
+   "palavras": [
+    "comece por",
+    "[uma tarefa]"
+   ],
+   "apoio": "Escolha a que mais se repete na semana: orçamento, legenda ou resposta. Se poupar tempo em 7 dias, aí você decide.",
+   "recorte": "../../../../../motor/canvas/personagens/luiz_telefone.png",
+   "forma": "circulo"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "papel",
+   "palavras": [
+    "manda pra",
+    "quem quer",
+    "[testar IA]"
+   ],
+   "pilula": "segue @idea_lab7"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "carousel_id": "2026-12-vivo-agentes-ia-pme",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-20",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "SAIU HOJE",
+ "tema": "A VIVO LANÇOU AGENTES DE IA PRA PME: teste antes de pagar",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "A VIVO LANÇOU agentes de IA pra PME teste antes de pagar"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensao",
+   "texto": "CINCO AGENTES PRONTOS. mágica? não."
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "desenvolvimento",
+   "texto": "TESTE ANTES de pagar: Peça uma proposta com dados reais; Veja se o texto soa como você; Confira cada número que ele gerar; Conte quanto tempo você poupou"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "desenvolvimento",
+   "texto": "A IA RASCUNHA, você aprova"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "desenvolvimento",
+   "texto": "SÓ 24% USAM IA TODO DIA, integrada"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "desenvolvimento",
+   "texto": "COMECE POR uma tarefa"
+  },
+  {
+   "ordem": 7,
+   "arquivo": "slide-07.png",
+   "papel": "cta",
+   "texto": "MANDA PRA QUEM QUER testar IA"
+  }
+ ],
+ "legenda": "A Vivo lançou agentes de IA para PME. Antes de pagar, teste.\n\nSegundo o Teletime, o Hub de Agentes da Vivo estreou em 18/12 com cinco agentes (conteúdo para redes, anúncios, propostas, tarefas e fluxo de caixa) dentro do Gemini, a partir de R$ 90 por mês por licença. Pesquisa do Vivo ID com cerca de mil micro e pequenas empresas aponta que só 24% usam IA todo dia de forma integrada.\n\nTeste com uma tarefa que você repete toda semana: peça uma proposta com dados reais, veja se o texto soa como você, confira cada número e conte quanto tempo poupou. A IA rascunha, você aprova.\n\nQual tarefa você deixaria a IA rascunhar primeiro? Manda pra quem quer testar IA no negócio e segue @idea_lab7.\n\nFonte: Teletime (18/12/2026), https://teletime.com.br/18/12/2026/vivo-agentes-ia/\n\n#iaparanegocios #pequenosnegocios #marketinglocal #automacao #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#pequenosnegocios",
+  "#marketinglocal",
+  "#automacao",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "tendência",
+ "fonte_tendencia": "https://teletime.com.br/18/12/2026/vivo-agentes-ia/",
+ "personagens": [
+  "wel",
+  "luiz"
+ ],
+ "material_pdf": null,
+ "observacao": "Sem PDF/DM: o guia aprovado da categoria AUTOMACAO não está no repositório (só no Drive) e não há redação nova; CTA não promete material."
+}
