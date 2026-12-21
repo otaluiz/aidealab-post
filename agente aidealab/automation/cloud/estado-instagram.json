@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-21T11:10:54+00:00",
+  "atualizado_em": "2026-12-21T19:54:41+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | Sistemas com IA | Edição | Gestão de mídia\n📩 Consultoria Gratuita👇",
     "followers_count": 418,
     "follows_count": 229,
-    "media_count": 90,
+    "media_count": 91,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
@@ -18,6 +18,24 @@
   },
   "posts": [
     {
+      "data": "2026-12-21",
+      "tipo": "CAROUSEL_ALBUM",
+      "gancho": "VOCÊ POSTA TODO DIA. e ninguém chama.",
+      "link": "https://www.instagram.com/p/DhNZuxxgSh9/",
+      "likes": 0,
+      "comments": 0,
+      "insights": {
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "views": 20,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "score": 0.0
+    },
+    {
       "data": "2026-12-20",
       "tipo": "REELS",
       "gancho": "5 UI kits pra você parar de codar do zero: Canvas UI, Obsidian UI, Componentry, Spell UI e MicroKit UI.",
@@ -25,30 +43,30 @@
       "likes": 1,
       "comments": 0,
       "insights": {
-        "reach": 33,
+        "reach": 34,
         "saved": 1,
         "shares": 0,
         "total_interactions": 2
       },
-      "score": 9.09
+      "score": 8.82
     },
     {
       "data": "2026-12-19",
       "tipo": "CAROUSEL_ALBUM",
       "gancho": "Pergunta que se repete merece resposta pronta. Pergunta nova merece a IA.",
       "link": "https://www.instagram.com/p/DhIEaA5k-HP/",
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "insights": {
-        "reach": 7,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
-        "views": 28,
-        "total_interactions": 1,
+        "views": 29,
+        "total_interactions": 2,
         "follows": 0,
         "profile_visits": 0
       },
-      "score": 14.29
+      "score": 25.0
     },
     {
       "data": "2026-12-18",
@@ -124,12 +142,12 @@
       "likes": 3,
       "comments": 1,
       "insights": {
-        "reach": 151,
+        "reach": 152,
         "saved": 0,
         "shares": 0,
         "total_interactions": 4
       },
-      "score": 3.31
+      "score": 3.29
     },
     {
       "data": "2026-12-11",
@@ -658,21 +676,6 @@
         "profile_visits": 0
       },
       "score": 10.53
-    },
-    {
-      "data": "2026-11-06",
-      "tipo": "REELS",
-      "gancho": "Seu cliente quer falar com uma pessoa. Seu chatbot responde com mais um menu. 🤖",
-      "link": "https://www.instagram.com/reel/DfaYInUNdy7/",
-      "likes": 5,
-      "comments": 0,
-      "insights": {
-        "reach": 13,
-        "saved": 0,
-        "shares": 0,
-        "total_interactions": 5
-      },
-      "score": 38.46
     }
   ],
   "top5": [
@@ -724,8 +727,8 @@
       "data": "2026-12-20",
       "tipo": "REELS",
       "gancho": "5 UI kits pra você parar de codar do zero: Canvas UI, Obsidian UI, Componentry, Spell UI e MicroKit UI.",
-      "score": 9.09,
-      "alcance": 33
+      "score": 8.82,
+      "alcance": 34
     },
     {
       "data": "2026-11-21",
@@ -745,8 +748,8 @@
       "data": "2026-12-13",
       "tipo": "REELS",
       "gancho": "Esse reels foi editado inteiramente por IA.",
-      "score": 3.31,
-      "alcance": 151
+      "score": 3.29,
+      "alcance": 152
     }
   ]
 }
