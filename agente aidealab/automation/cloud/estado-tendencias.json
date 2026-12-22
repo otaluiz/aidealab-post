@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T12:33:09+00:00",
+  "atualizado_em": "2026-12-22T17:43:36+00:00",
   "noticias": {
     "inteligência artificial pequenas empresas": [
       {
@@ -9,16 +9,16 @@
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSTBkNzhnblcxaGlwRlRpZUE5WDJxNkdvNXJFUWVOeDh3RGowYW5nSjllN1dWUTlMOHZBOEhpY0hzcHp3RHB6aEI0NDNmSkdCTWZSM2k4Mk9GR3RIMkdnWWF5S3c3SGE4aUhTSEdMVkg1ODFXZzNLVm45MEtScWoyNnljWVBNRlZRZkRYWGxDRVMzemRhNnVfZGtxT0gtX2lKemcxZG1uNEpCUkxLUTV5a0FiUUE0Sm9LNjdrU3lNckhLcnhfd1Q1QjBwTTRrV25Jd2FHSHlOeHpudm5RWmdVUHBn?oc=5"
       },
       {
+        "titulo": "Agentes de IA para empresas: como automatizar tarefas do dia a dia - A Gazeta",
+        "fonte": "A Gazeta",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM20tRVNoX3daUXNSa3h4QmpCVzBibHk0TmtKY2hvNjhLM3JYUzk1Q2RseXV5VG5NQU1UNU5ZNDJnV0c0UW1IYkdpT3dkTDlaUTBBSWVMWV95MXlhbnRmWG9ZdmtZRGpEdlo0a3k0SXU5MmpUM2J6dFQwenV3R0U3Vk5kWlgySFZrS2l0RTd5YWp3anE5YzJqSVczd2FsbElmd0hjc0x6QjZ4TUo5SFU3TlRaY2YwYnhyY2pzUg?oc=5"
+      },
+      {
         "titulo": "Vivo lança hub de agentes de inteligência artificial voltado a pequenas empresas - Acia Araçatuba",
         "fonte": "Acia Araçatuba",
         "data": "Tue, 22 Dec 2026",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzRfY3pieTlYRUpydWNkSXJSa0JfUGxlRTRMRTllYzM3VGdJTmFUNzdBSDZfdm5wdmdZVFVzWmtjY0RsUFRENE1NMkdnTFFqTFN3RWZWM3pvLTd3anNiYXlhZUtFaTFnbHQ2NlZwSWFzVXFtZDJqME9GTVNWR0FBZG5hbk1FZk9BTmJwVUlDZjlCTjhBMS1nal8wTXJQWEtvR1lZ?oc=5"
-      },
-      {
-        "titulo": "Vivo lança hub de agentes de IA para pequenas empresas - Minha Operadora",
-        "fonte": "Minha Operadora",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUxVcmtWbGxWWU9uMkx2dU80azhUblpNbC1VWDU3a0JBMXJNUklUVk5abHh3aHdNQlNhckxZcTloZnRUWENFYTA1Y2cxT2pPSUE2Ynp2d19MTTE5ZXB0dHozTTd2cFFxMG5hV3VSVUxnRndBSmtfejJVSTlwZzk5dF8yeXo4eENWY0E3QndYWWo3czkxTmI1blVlaVdCS1JzZTFz?oc=5"
       },
       {
         "titulo": "Marco legal da IA pode sufocar financeiramente pequenas empresas - Contadores.cnt.br",
@@ -27,24 +27,36 @@
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS21Bd2FVYjA1WGo1aFc0bE5ROHoxcGNaZ3BqMm5SbW1PcW5vOXlGUy1TTjBtLVdQYVZrYjRhS0ZHbzh2M04tXy1LeThQRHBQUk0wTFNSU2ZtdmpMbXFOWjViblRsTW9HRm80Yk96dHd1eHUtQ0k4SnJsYmxiNkJldVdwdlJLNi1icG9MdXhBSDMzLVdReDdGZV8xYmdXRWI1MENaaTZ2THpnWWdkMlR6Q3VRcmZ5Sy1NczdRMzBnNXpkb2V1UnIwbUtmemY?oc=5"
       },
       {
-        "titulo": "Vivo lança Hub de Agentes com Google para ampliar inteligência artificial em PMEs brasileiras - Brasil Inovador",
-        "fonte": "Brasil Inovador",
+        "titulo": "Votação do Marco Legal da Inteligência Artificial ficou para depois do Carnaval - Inforchannel",
+        "fonte": "Inforchannel",
         "data": "Tue, 22 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2pTc05GNzhRUTFMaUFlRjAyb0FneVoxajd0N2J3Vjl0Z1lMdDZaZGwxTUY2Q29uM1pZR01EV2V4LVdVcVpza3dMODFvTUNoTU9QdlM3MEdBQS1JLVNpREFmeENic0NFZVQ1S2NHdG15UjFzQTNiUTBJUnhYdXpUaDJpSnEweHoxTGk4YTE0dXFMQkp4cnE3SEkyS2FQRnJUN0ZjUWlacVlFUnRhakU4Qk9IdTVhNFVHZ1pET1NuNG5Udw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0h2QjhKMC1PUVJNVVpPUTQ3amNtWFY3R1d1Mmt0ZjFsUURwZGJ6Q2tXeFFOYzhnRHZ2aTJtRFUxNnQ3LUx0ZDRuWDNrVkJmeHZBNnRFeVBld25RQjRiQld1dGgweVVrRmpTbVVlT29QbHdhQ2Y5czFpYWp0ZnNSNV9TVkc0WndaZWdnaFEwb2dWZUZ4ZC1YQXVnTWZHY2M4cFdOaHpfVk9NTDNFaFF2VzZuaVlqRHR4Q2VB?oc=5"
       },
       {
-        "titulo": "FecomercioSP defende ajustes no Marco Legal da IA após adiamento da votação - Panrotas",
-        "fonte": "Panrotas",
+        "titulo": "Vivo lança hub de agentes de IA para pequenas empresas - Minha Operadora",
+        "fonte": "Minha Operadora",
         "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMU9uZkx6Zl9oQ1lRZ3ZCaVZRTmg2cnJ4N2hWNWNEaE5jSlhhR0hseEtpZDBlUHdXcFdOcjJSZVVlSDMyR21iMDZUOXZwNkdJcE15RXJSV3ViVDdIaGszRzRuOElnRkI2dVdUaGVCcW9zSTZBS1JST294aC1Dal9zZkJTTjdzRklJRThCSmhha0hGVTU0dnoyUlRaQVRpX1oyUWlpdUtfbGxRX3EyQkJzc3V4TGJNM2lzUm9uY3NMWW56ZUZJN3MyQUJKdkt5T0NLMFBOVkMwMm42aVZiMjA3YUdEdENIZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUxVcmtWbGxWWU9uMkx2dU80azhUblpNbC1VWDU3a0JBMXJNUklUVk5abHh3aHdNQlNhckxZcTloZnRUWENFYTA1Y2cxT2pPSUE2Ynp2d19MTTE5ZXB0dHozTTd2cFFxMG5hV3VSVUxnRndBSmtfejJVSTlwZzk5dF8yeXo4eENWY0E3QndYWWo3czkxTmI1blVlaVdCS1JzZTFz?oc=5"
       }
     ],
     "WhatsApp Business IA": [
       {
-        "titulo": "Da automação à resolução: como medir o sucesso da IA no atendimento - E-Commerce Brasil",
-        "fonte": "E-Commerce Brasil",
+        "titulo": "IA na sombra: riscos e oportunidades para empresas - Portal Contábeis",
+        "fonte": "Portal Contábeis",
         "data": "Tue, 22 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0tLT1NnMVdmUTFzb0FTQ0hXQkJPdEJaZzJQX0JXOXpaQ2E2dnc3WXhUQm95XzBDU05xODluSHhhNWF3MGdGMGVEQVhwaVBBMm4weDBObjIxdUM5STVXcU9NdmoyR2JRbWJvNFRrTWo1aUhNel9IQUFYYnhsRGZMNFZnODZSbktnRVdyNUpWU3U1ZlpGT2JqUW9YQTlEa3JzQkJzZHZWNktFZXNpYWc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWo4dXZRWF8xQmpJZzlQNGRoejRFbnRjWFVHTFVIRlU1N25JalRyZUNEa2FRN0J5UGhiY1JobUUzdUx0YXpITGt1QTFJcHl3Qk4ydFprcXB0TE9FZXc5RUI5TjJYRVZGQzM2SnNIYnVuSmdrZFZzeXpDV3dnaWZVaG5VdGxNaVZUOWZ0VkM0Rkt6SFVsY1NlYWlB?oc=5"
+      },
+      {
+        "titulo": "WhatsApp: pedido para bloquear Muse na Índia - ativovirtual.com.br",
+        "fonte": "ativovirtual.com.br",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX1RMYXFIZF9NTF90Z0hJTW9jaWYtUHc4Rl9SY0E5aS1Ld2N0OC1CbVJ4QWdLaE05Q1otZDZJcmQ5cVNNNVhkTHAzcFNyTGM3ekM0LUhDRHJYZmxpWXlSLU4zcGhKQVhKZy1wWUZnQ3RpT3BRTnIwMzBaX3VfdU9GbkNDWl9sM0pwRVhVX0RMVFpFazBY?oc=5"
+      },
+      {
+        "titulo": "Nove profissões de IA que devem ganhar espaço nas empresas em 2027 - Exame",
+        "fonte": "Exame",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSU94Yi0xekxZUS1NQmJVTExXNDFFcUw3VFFMRnJCSVBLNGtxRUkyblNFbnVrQ1YwUU1zNEVYbXJpQVNpZ1Vra1VyQl9NMWlPS21PZzdDekZtZVNNODFvMU44WXNqeERfSS1hN0FPcHgzOWNSNTZlQjRCc3pfWW1aZnAtVGw0X1BNb0NkZXE2Qms5Z0lEZ05DdVB3?oc=5"
       },
       {
         "titulo": "Efeito prático da adoção da IA em médias empresas ainda é tímido, diz estudo da Live University - Pequenas Empresas & Grandes Negócios",
@@ -59,30 +71,30 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUTRwajZDc09jZ19Qdjg0aDhBMmdVb1N5NXNWSXRycG1ETTg4U3h1cmF2bWw2Znc0Z1NJa21ZVVhoWG1YVWgxRFZjLXFrUXBuaXZiN0tLMTRkTDNrYURlY2xyd2hOZVFyakdHZjFyOEtSaFhQVThqUTZQUTJTVUFKWmIxNTVZZ3prN0pwaEk3bWxnQTZGMlBEaGFUMG9SWnNvMFRFekg5QnZ1MGNVOV94SnZ0YWFOYkVvNDdz?oc=5"
       },
       {
-        "titulo": "Vivo lança hub de agentes de IA para pequenas empresas - Minha Operadora",
-        "fonte": "Minha Operadora",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUxVcmtWbGxWWU9uMkx2dU80azhUblpNbC1VWDU3a0JBMXJNUklUVk5abHh3aHdNQlNhckxZcTloZnRUWENFYTA1Y2cxT2pPSUE2Ynp2d19MTTE5ZXB0dHozTTd2cFFxMG5hV3VSVUxnRndBSmtfejJVSTlwZzk5dF8yeXo4eENWY0E3QndYWWo3czkxTmI1blVlaVdCS1JzZTFz?oc=5"
-      },
-      {
-        "titulo": "OpenAI apresenta IA que ouve, fala e vê ao mesmo tempo - Fast Company Brasil",
-        "fonte": "Fast Company Brasil",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjZUTm1VUDNlaHYydHE5TFdhQ29fXzFXLVdXWWVaYWtQQVBVbmR5TkM0ODhjVGNibllLN1hwV2lQUzFLWnI4TUptdGhBVXBiMWx6MHJGanYySnRJN3hiRHAzeTZYanZ4YXRXal80VTVGMDM0NnBoYXFGUzU1LXQyVjBWamlubVV6?oc=5"
-      },
-      {
-        "titulo": "Como desativar o Muse e a Meta AI no WhatsApp, Instagram e Facebook - Metricool",
-        "fonte": "Metricool",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlTlRRM0E5WFlrWnlDY0RBQmdiV1hHS2s0UEhjaVZkcElId1Q2WlNTT0tpcUN3MzZMbVVoZjB5a2V3UU13RmVoTWpDMTlocXA5ZFE?oc=5"
+        "titulo": "WhatsApp enfrenta investigação antitruste na Índia por banimento de agentes de IA, dias após ordem no Reino Unido - Cryptopolitan",
+        "fonte": "Cryptopolitan",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS1ItYmlQQnl3cW1BY3hHRVVyaWNBWTl5a3FQR3JRZDlpNXozWHVaQUJheUl1UENZYWJPS0xMY25oMWVVd3hTem8tTjRZdXNURW5rTU85LUhCUVdiaXAzN0hwcFhKSTE1ZXYyelNCMzVLSmV0QkM5c20ya3k4VldLQk1B?oc=5"
       }
     ],
     "Instagram novidade recurso": [
       {
-        "titulo": "Supremo nega novo recurso de Jean Oliveira e confirma: a inelegibilidade continua valendo. Entenda por que o STF considerou que o pedido não cabia em habeas corpus. 👉🏻 Esse texto é uma prévia, para ter acesso ao conteúdo completo ACESSE WWW. - Instagram",
+        "titulo": "A Assembleia Legislativa de Goiás (Alego) aprovou, em definitivo, na segunda-feira (21), projeto de lei que institui o Dia do Advogado da Saneago, a ser celebrado anualmente em 13 de setembro, data de criação da companhia. De autoria do deputado esta - Instagram",
         "fonte": "Instagram",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JT1Rtc1hTVjBxVXl2Z1pjYkRHci1wR0Z4VExQTXk5a3ItN3pJV0xJZGt1eFhDa1owTVVhUE52QVc5SmlNc29HdVRHSndSa1RNcWc?oc=5"
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ScnRSWENONUlCMnphcllkZ0VhQnJZMlJzNVJqM3hsZnAwQUpVTlVJSllmdGVJdTRDVXU5UEk1VnFyZE52NVpOWE5fMGpTWV8tV0E?oc=5"
+      },
+      {
+        "titulo": "Spotify trabalha em novo recurso para te ajudar a escolher as músicas perfeitas para sua playlist - TudoCelular.com",
+        "fonte": "TudoCelular.com",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnl2T0U1MS05QXlFLTcyNlB3UXdhb3h0S2hPMnI2RFRUSnFPUDFKUWtMNlBDbHlZQzlHZ1pwNjNIYnk1M1AxUnZrVTZ0N01OeHpPUG5PVi1rd294UzltRXJ1bVYyRnQ1RnphNU1BWGxibDJzOWlnMXBHVWR2S3VUOGJXWVhhaFJWV1VZQVZ3UEc4cGlOaUtTQmJmUnU3ZXBY?oc=5"
+      },
+      {
+        "titulo": "Cuiabá e VG podem ganhar mais recursos com novo imposto em MT - VG Notícias",
+        "fonte": "VG Notícias",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMl9SdnNxa2licDRfeGp1MDc0eDJGdGNIY081ZlJ5Q1g3TUs1UlJDVEhSbFY3Zm5wczF4Rm1MbEpFUHlSMVBra18zcUo1WnFFcF82bFVZdG9hRjEzVTdTRi1RNWJJWWRRN3dlQTc2OGI5Q2lNOGNvOWpTNnZoNVdXQy1VZnEwc3BLSzlDYWtOUGdESDFQY192c05RNkZTeW10dE9mcVBhQ2VZa1k?oc=5"
       },
       {
         "titulo": "Baixar vídeo do Instagram com o Snapinsta: o que saber antes do download - O GLOBO",
@@ -91,28 +103,16 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQakYwNjJFSk9qUUJQTkhra0dWZXdGT0d1eEZzNnpid2RRd21ON1BHVmg5b2ZqMUhIUHkzc1ctcUU5SVBwNV9aWS02U3lGSjNyY3ZNbE9DSTgzNWpzd0oxOVVaWWVka3FHNUdvWmEtaE4wakk5ajlMVVltcXJGRWQxcXJ6RjdJbVVfRVVYLUx1aEI1SGdnNnJITllrU3VLdnVGeEs2NkpnSGNObmtlUWloamluOVEtbzdZX2VfcUlpcDZHdlctaWU1OGFpRnE4OEhvdXBVTEFBcjVNSU5MY3psU9IB7wFBVV95cUxNcTNfZXB4UDc2dFRXLXAwSjFKZ3BRNFRVU0hqWERGTEpkT3hNWVdPS3dlY2FZck8tNWxwVzJ5R2xIX2hWMGZrT3NuRTlOMGcwQjNNeHZ4aDY4QUFGSlJ3eHlSOWxDYVpXTWFZVS1Qc0JMZDFDcWY1RDRmTjFpQTJ5TFdjeVlhb2NjOFp2LUlPMXliREs2RHRacXN6d2UwNFgwcTNObmZnRzNYdVhNUDlmaGtmUTBLR0U2Q3E0MWYtUGZvNEZxanBuY1Q4RDFxX0RfS2hENURZR0ZLRXh6ZVlRZkpfMlJUbVB3RkZHTU9xNA?oc=5"
       },
       {
-        "titulo": "Meta poderá usar conversas com o Muse para personalizar anúncios no Facebook e no Instagram - Folha de Pernambuco",
-        "fonte": "Folha de Pernambuco",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNnpXZXItazU1emtXd0pZaUE1TnRlckdmWHNCYkRiSXpEOEZvUXhyWVRhSnN4STdlaDhPazM0MkNXR3U1NXk3MXBEY3hfRUtydWs0eHZCRmpvRTA2cmJ1dTJYZGEyc0RwcTJhRDZYYmpaSFZsUDZXa3NNOXlxZ2RmeERzU3EyVEpudjJacDFDcDZnMnJGZ2dzdlZhMmNtLUtOUWtPZkZ1blZsVDZwZ1owanU5ci1zSWluLW1BRksxSDZDS3FuZTdESkVqdU1UWTNKQ3kzbnBvd2d1T2Q5Q0NJSXAwLU1mQ1pTZzFN?oc=5"
+        "titulo": "Agência de Comunicação - LG Electronics amplia colaboração com o Google em software automotivo - Estadão Blue Studio",
+        "fonte": "Estadão Blue Studio",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS3pMblQ2cmotTEZ4YUpZakZnc2E2cWZrMzRZVERPMzQwR1VnUjBhSG9Dd1RvTnNhY2VyR2FSanp3NElIQ3VJcEc1T2N1WWVmOWdYQUEtWFVvZWxOR1B3dVNSTkZobXhjUlc1ZXpGYjd2ZnBzVUhqSEJkTWY2b1I0NjdnY1NaQzNKa3lQVHhfOGotZmtlNXpzRlhZM1V0RktBSXJDdF9sRWRmSExUaEI5Z0p6MEhmRUppTlFGUUhYOFRyLVdSN21WekxZYWgwdk80Mnh6Qg?oc=5"
       },
       {
-        "titulo": "Meta vai transformar conversas com inteligência artificial em anúncios personalizados no Instagram e Facebook - Times Brasil | CNBC",
-        "fonte": "Times Brasil | CNBC",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNS21IeFpIVTBtaUlvX05ZUnBQQW9mYXB5RFdUZHZaQjJiUEJjWHZ1M2l3MU5ueFRpdGc5b2FBMmx5ODhIMW5pWVByRVRGSWFoVkRSRzFPQUF4RUNlSy11dG45d0l1X2xocEZpQTBQaUZOdUZiSV9tYjQ2RVZuOHhDbFItbnlxUDdfc0M3cUVuMkFCSWJ0elhZNjhueHFBQ005MTVLeHQ2RVFQVzFFc1Vwc3RLdHFBS2xzOFR3MDU3Wl8tbUF4TndmRkJ3eVlIQ3JlZW81dURrTWl3SmJnN05VX2dieDNGd21xTWtEX3dMaUZyUWVKRHFIU3FQeTV5OHFmbWN0bHlkdGNmbVE?oc=5"
-      },
-      {
-        "titulo": "Muse vai compartilhar seus interesses com Instagram e Facebook - Tecnoblog",
+        "titulo": "Muse agora pode conversar com agentes de IA de outras pessoas - Tecnoblog",
         "fonte": "Tecnoblog",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYTRqbGIyX09kb1VzeGM1dTlaZktRVFpndlNzTnpIdWFTQ1pTUTRtZ3VvQ1Q0Vl9MeEptaU9acjZfeTZ5ZjRYTWdCTzlRLURlY1Qwd0E2aDJKR0xDaVdDdk5USXQ1TEQ3aS1aTlM3dFVnUmVuelBjdmpzUnJvX0VqZzFzc3BvQ0MyMEZvWXlPT19MSzlnOUlGYlh3?oc=5"
-      },
-      {
-        "titulo": "O Tribunal Superior do Trabalho (TST) fixou tese vinculante estabelecendo que a ausência de juntada das razões do voto vencido gera nulidade absoluta do acórdão, independentemente de comprovação de prejuízo ou de requerimento prévio da parte. Con - Instagram",
-        "fonte": "Instagram",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Y1VZT0dVb0d4WmNXYnpVc2drM1R5Sl9Ka1IyUU1JaFE0V0dYQXpCSjUzcmt2LTFOSWdRYWY0T0d2aE0temtWVC1WOXIzZEdHOEE?oc=5"
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmtOVnB4SzBCN2ktR1N1cmZaM29mRUdzdXZYbTlmLURST0VwcUZZR3p6eFlQMDdsLVE2NTQ3ZEswM2hBM3dzUFVhaFR3aFZ2S3N1blR3VUFtd25pUnhIWGpCZGdZMldCOGFjbzVuem5Pc0tOcXVfb1RIcy1ZdjZkYkNGTV9BbnhfbkRxNW1UejlFYUJnZzNzaw?oc=5"
       }
     ],
     "Google Perfil da Empresa OR \"Modo IA\" Google": [
@@ -121,6 +121,18 @@
         "fonte": "Agência Pública",
         "data": "Tue, 22 Dec 2026",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaC01RWZVRHRhRFkxZ3lqeFRaZVhFSUhWT2Q5MkNTMnRZcmZDdjBZenRHUktOUGdSYzN6R1g4eEMwY3VXS1hKZHljZHFPcGxHWVViZ2owNV9MelM3VmZLRHhpbGVCNHJUWWFDU3JnSXJXRTV4SGt4ajJ3UTNaYlplbTVzNnZ2V0NmRXFrb1NEU3VqVEx1TVQxX3NKVHRxXzTSAaQBQVVfeXFMUGdXZ0NGSXBwZ1oxQTU3NXpkTUNmSG1xSlFZX2pjRU82OFFOaU1DaEhIS3p6T1FPSHBvU0tSOU5RY3pSR2U5N1UzM1VlVndTU2VRWTBaekV6dl9XRTFtdU5EYkoxRy0xV041dGhtT3JrS2lEU1hKVnd2VTBUMkFFVWVCN0sza0VFRmVFeUFodFpubXB1aDlEU2NZNmJ6VFhJT1RRdzU?oc=5"
+      },
+      {
+        "titulo": "Google admite o óbvio e diz que esta dizimando a visita aos sites com sua Busca por IA - TudoCelular.com",
+        "fonte": "TudoCelular.com",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczN5czBjb1pYYlpjM2JyaG9PWnR5Z19UV1BtS252VnduTTdyTTRJT1UwYlk4Y2xsZ0hqeDdmU21ObHd3WUoySEw1dms2R1FiblhKZnRmakRiUnk2VDQ5NDVmMFNiZ1VHcUxYTFFJbkVLdGw2LW51ci1SOVRqNER1Z01CblZvaUxULS0ydHdpamFaQm5QT1Q4Y1RDV2hablVRSkFJ?oc=5"
+      },
+      {
+        "titulo": "Busca com IA: Google apaga post com queda de cliques em 2026 - SempreUpdate",
+        "fonte": "SempreUpdate",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xYktfcEplY1Ywd2FjbHJzZS1TcWNrR056cE9MMURjUS1YRkx1Q0d5aThoOUJWT0ptM0RNMWYydWtwUmIzVldwVGFORzhFTkNHcGV6Z0N4UnFYQmVGc2Jmcl9adFREZHdveEJiNnlMdWt3djUzMEE?oc=5"
       },
       {
         "titulo": "Google investe na Galaxies, startup brasileira que testa anúncios em consumidores simulados - Business Moment",
@@ -135,18 +147,6 @@
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUVdKSE5peGlZTk9ydTVSbkVRMm9VZkpGTHp3Y09LMVpmUjNDbnFuX3NHQU13dFVienROUVZOUVdxYklmaGhwQ0g4S0w3dzBXbkNkVHRHVkRzVVp3S2h0SmJwRVFpMXRUWjRZUEI3NXFCdmdzOE5lVnVtUzExVWwtbWtoOE1BQ1JzX0tjSHZjZXp0U1czX29iVFY2ODQwdEFDbTlUTlk2bFpqWFd4akMyVnNlZ3Z6d0k?oc=5"
       },
       {
-        "titulo": "Pesquisador do Google deixa empresa e alerta para riscos do avanço da IA - Fast Company Brasil",
-        "fonte": "Fast Company Brasil",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmRyRDRSaEtuQW5MZ1J4ZllCRDFYY3NTbngzdGIwdkZKaklsWVpYaW82M0t6cGxaX3FVZUdDVV9Qam5MdW1hNmdvZm5QQWI1Q1hrTURnSFJibUJEc3hURXl6QkJGbGdEMkxXeGM3MlVtOVBJS3REV3lWaml6ZWpZRGhRdmRVLUxGR2x2NkM3WFZVOEVfSl9HcQ?oc=5"
-      },
-      {
-        "titulo": "O que é SEO local e como ele ajuda empresas de Sorocaba a vender mais - Portal Sorocaba.com",
-        "fonte": "Portal Sorocaba.com",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yaGp5X2tHbEFuNkZBZ1BxSnlWYXFsak5TUEx3NE9Md0hEaHlFeDREQ3ZFMzM3UWYxeWFnQkttaG1FcjFhOEhjSEZaeHZ1bWlndTQ5ZXBILWpPdFRxVXhDUXRQSi1Qa2FSSmYw?oc=5"
-      },
-      {
         "titulo": "Falhas na segurança da IA levam o segundo engenheiro do Google DeepMind a deixar a empresa - Valor Econômico",
         "fonte": "Valor Econômico",
         "data": "Mon, 21 Dec 2026",
@@ -155,40 +155,40 @@
     ],
     "marketing digital pequenos negócios": [
       {
-        "titulo": "Natal e economia criativa: como faturar com a identidade maranhense - ASN Maranhão",
-        "fonte": "ASN Maranhão",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaE1Yb3pIc0syam10SGM0TXMyTlhmLWo2OTk4ZUozRWg1ZkhEUGdRNFZQbTdkc3FwaFFhaFQ3S05zc21sckFQbGUyT2wweHpZWkJuTHdUNzUxYXNiclVyQUZ1UnM3LVFGdmxJZ2p4VkpVX1hkek9VTzY2TWF1SjBJSFlIdGdOb0xUc1JJTHh4LTc0LTU1MTVGdmFkWk5kcFh1Q2FWdzF6U3YxbXR5Zkt5OVJ3NWZFajJBUUxvY0FB?oc=5"
-      },
-      {
-        "titulo": "Stone recebe US$150 mi do IFC para ajudar pequenos negócios na Amazônia - UOL Economia",
-        "fonte": "UOL Economia",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTBTZy16QlRMUW5GcDhhQXJVSUVwdTg1VjJKOEhrRm9uYXVEenFONVhnT2dwLUVTMXJHemI0MlBYVmVCNTNKbWZHWmRuUVVsU1U0Zzl2NVFITVYtRS03eFY5ME53Mm9SVmNpRDRGVk5Nb3Y0ZXBIdUZiS2JUN0tETmVNNmpYbFB2NFRiOGg5aEpNS2tQSmg0eUFCc1RUZG5RcDhUOVJmbnJXcW5YME5fMTVVZXd2M3dXSVJzaXppVGYtSnFCSzFyWlFR?oc=5"
-      },
-      {
-        "titulo": "Mulheres influenciadoras se reúnem em evento na capital: fortalecimento do empreendedorismo feminino é meta do Sebrae Rondônia - Expressão Rondônia",
-        "fonte": "Expressão Rondônia",
+        "titulo": "Balanço 2026: Desenvolvimento econômico e inovação impulsionam novas oportunidades em Aracaju - Prefeitura de Aracaju",
+        "fonte": "Prefeitura de Aracaju",
         "data": "Tue, 22 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYkhvd2VRdGplRzIxaUEwNG1EUHNXWFU3QlFQOGMzLWViYTlEcFFTQVlyOWNBVU40ZTR4TlRTdkZjRlFqVXhRYk5mNEptbE1oaVBVMFpPVERHYXZhbHR5QkZwTjBHbkR3RnVFX3lpaGdORm1TdWtDLVJ1eXV1QzlOYlRTc0llaDAwZTlVUEV5V1NpSVoxUW5tU3lEdHphZ3BDZUQyTmpER19zeE8zZ0diNmhibnhUNVJiZGpnNlZhVXRhbFdiZFJ4ZmVPQlJ3cUhSRWVGYXIteXNlU3ZqWmNqQXVmeG0zcUNGWWxxYndEYzM?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc0h1LVlSSzN5QWw0Ujhkd0o0SHJBMEdHWEhsN0JDM2dsX0JOTzdlMzhvOVZtY2VPa1F3cXkxaTJYcmJISWM4bmJVRUdndVRVVjFYRkxiY0o5ZVliVTJKT2VMdE5OR2w4QzRtMDF6MUd0Vzl0X3VsZFVuRDNHcVBCRTZOSGxRNVRBQ2Q2WDQwd1VreHpnbHdrMlFYMHU2QzFjS0JsSkQzOTdnQVdPb0VwQUgzLXBGWDEweGpJOFBiRjV5OUt4a2ZhSk44UHpPSndVU0JRdg?oc=5"
       },
       {
-        "titulo": "Consumidor deve gastar R$ 267 por presente de Natal em pequenos negócios - Hora Campinas",
-        "fonte": "Hora Campinas",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFJKT2JqdXJ4SnVaQy1jQ0VvVUlScERlZ1BtTEdXMHpzME44ZmcyZklER2RqOFU1akZJOThHUXJRYnUydXRHcDk0YWw1eWt5UUFVeU5FZGg5NF9OSkpxa2xrSjFWN0RFREdiSzZJUVdoNVRTRHFtWFhlTjZSelA1YjdReWVUNHotMnMwME56OXFvWVBuZFY2UU5fZWNlWDFVQkE?oc=5"
-      },
-      {
-        "titulo": "Sebrae Rondônia reúne influenciadoras digitais no projeto Empreender Conecta - Acia Araçatuba",
-        "fonte": "Acia Araçatuba",
+        "titulo": "Loja virtual própria perde espaço entre pequenos negócios - Valor Econômico",
+        "fonte": "Valor Econômico",
         "data": "Tue, 22 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDZlaDh5RHNXREZ4MzV6Z3BoQTVlcjc2YWQ1MDNfRHlteG02WU9NUzI3NGd6WGVBcWt5c1BxeWhRNDZRdVFYdm1qYnEweWM3UHUzOWJxVFEyZWlIbmF3QmJVdHhlT3padUN4ejF3Tlc1eHRENWRTMWNaQUFXLXpzVUZzdzlwQ0s4LWZlVXdxMjhyMWFjUVJOaW5VczNzaHVW?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3FGQTkzbmJVYXFYRGRPaVBXYnlUQk9OLWIwdGlYS0N5UllBNUY1ZWlxamhpanJPRHptR3NTRF9RUWRQQlRLZHJqb2cyeUdzZWVPYk1SNk1YV3EyZmc4b3BMd0x1bndzbmFTNnRJN3ZTTDk0QlNIVFhmd3Ftc0t0a0FVLVpDMGFkMVhpSnAtV0hXNktLYlUxdW9VaXRCZWo2eUdCdVNiNE9aXy1qY2RPMHdDR21DZjNwY3NpRk9DS2RISFXSAdIBQVVfeXFMTUY3WlpNVnE2ZEt1dFhVVDVBa1hJMG9rQVlWNVIwckpHZ25BbGVPRVNfNHI3WDlRQkxSTm5ELWRGZVFVSnRicThIcTRJenJXZzRmSWVPTkhNUlN4ejVSaXljSVZqYVI1bW1kTUliWkdkbTVUSTRIMTl5UjdsV0Z1UWJIbjZ1M2dKWlhWZndWRDhtMkotTTlMMi1QazJEVDNOMHFHVFVXai1RVkoxaWNtVXNJUUFWLXBvLTZEdW5KSG1kQ0thbkVpdGp4TEp2Y1JJb3Nn?oc=5"
       },
       {
-        "titulo": "O que é SEO local e como ele ajuda empresas de Sorocaba a vender mais - Portal Sorocaba.com",
-        "fonte": "Portal Sorocaba.com",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yaGp5X2tHbEFuNkZBZ1BxSnlWYXFsak5TUEx3NE9Md0hEaHlFeDREQ3ZFMzM3UWYxeWFnQkttaG1FcjFhOEhjSEZaeHZ1bWlndTQ5ZXBILWpPdFRxVXhDUXRQSi1Qa2FSSmYw?oc=5"
+        "titulo": "Anúncios no ChatGPT ganham espaço no marketing digital - eMóbile",
+        "fonte": "eMóbile",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjZjUDB5OHN3aWxkdFM1S05BVmRJdnp3bUdBd29QZ1d0eThHNDF3TDlVNkh4XzZBNUp4NnBZSDBlUEZUTHBJTE5lX0tIWU9TdC1DX0poci1yUHFzRjFhaDF0ZzMyNVQwdVJ5OTFZSklURVdIVjlaMjItZ2V5MC1PaGh6eU1uTDRCVUFRV3dYckZNa0U4?oc=5"
+      },
+      {
+        "titulo": "7 dicas para integrar marketing e vendas e aumentar os resultados do negócio | SEGS Portal Nacional de... - SEGS Portal Nacional",
+        "fonte": "SEGS Portal Nacional",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3JHVm1WRFFWMmdtX1FSY3dOTnd0dGFpcGNHME02UlNhclNsRld1YUVrX0VzOEhNcVZHdW0wQ2I1NjBpWGp5X2dlRExzYUhsZm9RcXNXeUdSbEhibDlLQWhKSmFoV2VMRVA4NzBiUVBWNks2aVRhZmlRVFBhMWJGYy1wQVdvRHlSdzV1ZnVXd2F1Nl9mWnJoMy1QaEFjYzBGTnRHQXRXYURTWXFUWVFVUmhORmVQQdIBuwFBVV95cUxOQU1mZHgtZGtyRzlOLUlKZzNyWWthaHNVbEFrVm9jaDQ1V2E1MzZZdEV0ZzIwVDloZFl3eHRZaUgyc2hCUUgzTFI1YjhTY0F4bENZMjdWaXNkd21BZ2cwOWFkU3dyYkk1dGljWlZUT05Rd0NPcEtFUW4taE1sZGJlQWtkelk1NUZLN3Rjakw3VWUzQWVib0tWSHFpRFhaU1dGZl9MeE16Vi1vTk5QUWIxazBUYWpHZHprdnUw?oc=5"
+      },
+      {
+        "titulo": "Mapfre projeta superar 400 mil apólices de seguros inclusivos - Revista Apólice",
+        "fonte": "Revista Apólice",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVRvU2t0Y1h5T19CTHJJYUp1a1JQZ2FVQThRaXJOU0pXbWlhM3hMdzJNTUtMZXJ3SUpqQTgtR1BaUE4xWjQ4U0pMdjJiMGZ0ejRCVTlxMG1jZkYyQm5kQkRBUjJTcDE3dDlfSWlKbUh6dnV1OXFTU3g4TEhmMllmbk5NYXhhU1dMbWNnR0FjRDM3Tm1vb3M1SzNlakJ4MUxURlE?oc=5"
+      },
+      {
+        "titulo": "Novo programa Vem D+ vai oferecer capacitação digital gratuita para ajudar donos de bares e outros pontos de venda - niddedigital.com",
+        "fonte": "niddedigital.com",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ0FXU1RqSFp3NENPUVdaV0M5R1MyWS1XTzdXUlZTNzZiSC0xS1JvODhXTmkyR3hiLVNSb2kxS1Bmc0dZWWcxZDUyREgwMzlEVFM3S3J0ZWZZVFhxNFJKczgtOEVTUVdmV3NhTENvS21IX0dfRnpLTlFGdF9QR05JcTBYcDcwWG43c3RFU2RPTWhja2JoNTZyQ2FYMFNSdFRvY2YtcU1IT0EyRFJVSVJhbG4xdU9JVVYyUXBBTFZ4Wm5xVFZoQ2RnQ2V6aGxqSmhSLUF4cGtn?oc=5"
       }
     ],
     "ChatGPT OR Gemini OR Claude novidade": [
@@ -199,16 +199,10 @@
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXJKTlBsQmJtcXUtV25oRzBtZGx3STB3X2JreVdlaXZoYWhRaDVwd0hCbEVyajdnaklNSFY5eDFTRmpaYWtQaUlhUWwxTFVuM0ZnVlg0Q1dFSlRNMk1OckxnSko5ZkQ1T0xUQ01WT3NIUGkyOVFTamZDVGlFY0ZKVDBJZGM3dFXSAZYBQVVfeXFMTjc2dUc0UGF3dGlXcThEYTJIdmhjLUNQX2VrSV9TLXpMMEFNanB4aTZ5cnIyMDhNV3lYakZaNHVWZWo1TVFXZlI3S2dMM1BSYU9acFJ6Qy1QY0JJVGJxNXh1akc4M1FVYUFtSWFFSGMtd2tDU2gwWGgyRXJNZDRtU2hsMnFXdkJ4eG5ocmRfdXQ5MHd3Yld3?oc=5"
       },
       {
-        "titulo": "Anthropic lança Claude Opus e Sonnet 5.6 - Exame",
-        "fonte": "Exame",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE1aUmRLQUwza0UwNDdWeUpyNWdsaXFUbnNtUVhuZWRsMjJSRmVCcUJGd2FqZk1uamlLZ2I4R2YzQS1UVUkwRFhQOUpubWN2MmhzVHNhdjE1d1ZVb0JfTWNvanNadTUxSUpfZzZmODZlTGU4ZlRMZVlJblRrSUhzbXdsVEJWYWxDSjh0X2xhM3JvMW5DeWUyTGp5Qk1Qc0tMZ0psVnA4SmhBZTZWOFE?oc=5"
-      },
-      {
-        "titulo": "Claude 5.6 traz Sonnet grátis e até o dobro de uso no Natal - SempreUpdate",
-        "fonte": "SempreUpdate",
+        "titulo": "A Anthropic lança novo Claude líder, mas por que suas ações caíram? - BeInCrypto",
+        "fonte": "BeInCrypto",
         "data": "Tue, 22 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BLU1nU0FxeDd6czJJN1dIMUltMUNEM3dBMzA0TU9welpQS2gxQjRKMkhPcWpUSFZidV82NWh4aDA2eWNLZTBVaWlJZTFsN2w0VkYtR0I5cUJUZHZWdjZsazFTbVJTOHlaVktnX0NmaXY?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMY3BEdGVEY3VsdGxnd2s4NnVCZFNYcmU5ekRhYmZFTktHQ3RpUUNPbzVwYWY5UDdqa0E5bkFMdG9jZEZvSVRTS1JteTlxWjZMY0FMUnBIUUc0N0hmX2ZPM0tpZ3BscXNVMHU4ZmRENG1LUQ?oc=5"
       },
       {
         "titulo": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com foco em código e raciocínio visual - TudoCelular.com",
@@ -217,16 +211,22 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWko5X3FjY3FCS1lIRFlSWFVKTVp6NnFOejJoX0RxVmlrS2tjcXpCQlpRUVFvb3VjSW5qQlFRS3dMM1VSQ0VScGtjTHBtckVmcUdqRWQyblhOMUZEb1JzanpEMWs3NW1DRm9KdWV3SWdjN2daTm5FcHpmaGlTOW1VX2I5cFF6b2puOVhrOE1NLTRTSWdwRjd2SFhKR01mODV5dnZ5Mw?oc=5"
       },
       {
+        "titulo": "Claude 5.6 traz Sonnet grátis e até o dobro de uso no Natal - SempreUpdate",
+        "fonte": "SempreUpdate",
+        "data": "Tue, 22 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BLU1nU0FxeDd6czJJN1dIMUltMUNEM3dBMzA0TU9welpQS2gxQjRKMkhPcWpUSFZidV82NWh4aDA2eWNLZTBVaWlJZTFsN2w0VkYtR0I5cUJUZHZWdjZsazFTbVJTOHlaVktnX0NmaXY?oc=5"
+      },
+      {
+        "titulo": "Anthropic lança Claude Opus e Sonnet 5.6 - Exame",
+        "fonte": "Exame",
+        "data": "Mon, 21 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE1aUmRLQUwza0UwNDdWeUpyNWdsaXFUbnNtUVhuZWRsMjJSRmVCcUJGd2FqZk1uamlLZ2I4R2YzQS1UVUkwRFhQOUpubWN2MmhzVHNhdjE1d1ZVb0JfTWNvanNadTUxSUpfZzZmODZlTGU4ZlRMZVlJblRrSUhzbXdsVEJWYWxDSjh0X2xhM3JvMW5DeWUyTGp5Qk1Qc0tMZ0psVnA4SmhBZTZWOFE?oc=5"
+      },
+      {
         "titulo": "IA: Claude amplia tradução em tempo real e novos comandos de voz - AJN1",
         "fonte": "AJN1",
         "data": "Mon, 21 Dec 2026",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjZkNDFrUXdYaDJMbmZwdnY5aGNCZUowMTZncjNVQXdFVzVTb3BJdVZxWC1icnAwUUxUa0IyeWptY0l4WkwzNFBidDFHOWJvaWZ0dVk5RFAtMDNHZXNaYUpObmd2YWl4NktvNVlWUlcyZjNkWTVoSkRXbXlCOGZTUHVyYl95RHRQRkNiRw?oc=5"
-      },
-      {
-        "titulo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google? - Canaltech",
-        "fonte": "Canaltech",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTC1qNzF1M3hoRVF3RUhHdzRzY2puSnk4RjdkLW9LU0lRY1c3UUlTMG03T1g1UklUSmxhZGx5cWwydE0xUTF5TTcweWRHYUhrZWdJVEl6WE5EU3Y5NkFydWFrSE9BYlN3THIyMEJKQnFNS2x2b1B2LWl0SW9hRWNKWVI2LUhITmlpQ29jTUZscm9LMFlaejl3c0RuamhSX29KeGozRkk0QVRUak16QnBLc2N3UzVQTFNYUjE0TFJn?oc=5"
       }
     ],
     "Meta IA anúncios empresas": [
@@ -243,6 +243,12 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVElWTFVEUzlsSXN0aDdyT0RNNHh3YWhOel9HWjZlckNuY1EzSmpYRDQzQmF2d2haOU42QVdnLUp5TzFRSlZMVW5DeUF4NVFJc0tUSzVMMjVyZXpONGhyRzZmdXlJb1QxVTdtRG83al9qVmFrWTdiTkJnNE95c19tc2kxY2ZDNVBKMEtDZnNXNEZlTFY5cEZfVXBoaGFFM2g4U056b29HNThzY2pqd09MVjVaQS1idldyQWlRcURKQjEteEE?oc=5"
       },
       {
+        "titulo": "Conversas com a IA da Meta, o Muse, serão usadas para exibir anúncios - Notícias ao Minuto Brasil",
+        "fonte": "Notícias ao Minuto Brasil",
+        "data": "Mon, 21 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTdNZmgwMEVTNC1DYUx1V19xcGExRWJySElkdEZ2Y0tmWDJ6cWRWV2RZUlVzVkZiekRpM1FNNHRGWktWNlowWm5WX21nem1Yb2lrYnZTc3JVc0tGbG92WWdvTWNSMkxaS3pNa0NsLTkwUWZDOV9jVXFuRzhnZ3RDYlh5SGt1SnpfUjZNYUZUcVZDNG5SN3IzTTlPM0FQX2ZUUTNYNnlkRURBdDV2Q3o4bkFaRmQxX2s?oc=5"
+      },
+      {
         "titulo": "Ações de tecnologia em 2027: Meta e Amazon lideram preferência - Safra",
         "fonte": "Safra",
         "data": "Mon, 21 Dec 2026",
@@ -255,12 +261,6 @@
         "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRkpNbExudmpVbUpBemF2dHBDc19sZ0NQVVpEUUdYcmw0TDNZYmVfLWFNRkdTa0JwQ05NQ09sTTJWblhPcGRxT01fLXJqa3lfR0lybzQtbENTTkg5QkU5T0JFZFEtcWFYR2tiTVhwSDkzM0VzSm9TWEl5WFFxUnJQd00yNkN6bm1jMkExWUQ5SW9yaVM3WVhwX29PdG5mVjVzUW14dHVDQ0g5YnRFU0NjdWRRc2EyamdXNE1rS3ZrcDBxLUREYWZ0UWZ5bFJTc01jT0FORjhzbGVYV1hiU25jX0FMem5wS3AyaE9tMXhCaEp1TUxlUHFQd2p6YkxmTEE?oc=5"
       },
       {
-        "titulo": "Conversas com a IA da Meta, o Muse, serão usadas para exibir anúncios - Notícias ao Minuto Brasil",
-        "fonte": "Notícias ao Minuto Brasil",
-        "data": "Mon, 21 Dec 2026",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTdNZmgwMEVTNC1DYUx1V19xcGExRWJySElkdEZ2Y0tmWDJ6cWRWV2RZUlVzVkZiekRpM1FNNHRGWktWNlowWm5WX21nem1Yb2lrYnZTc3JVc0tGbG92WWdvTWNSMkxaS3pNa0NsLTkwUWZDOV9jVXFuRzhnZ3RDYlh5SGt1SnpfUjZNYUZUcVZDNG5SN3IzTTlPM0FQX2ZUUTNYNnlkRURBdDV2Q3o4bkFaRmQxX2s?oc=5"
-      },
-      {
         "titulo": "Muse da Meta vai alimentar anúncios do Instagram e Facebook - Live Marketing News",
         "fonte": "Live Marketing News",
         "data": "Tue, 22 Dec 2026",
@@ -270,15 +270,15 @@
   },
   "erros": [],
   "google_trends_br": [
-    "maradona",
-    "datafolha",
-    "willer tomaz",
-    "secretaria de estado de educação de minas gerais",
-    "konyaspor",
-    "metro salvador",
-    "dom sergio da rocha",
-    "britney spears",
-    "josé mourinho",
-    "granizo"
+    "calor excessivo",
+    "bolsa",
+    "água",
+    "ssa",
+    "inflação",
+    "kevin castaño",
+    "doença mpox vacina",
+    "calor 4",
+    "graciele lacerda",
+    "diego maradona"
   ]
 }

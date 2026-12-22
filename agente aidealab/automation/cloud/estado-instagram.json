@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "2026-12-22T12:32:41+00:00",
+  "atualizado_em": "2026-12-22T17:43:08+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | Sistemas com IA | Edição | Gestão de mídia\n📩 Consultoria Gratuita👇",
     "followers_count": 418,
     "follows_count": 229,
-    "media_count": 92,
+    "media_count": 91,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
   "conta_28d": {
-    "reach": 426,
+    "reach": 429,
     "profile_views": 21,
     "website_clicks": 1,
     "follows_and_unfollows": null,
@@ -22,15 +22,15 @@
       "tipo": "REELS",
       "gancho": "Chamar atenção é só o começo. O que acontece depois?",
       "link": "https://www.instagram.com/reel/DhP8WpGBsaV/",
-      "likes": 3,
-      "comments": 0,
+      "likes": 4,
+      "comments": 2,
       "insights": {
-        "reach": 8,
+        "reach": 23,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 3
+        "total_interactions": 7
       },
-      "score": 37.5
+      "score": 34.78
     },
     {
       "data": "2026-12-21",
@@ -55,15 +55,15 @@
       "tipo": "REELS",
       "gancho": "5 UI kits pra você parar de codar do zero: Canvas UI, Obsidian UI, Componentry, Spell UI e MicroKit UI.",
       "link": "https://www.instagram.com/reel/DhKpVrju4rJ/",
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "insights": {
-        "reach": 35,
+        "reach": 36,
         "saved": 1,
         "shares": 0,
-        "total_interactions": 2
+        "total_interactions": 3
       },
-      "score": 8.57
+      "score": 11.11
     },
     {
       "data": "2026-12-19",
@@ -244,21 +244,6 @@
         "profile_visits": 0
       },
       "score": 23.53
-    },
-    {
-      "data": "2026-12-03",
-      "tipo": "REELS",
-      "gancho": "Faz mais de cem anos que o cinema engana o seu cérebro com uma tesoura.",
-      "link": "https://www.instagram.com/reel/DgfD4atpMRD/",
-      "likes": 5,
-      "comments": 0,
-      "insights": {
-        "reach": 19,
-        "saved": 0,
-        "shares": 0,
-        "total_interactions": 6
-      },
-      "score": 26.32
     },
     {
       "data": "2026-12-02",
@@ -673,6 +658,24 @@
         "profile_visits": 1
       },
       "score": 28.57
+    },
+    {
+      "data": "2026-11-07",
+      "tipo": "CAROUSEL_ALBUM",
+      "gancho": "Quase 3 meses por ano. É o tempo que o pequeno empreendedor gasta com papelada, segundo pesquisa feita para o Nubank: cerca de 9 horas por s",
+      "link": "https://www.instagram.com/p/Dfc5wXbkiZJ/",
+      "likes": 2,
+      "comments": 0,
+      "insights": {
+        "reach": 19,
+        "saved": 0,
+        "shares": 0,
+        "views": 46,
+        "total_interactions": 2,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "score": 10.53
     }
   ],
   "top5": [
@@ -724,8 +727,8 @@
       "data": "2026-12-20",
       "tipo": "REELS",
       "gancho": "5 UI kits pra você parar de codar do zero: Canvas UI, Obsidian UI, Componentry, Spell UI e MicroKit UI.",
-      "score": 8.57,
-      "alcance": 35
+      "score": 11.11,
+      "alcance": 36
     },
     {
       "data": "2026-11-21",
