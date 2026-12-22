@@ -1,0 +1,77 @@
+{
+ "carousel_id": "2026-12-muse-direct-interesses",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-22",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "SAIU HOJE",
+ "tema": "A IA DA META LÊ SEU DIRECT? Muse e o conector Interesses",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "A IA da Meta lê seu Direct?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "Não lê tudo. Manda um resumo"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "O que muda pra você"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "frase",
+   "texto": "Desligar não apaga"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "lista",
+   "texto": "Como desligar"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "frase",
+   "texto": "No seu Direct, peça só o necessário"
+  },
+  {
+   "ordem": 7,
+   "arquivo": "slide-07.png",
+   "papel": "cta",
+   "texto": "Manda pra quem atende no Direct"
+  }
+ ],
+ "legenda": "A IA da Meta lê seu Direct? Não a conversa inteira, mas há um detalhe.\n\nSegundo a cobertura do cut.pro (que cita o Engadget e o Axios), a Meta lançou em 18/12 o conector Interesses no Muse. Ele envia a Facebook e Instagram um resumo de gostos e preferências de compra, não o texto da conversa. A Meta só usa esse resumo para escolher anúncios a partir de 31/03/2027, e ele já pode influenciar Reels e recomendações. O conector é opcional. Desligar não apaga o que já foi enviado, e não há confirmação de disponibilidade no Brasil.\n\nPara desligar: app Muse, Configurações, Interesses, desconectar.\n\nSe seu cliente fala com você pelo Direct, peça só o necessário e combine dado sensível por outro canal. Manda pra quem atende no Direct e segue @idea_lab7.\n\nFonte: https://cut.pro/pt-BR/blog/meta-muse-interesses-anuncios-facebook-instagram-2026\n\n#iaparanegocios #instagramparanegocios #pequenosnegocios #privacidade #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#instagramparanegocios",
+  "#pequenosnegocios",
+  "#privacidade",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "tendência",
+ "fonte_tendencia": "https://cut.pro/pt-BR/blog/meta-muse-interesses-anuncios-facebook-instagram-2026",
+ "personagens": [
+  "luiz",
+  "wel"
+ ],
+ "material_pdf": null,
+ "observacao": "Sem PDF/DM: guia aprovado da categoria AUTOMACAO só existe no Drive; CTA não promete material. Fonte secundária (cut.pro citando Engadget/Axios): conferir antes de publicar."
+}

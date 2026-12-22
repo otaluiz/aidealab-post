@@ -1,0 +1,101 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_aponta.png",
+  "../../../../../motor/canvas/personagens/wel_confiante.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "a IA da Meta",
+    "lê seu",
+    "[Direct?]"
+   ],
+   "pilula": "o que a Meta diz"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "não lê tudo.",
+    "Manda um",
+    "[resumo]"
+   ],
+   "apoio": "O conector Interesses, lançado em 18/12, envia à Meta um resumo de gostos e compras, não a conversa inteira.",
+   "icones": [
+    "cursor"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "o que muda",
+    "[pra você]"
+   ],
+   "itens": [
+    "Uso em anúncios: 31/03/2027",
+    "Já pode influenciar Reels e compras",
+    "É opcional e dá pra desligar",
+    "No Brasil, a Meta não confirmou"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "desligar",
+    "[não apaga]"
+   ],
+   "apoio": "O que já foi enviado enquanto estava ligado ainda pode ser usado.",
+   "forma": "circulo",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/tv.png",
+     "x": 820,
+     "y": 1100,
+     "h": 300,
+     "rot": 8,
+     "meio_tom": true
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "papel",
+   "palavras": [
+    "como",
+    "[desligar]"
+   ],
+   "itens": [
+    "Abra o app Muse",
+    "Vá em Configurações",
+    "Entre em Interesses",
+    "Desconecte o conector"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "tinta",
+   "palavras": [
+    "no seu Direct,",
+    "peça só o",
+    "[necessário]"
+   ],
+   "apoio": "Cliente conversa com sua loja ali. Dado sensível combine por outro canal.",
+   "forma": "estrela"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "papel",
+   "palavras": [
+    "manda pra",
+    "quem atende",
+    "[no Direct]"
+   ],
+   "pilula": "segue @idea_lab7"
+  }
+ ]
+}
