@@ -8,7 +8,7 @@ on:
     # os disparos comecam cedo (a cada 15 min, de 04:05 a 13:50 UTC = 0h-9h50 Cuiaba) e
     # o publish_next.py so publica na janela 6h-12h Cuiaba (10:00-16:00 UTC), 1 post/dia
     # (fuso Cuiaba). Disparos antes da janela ou depois do post do dia nao fazem nada.
-    - cron: "5,20,35,50 4-13 * * *"
+    - cron: "5,20,35,50 4-13 * * 0,1,2,5"  # dom,seg,ter,sex (publisher so posta nesses dias)
   workflow_dispatch:
     inputs:
       force_publish:
