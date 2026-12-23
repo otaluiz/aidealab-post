@@ -1,0 +1,81 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_celular_pergunta.png",
+  "../../../../../motor/canvas/personagens/luiz_telefone.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "dia 26 e o",
+    "cliente",
+    "[chamou]"
+   ],
+   "pilula": "4 respostas prontas"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "entre o Natal",
+    "e o Réveillon,",
+    "o cliente",
+    "[não folga]"
+   ],
+   "apoio": "A loja desacelera, mas o cliente ainda manda mensagem. Resposta pronta evita o silêncio.",
+   "icones": [
+    "cursor"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "4 respostas",
+    "[prontas]"
+   ],
+   "itens": [
+    "Horário: abrimos até X, voltamos dia Y",
+    "Entrega: pedido feito hoje sai dia Z",
+    "Troca: manda foto e o número do pedido",
+    "Orçamento: respondo em até 1 dia útil"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fundo": "papel",
+   "palavras": [
+    "como",
+    "[usar]"
+   ],
+   "itens": [
+    "Salve cada uma como resposta rápida",
+    "Troque X, Y e Z pelas suas datas",
+    "Responda no mesmo dia",
+    "Caso difícil: chame uma pessoa"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "resposta curta",
+    "vale mais que",
+    "[atraso longo]"
+   ],
+   "apoio": "Cliente de janeiro começa a ser atendido agora.",
+   "forma": "circulo"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "tinta",
+   "palavras": [
+    "salva pra",
+    "[responder]"
+   ],
+   "pilula": "segue @idea_lab7"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "carousel_id": "2026-12-entre-natal-e-reveillon-4-respostas",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-23",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "DIA 26 E O CLIENTE CHAMOU: 4 respostas prontas entre Natal e Réveillon",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "dia 26 e o cliente chamou"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "entre o Natal e o Réveillon, o cliente não folga"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "4 respostas prontas"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "lista",
+   "texto": "como usar"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "frase",
+   "texto": "resposta curta vale mais que atraso longo"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "cta",
+   "texto": "salva pra responder"
+  }
+ ],
+ "legenda": "Dia 26, o cliente manda mensagem e ninguém responde. Dá pra evitar com 4 respostas prontas.\n\nEntre o Natal e o Réveillon a loja desacelera, mas a dúvida do cliente continua chegando. Salve estas como resposta rápida no WhatsApp Business e troque X, Y e Z pelas suas datas:\n\n1. Horário: abrimos até X e voltamos dia Y.\n2. Entrega: pedido feito hoje sai dia Z.\n3. Troca: manda uma foto e o número do pedido.\n4. Orçamento: respondo em até 1 dia útil.\n\nResponda no mesmo dia e, se o caso for difícil, chame uma pessoa. Salva pra usar dia 26 e segue @idea_lab7.\n\n#whatsappbusiness #atendimentoaocliente #pequenosnegocios #marketingdigital #aidealab",
+ "hashtags": [
+  "#whatsappbusiness",
+  "#atendimentoaocliente",
+  "#pequenosnegocios",
+  "#marketingdigital",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://www.correiodamanha.com.br/economia/2026/11/amp/337290-confianca-das-micro-e-pequenas-empresas-cresce.html",
+ "personagens": [
+  "wel",
+  "luiz"
+ ],
+ "material_pdf": null,
+ "observacao": "Sem PDF/DM: guia aprovado da categoria ATENDIMENTO não existe como arquivo local no repo (só no Drive); CTA não promete material. Ângulo 26-31/12 diferente de prazo-natal, natal-avise-antes e troca-de-presente. Pose nova: wel_celular_pergunta (Higgsfield soul_2)."
+}
