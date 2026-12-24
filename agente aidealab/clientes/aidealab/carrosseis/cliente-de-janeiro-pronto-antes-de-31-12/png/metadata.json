@@ -1,0 +1,71 @@
+{
+ "carousel_id": "2026-12-cliente-de-janeiro-pronto-antes-de-31-12",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-24",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "JANEIRO CHEGA E A LOJA ESTÁ PRONTA? 6 coisas antes de 31/12",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "janeiro chega e a loja está pronta?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "o cliente de janeiro já está olhando"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "arrume o balcão: horário escrito, mesmo horário no Google, mensagem de ausência"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "lista",
+   "texto": "deixe pronto: resposta de preço e prazo, lista de orçamentos sem retorno, quem chama no 1º dia útil"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "frase",
+   "texto": "janeiro começa quando o cliente manda oi"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "cta",
+   "texto": "salva a lista"
+  }
+ ],
+ "legenda": "Janeiro chega daqui a uma semana. A sua loja está pronta pra quem vai mandar mensagem?\n\nQuem pesquisa no começo do ano quer resposta clara e rápida. Antes de 31/12, deixe o básico escrito: horário de janeiro (no WhatsApp e no Google), mensagem de ausência ligada e resposta rápida de preço e prazo.\n\nAproveite e separe a lista de quem pediu orçamento e sumiu, e defina quem chama essas pessoas no primeiro dia útil. Você confere e envia: a resposta é sua, só fica pronta antes.\n\nSalva a lista pra conferir na virada e segue @idea_lab7.\n\n#whatsappbusiness #atendimentoaocliente #pequenosnegocios #marketingdigital #aidealab",
+ "hashtags": [
+  "#whatsappbusiness",
+  "#atendimentoaocliente",
+  "#pequenosnegocios",
+  "#marketingdigital",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://www.correiodamanha.com.br/economia/2026/11/amp/337290-confianca-das-micro-e-pequenas-empresas-cresce.html",
+ "personagens": [
+  "luiz",
+  "wel"
+ ],
+ "material_pdf": null,
+ "observacao": "Sem PDF/DM: categoria ATENDIMENTO já tem guia aprovado (AIDEALAB_Playbook_Atendimento_v1.pdf), só no Drive; CTA não promete material. Poses do banco pronto, sem crédito Higgsfield. Tema 4 da semana W52."
+}

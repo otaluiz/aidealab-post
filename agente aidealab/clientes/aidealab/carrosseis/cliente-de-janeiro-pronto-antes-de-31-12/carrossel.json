@@ -1,0 +1,16 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_aponta.png",
+  "../../../../../motor/canvas/personagens/wel_confiante.png"
+ ],
+ "slides": [
+  {"tipo": "capa", "fundo": "grita", "palavras": ["janeiro", "chega e a", "loja está", "[pronta?]"], "pilula": "6 coisas antes de 31/12"},
+  {"tipo": "frase", "fundo": "papel", "palavras": ["o cliente de", "janeiro já", "[está olhando]"], "apoio": "Quem responde rápido e com a informação certa costuma ficar com a venda.", "icones": ["busca"],
+   "objetos": [{"png": "../../../../../motor/canvas/assets_mix/celular.png", "x": 840, "y": 1040, "h": 300, "rot": -12, "pb": true}]},
+  {"tipo": "lista", "fundo": "tinta", "palavras": ["arrume", "[o balcão]"], "itens": ["Horário de janeiro escrito", "Mesmo horário no Google", "Mensagem de ausência ligada"]},
+  {"tipo": "lista", "fundo": "papel", "palavras": ["deixe", "[pronto]"], "itens": ["Resposta rápida de preço e prazo", "Lista de orçamentos sem retorno", "Quem você chama no 1º dia útil"]},
+  {"tipo": "frase", "fundo": "grita", "palavras": ["janeiro começa", "quando o cliente", "[manda oi]"], "apoio": "Deixe a resposta escrita hoje e a primeira semana do ano fica mais leve.", "forma": "circulo"},
+  {"tipo": "cta", "fundo": "tinta", "palavras": ["salva a", "[lista]"], "pilula": "segue @idea_lab7"}
+ ]
+}
