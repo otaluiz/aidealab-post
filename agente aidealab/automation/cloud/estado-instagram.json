@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-25T11:09:47+00:00",
+  "atualizado_em": "2026-12-25T17:19:42+00:00",
   "perfil": {
     "id": "17841472134319553",
     "biography": "✨ Marketing & Soluções com IA\n🚀 Mais vendas, menos esforço\n🤖 Sites | Tráfego Pago | Sistemas com IA | Edição | Gestão de mídia\n📩 Consultoria Gratuita👇",
     "followers_count": 417,
     "follows_count": 230,
-    "media_count": 92,
+    "media_count": 93,
     "name": "AIdea Lab 🤖",
     "username": "idea_lab7"
   },
@@ -18,6 +18,21 @@
   },
   "posts": [
     {
+      "data": "2026-12-25",
+      "tipo": "REELS",
+      "gancho": "IA é alavanca. No seu negócio, o ponto de apoio pode ser uma tarefa que rouba tempo toda semana: responder as mesmas perguntas ou organizar ",
+      "link": "https://www.instagram.com/reel/DhXq_bMoZtZ/",
+      "likes": 0,
+      "comments": 0,
+      "insights": {
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "score": 0.0
+    },
+    {
       "data": "2026-12-24",
       "tipo": "CAROUSEL_ALBUM",
       "gancho": "Perguntaram pra IA o melhor da cidade. Você apareceu?",
@@ -28,7 +43,7 @@
         "reach": 7,
         "saved": 0,
         "shares": 0,
-        "views": 17,
+        "views": 18,
         "total_interactions": 2,
         "follows": 0,
         "profile_visits": 0
@@ -658,24 +673,6 @@
         "profile_visits": 0
       },
       "score": 23.08
-    },
-    {
-      "data": "2026-11-08",
-      "tipo": "CAROUSEL_ALBUM",
-      "gancho": "O WhatsApp Business agora tem IA que responde cliente. Só que ela responde com o que você ensinou.",
-      "link": "https://www.instagram.com/p/DfeoHCtGYJa/",
-      "likes": 14,
-      "comments": 0,
-      "insights": {
-        "reach": 50,
-        "saved": 0,
-        "shares": 0,
-        "views": 119,
-        "total_interactions": 16,
-        "follows": 0,
-        "profile_visits": 1
-      },
-      "score": 28.0
     }
   ],
   "top5": [
@@ -694,13 +691,6 @@
       "alcance": 38
     },
     {
-      "data": "2026-11-08",
-      "tipo": "CAROUSEL_ALBUM",
-      "gancho": "O WhatsApp Business agora tem IA que responde cliente. Só que ela responde com o que você ensinou.",
-      "score": 28.0,
-      "alcance": 50
-    },
-    {
       "data": "2026-11-11",
       "tipo": "REELS",
       "gancho": "🎬 E se a inteligência artificial fosse mais uma ferramenta na evolução do cinema?",
@@ -713,6 +703,13 @@
       "gancho": "O cliente pediu orçamento, sumiu, e ninguém voltou a falar com ele. Quase sempre não foi desinteresse: foi falta de lembrete.",
       "score": 23.53,
       "alcance": 34
+    },
+    {
+      "data": "2026-12-09",
+      "tipo": "REELS",
+      "gancho": "5 sites de componentes que parecem ilegais de tão bons: React Bits, 21st.dev, Magic UI, Aceternity UI e Skiper UI.",
+      "score": 22.22,
+      "alcance": 54
     }
   ],
   "piores5": [
