@@ -1,0 +1,16 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_aponta.png",
+  "../../../../../motor/canvas/personagens/luiz_telefone.png"
+ ],
+ "slides": [
+  {"tipo": "capa", "fundo": "grita", "palavras": ["raio-x do", "[Google]", "na virada"], "pilula": "antes de 31/12"},
+  {"tipo": "frase", "fundo": "papel", "palavras": ["o cliente olha", "o Google antes", "[de te chamar]"], "apoio": "Horário, telefone e foto são a primeira resposta que ele lê.", "icones": ["busca"],
+   "objetos": [{"png": "../../../../../motor/canvas/assets_mix/celular.png", "x": 840, "y": 1040, "h": 300, "rot": -12, "pb": true}]},
+  {"tipo": "lista", "fundo": "tinta", "palavras": ["confira", "[o básico]"], "itens": ["Horário especial de 31/12 e 01/01", "Telefone e link do WhatsApp certos", "Foto recente da fachada"]},
+  {"tipo": "lista", "fundo": "papel", "palavras": ["responda e", "[atualize]"], "itens": ["Avaliações ainda sem resposta", "Horário de janeiro já ajustado", "Uma novidade ou oferta do mês"]},
+  {"tipo": "frase", "fundo": "grita", "palavras": ["perfil em dia", "é balcão", "[aberto]"], "apoio": "Você confere no próprio painel do Google e leva poucos minutos por item.", "forma": "circulo"},
+  {"tipo": "cta", "fundo": "tinta", "palavras": ["salva o", "[raio-x]"], "pilula": "segue @idea_lab7"}
+ ]
+}

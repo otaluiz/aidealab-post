@@ -1,0 +1,71 @@
+{
+ "carousel_id": "2026-12-raio-x-google-virada-do-ano",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-25",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "RAIO-X DO GOOGLE NA VIRADA: 6 itens antes de 31/12",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "raio-x do Google na virada"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "o cliente olha o Google antes de te chamar"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "confira o básico: horário especial de 31/12 e 01/01, telefone e link do WhatsApp certos, foto recente da fachada"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "lista",
+   "texto": "responda e atualize: avaliações sem resposta, horário de janeiro, uma novidade ou oferta do mês"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "frase",
+   "texto": "perfil em dia é balcão aberto"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "cta",
+   "texto": "salva o raio-x"
+  }
+ ],
+ "legenda": "Antes de ligar ou entrar na loja, o cliente olha o Google. E na virada do ano o que ele mais procura é: abre dia 31? Abre dia 2?\n\nFaça um raio-x rápido do seu perfil. Confira o horário especial de 31/12 e 01/01, o telefone e o link do WhatsApp, e se a foto da fachada é recente. Depois responda as avaliações que ficaram paradas, ajuste o horário de janeiro e coloque uma novidade ou oferta do mês.\n\nOs passos são no painel do Google, no seu ritmo, item por item. Você confere e publica: a resposta é sua, o perfil só fica pronto antes.\n\nSalva o raio-x pra fazer na virada e segue @idea_lab7.\n\n#googlemeunegocio #perfildaempresa #pequenosnegocios #marketinglocal #aidealab",
+ "hashtags": [
+  "#googlemeunegocio",
+  "#perfildaempresa",
+  "#pequenosnegocios",
+  "#marketinglocal",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "prova",
+ "fonte_tendencia": "https://www.correiodamanha.com.br/economia/2026/11/amp/337290-confianca-das-micro-e-pequenas-empresas-cresce.html",
+ "personagens": [
+  "wel",
+  "luiz"
+ ],
+ "material_pdf": null,
+ "observacao": "Sem PDF/DM: categoria PRESENCA já tem guias aprovados (Perfil Google/Estrela/Busca), reuso obrigatório; CTA não promete material. Poses do banco pronto, sem crédito Higgsfield. Tema 5 da semana W52."
+}
