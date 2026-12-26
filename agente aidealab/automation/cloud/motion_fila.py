@@ -3,7 +3,7 @@
 Etapa do `entregar.yml`, depois do sync_fila_cloud.py: aprovado que entra na fila sem render no repo (carrossel antigo
 do Drive) não vai mais para o Instagram como PNG estático nem com o vídeo velho da pasta do Drive. Sem foto limpa
 (`limpas/`), o banco_match.py procura no banco img-ref antes do render. Se o render falhar, o item segue sem vídeo e
-o publish_next posta os PNGs.
+o publish_next posta os PNGs. O carrossel editorial (motor/canvas) é sempre estático: nunca é animado aqui.
 Uso: motion_fila.py [--dry-run]
 """
 import json
@@ -20,13 +20,15 @@ DRY = "--dry-run" in sys.argv
 
 def sem_video(mf):
     meta = json.loads(mf.read_text(encoding="utf-8-sig"))
+    if (meta.get("origem") or "").startswith("carrossel-editorial"):
+        return False
     return not meta.get("postado") and not all(s.get("video") and (mf.parent / s["video"]).exists() for s in meta["slides"])
 
 
 def main():
     faltam = [mf.parent for mf in sorted(QUEUE.glob("FILA-SEMANA-*/02-carrossel/*/metadata.json")) if sem_video(mf)]
     if not faltam:
-        print("motion da fila: todos os pendentes já têm vídeo")
+        print("motion da fila: nenhum pendente para animar")
         return
     print("motion da fila:", ", ".join(d.name for d in faltam))
     if DRY:
