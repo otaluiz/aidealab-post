@@ -1,0 +1,16 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_bracos_cruzados.png",
+  "../../../../../motor/canvas/personagens/wel_confiante.png"
+ ],
+ "slides": [
+  {"tipo": "capa", "fundo": "grita", "palavras": ["a IA descreve", "[seu negócio]", "errado?"], "pilula": "teste em 5 minutos"},
+  {"tipo": "frase", "fundo": "papel", "palavras": ["o cliente", "pergunta pra IA", "[antes de ir]"], "apoio": "Se o site e o Google estão velhos, a resposta dela também fica.", "icones": ["busca"],
+   "objetos": [{"png": "../../../../../motor/canvas/assets_mix/celular.png", "x": 840, "y": 1040, "h": 300, "rot": -12, "pb": true}]},
+  {"tipo": "lista", "fundo": "tinta", "palavras": ["o teste", "[de 5 minutos]"], "itens": ["Pergunte: onde fica e que horas abre?", "Anote o que veio errado", "Compare com o seu Google e o seu site"]},
+  {"tipo": "lista", "fundo": "papel", "palavras": ["corrija na", "[fonte]"], "itens": ["Horário e endereço no Perfil Google", "Serviços e preços atuais no site", "Mesma info no Instagram e WhatsApp"]},
+  {"tipo": "frase", "fundo": "grita", "palavras": ["a IA lê o que", "você deixa", "[publicado]"], "apoio": "Informação velha por aí vira resposta velha dela.", "forma": "circulo"},
+  {"tipo": "cta", "fundo": "tinta", "palavras": ["salva e", "[testa hoje]"], "pilula": "segue @idea_lab7"}
+ ]
+}
