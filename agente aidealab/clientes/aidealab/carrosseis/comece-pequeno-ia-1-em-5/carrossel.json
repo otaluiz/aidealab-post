@@ -1,0 +1,15 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_aponta.png",
+  "../../../../../motor/canvas/personagens/luiz_aponta.png"
+ ],
+ "slides": [
+  {"tipo": "capa", "fundo": "grita", "palavras": ["só 1 em 5", "projetos de IA", "[dá retorno]"], "pilula": "segundo o Gartner"},
+  {"tipo": "frase", "fundo": "papel", "palavras": ["escolha a", "[tarefa]", "antes da IA"], "apoio": "Primeiro o que consome seu tempo. Depois a IA que resolve."},
+  {"tipo": "lista", "fundo": "tinta", "palavras": ["comece", "[pequeno]"], "itens": ["Uma tarefa que se repete toda semana", "Um número pra medir: os minutos", "Teste por 2 semanas antes de pagar"]},
+  {"tipo": "lista", "fundo": "papel", "palavras": ["como saber se", "[valeu a pena]"], "itens": ["Quanto tempo a tarefa levava antes", "Quanto leva com a IA", "Não mudou? Troque a tarefa"]},
+  {"tipo": "frase", "fundo": "grita", "palavras": ["IA que ninguém", "mede vira", "[gasto]"], "apoio": "Você confere e decide. A IA só ajuda.", "forma": "circulo"},
+  {"tipo": "cta", "fundo": "tinta", "palavras": ["salva e", "[escolhe 1 tarefa]"], "pilula": "segue @idea_lab7"}
+ ]
+}

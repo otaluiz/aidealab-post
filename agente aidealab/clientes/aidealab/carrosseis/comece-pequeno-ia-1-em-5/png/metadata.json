@@ -1,0 +1,70 @@
+{
+ "carousel_id": "2026-12-comece-pequeno-ia-1-em-5",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-27",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "SÓ 1 EM 5 PROJETOS DE IA DÁ RETORNO: comece pequeno",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "só 1 em 5 projetos de IA dá retorno"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "escolha a tarefa antes da IA"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "comece pequeno: uma tarefa semanal, um número pra medir, teste de 2 semanas"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "lista",
+   "texto": "como saber se valeu a pena: tempo antes, tempo com IA, não mudou troque a tarefa"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "frase",
+   "texto": "IA que ninguém mede vira gasto"
+  },
+  {
+   "ordem": 6,
+   "arquivo": "slide-06.png",
+   "papel": "cta",
+   "texto": "salva e escolhe 1 tarefa"
+  }
+ ],
+ "legenda": "Só 1 em cada 5 projetos de IA dá retorno positivo. Na sua empresa, o erro mais comum é começar pela ferramenta.\n\nComece pela tarefa: escolha uma que se repete toda semana, defina um número para medir (os minutos que ela leva) e teste por 2 semanas antes de pagar. Depois compare: quanto tempo levava antes e quanto leva com a IA. Se não mudou, troque a tarefa, não a ferramenta.\n\nVocê confere o resultado e decide se continua. A IA só ajuda.\n\nQual tarefa da sua semana você testaria primeiro? Conta nos comentários e salva pra escolher hoje. Segue @idea_lab7.\n\nFonte: InfoMoney, \"Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?\", com dados do Gartner (infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos).\n\n#iaparanegocios #pequenosnegocios #marketinglocal #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#pequenosnegocios",
+  "#marketinglocal",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "tendência",
+ "fonte_tendencia": "https://infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos",
+ "personagens": [
+  "wel",
+  "luiz"
+ ],
+ "material_pdf": null,
+ "observacao": "Sem PDF/DM: categoria AUTOMACAO tem guias aprovados (reuso obrigatório) e os PDFs não estão no repositório; CTA não promete material. Poses do banco, sem crédito Higgsfield. Todos os temas da semana W52 já usados; tema de tendência (estado-tendencias 26/12, confirmado por busca)."
+}
