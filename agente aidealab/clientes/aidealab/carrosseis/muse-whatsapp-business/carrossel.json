@@ -1,0 +1,14 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_celular_surpreso.png",
+  "../../../../../motor/canvas/personagens/wel_aponta_sorrindo.png"
+ ],
+ "slides": [
+  {"tipo": "capa", "fundo": "grita", "palavras": ["a IA da Meta", "entrou no", "[seu zap]"], "pilula": "Muse chegou ao WhatsApp"},
+  {"tipo": "frase", "fundo": "papel", "palavras": ["e o seu", "[Business?]"], "apoio": "Pela ajuda do WhatsApp, no Business o Muse não está disponível por enquanto."},
+  {"tipo": "lista", "fundo": "tinta", "palavras": ["o que", "[conferir]"], "itens": ["Muse é opcional: dá pra desconectar", "O botão não sai da tela (Tecnoblog)", "Desconectar não apaga o histórico", "As regras mudam: veja no seu app"]},
+  {"tipo": "frase", "fundo": "grita", "palavras": ["IA da Meta", "não é o seu", "[atendimento]"], "apoio": "Quem responde seu cliente com cuidado continua sendo você.", "forma": "circulo"},
+  {"tipo": "cta", "fundo": "tinta", "palavras": ["manda pra", "quem atende", "[no zap]"], "pilula": "segue @idea_lab7"}
+ ]
+}
