@@ -1,0 +1,71 @@
+{
+ "carousel_id": "2026-12-muse-whatsapp-business",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-28",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "SAIU HOJE",
+ "tema": "A IA DA META ENTROU NO SEU ZAP. E o seu Business?",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "capa",
+   "texto": "a IA da Meta entrou no seu zap"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "frase",
+   "texto": "e o seu Business? | Pela ajuda do WhatsApp, no Business o Muse não está disponível por enquanto."
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "lista",
+   "texto": "o que conferir | Muse é opcional: dá pra desconectar / O botão não sai da tela (Tecnoblog) / Desconectar não apaga o histórico / As regras mudam: veja no seu app"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "frase",
+   "texto": "IA da Meta não é o seu atendimento | Quem responde seu cliente com cuidado continua sendo você."
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "cta",
+   "texto": "manda pra quem atende no zap"
+  }
+ ],
+ "legenda": "A IA da Meta entrou no WhatsApp. E o seu WhatsApp Business?\n\nO Muse chegou ao WhatsApp no Brasil. Pelas fontes, dá pra desconectar, mas o botão não sai da tela. Segundo a central de ajuda do WhatsApp, no WhatsApp Business o Muse não está disponível por enquanto. Desconectar também não apaga o histórico.\n\nComo as regras mudam rápido, confira no seu app antes de tomar qualquer decisão.\n\nManda pra quem atende no WhatsApp.\n\nFonte: Tecnoblog, https://tecnoblog.net/responde/como-tirar-o-muse-do-whatsapp/\n\n#iaparanegocios #pequenosnegocios #whatsappbusiness #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#pequenosnegocios",
+  "#whatsappbusiness",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "tendência",
+ "fonte_tendencia": "https://tecnoblog.net/responde/como-tirar-o-muse-do-whatsapp/",
+ "personagens": [
+  "luiz",
+  "wel"
+ ],
+ "material_pdf": {
+  "arquivo": "guia.pdf",
+  "titulo": "Regras do agente de IA no WhatsApp: o que escrever antes de ligar",
+  "categoria": "ATENDIMENTO",
+  "marca": "aidealab",
+  "status": "reutilizado",
+  "origem": "../whatsapp-oi-23h/png/guia.pdf",
+  "fonte_sha256": "e4980825b95c0553928fe5a435e47ae38e256ab442b2cee0d7b47f44332a3638"
+ }
+}
