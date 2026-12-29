@@ -1,0 +1,65 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_confiante.png",
+  "../../../../../motor/canvas/personagens/luiz_telefone.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "resposta",
+    "de",
+    "[carnaval]"
+   ],
+   "pilula": "já está pronta? calendário 2027"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "a data chega,",
+    "o cliente",
+    "[pergunta]"
+   ],
+   "apoio": "Prazo, horário, frete. Quem deixa a resposta pronta não perde a venda no corre."
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "5 datas pra",
+    "[2027]"
+   ],
+   "itens": [
+    "Carnaval: 9/2",
+    "Dia das Mães: 9/5",
+    "Dia dos Namorados: 12/6",
+    "Dia dos Pais: 8/8",
+    "Black Friday: 26/11"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "uma data,",
+    "uma",
+    "[resposta]"
+   ],
+   "apoio": "Horário, prazo de entrega e troca. Escreva uma vez, use o ano todo.",
+   "forma": "circulo"
+  },
+  {
+   "tipo": "cta",
+   "fundo": "tinta",
+   "palavras": [
+    "salva pra",
+    "[planejar]",
+    "2027"
+   ],
+   "pilula": "segue @idea_lab7"
+  }
+ ]
+}

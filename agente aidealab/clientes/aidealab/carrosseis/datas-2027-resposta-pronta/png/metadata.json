@@ -1,0 +1,71 @@
+{
+ "carousel_id": "2026-12-datas-2027-resposta-pronta",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-29",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "SUA RESPOSTA DE CARNAVAL. 5 datas de 2027 pra deixar a resposta pronta",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "Resposta de carnaval já está pronta?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensão",
+   "texto": "A data chega, o cliente pergunta"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "miolo",
+   "texto": "5 datas pra 2027: Carnaval 9/2, Dia das Mães 9/5, Namorados 12/6, Pais 8/8, Black Friday 26/11"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "miolo",
+   "texto": "Uma data, uma resposta"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "cta",
+   "texto": "Salva pra planejar 2027"
+  }
+ ],
+ "legenda": "Sua resposta de Carnaval já está pronta?\n\nCarnaval em 9/2, Dia das Mães em 9/5, Dia dos Pais em 8/8, Dia dos Namorados em 12/6 e Black Friday em 26/11. A data chega e o cliente pergunta horário, prazo e frete. Escreva a resposta uma vez e use o ano todo.\n\nSalva pra planejar 2027.\n\nFonte: Diário do Comércio, com o calendário de 2027 reunido pelo Sebrae, https://diariodocomercio.com.br/negocios/datas-comemorativas-2027-sebrae/\n\n#iaparanegocios #pequenosnegocios #whatsappbusiness #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#pequenosnegocios",
+  "#whatsappbusiness",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://diariodocomercio.com.br/negocios/datas-comemorativas-2027-sebrae/",
+ "personagens": [
+  "wel",
+  "luiz"
+ ],
+ "material_pdf": {
+  "arquivo": "guia.pdf",
+  "titulo": "Regras do agente de IA no WhatsApp: o que escrever antes de ligar",
+  "categoria": "ATENDIMENTO",
+  "marca": "aidealab",
+  "status": "reutilizado",
+  "origem": "../muse-whatsapp-business/png/guia.pdf",
+  "fonte_sha256": "e4980825b95c0553928fe5a435e47ae38e256ab442b2cee0d7b47f44332a3638"
+ }
+}
