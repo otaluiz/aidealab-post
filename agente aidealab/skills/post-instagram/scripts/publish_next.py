@@ -601,13 +601,17 @@ def main():
             sys.exit(1)
         post_id = publish_image(image_url, caption, ig_account_id)
     elif nxt["kind"] == "reel":
-        if not meta.get("video_drive_id"):
-            print(f"[ERROR] {nxt['label']} sem video_drive_id (quem grava é o sync_fila_cloud.py)")
-            sys.exit(1)
-        with tempfile.TemporaryDirectory() as tmp:
-            video = Path(tmp) / "reel.mp4"
-            baixar_do_drive(meta["video_drive_id"], video)
-            post_id = publish_reel(video, meta["video_drive_id"], meta.get("capa_url"), caption, ig_account_id)
+        local_video = nxt["folder"] / meta.get("video", "reel.mp4")
+        if local_video.exists():
+            post_id = publish_reel(local_video, meta.get("video_drive_id", ""), meta.get("capa_url"), caption, ig_account_id)
+        else:
+            if not meta.get("video_drive_id"):
+                print(f"[ERROR] {nxt['label']} sem video_drive_id (quem grava é o sync_fila_cloud.py)")
+                sys.exit(1)
+            with tempfile.TemporaryDirectory() as tmp:
+                video = Path(tmp) / "reel.mp4"
+                baixar_do_drive(meta["video_drive_id"], video)
+                post_id = publish_reel(video, meta["video_drive_id"], meta.get("capa_url"), caption, ig_account_id)
     else:
         slides = sorted(meta.get("slides", []), key=lambda s: s.get("ordem", 999))
 
