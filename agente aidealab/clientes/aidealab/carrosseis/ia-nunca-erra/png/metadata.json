@@ -1,0 +1,66 @@
+{
+ "carousel_id": "2026-12-ia-nunca-erra",
+ "cliente": "aidealab",
+ "data_criacao": "2026-12-30",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": "MITO OU VERDADE",
+ "tema": "A IA nunca erra? Mito ou verdade: confira antes de enviar",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "A IA nunca erra?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensão",
+   "texto": "Texto bonito não é texto certo"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "miolo",
+   "texto": "Confira antes de enviar: preço, prazo e horário; lei, regra e imposto; número e citação sem fonte; link que a IA citou"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "miolo",
+   "texto": "Pedir pra IA se conferir não basta"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "cta",
+   "texto": "Manda pra quem usa IA"
+  }
+ ],
+ "legenda": "A IA nunca erra? Mito. Ela escreve com firmeza até quando inventa.\n\nAntes de mandar pro cliente, confira preço, prazo e horário, lei e imposto, número ou citação sem fonte e se o link que ela citou existe. Pedir pra própria IA se conferir não basta: a checagem vem de fonte de fora.\n\nVocê usa IA no atendimento? Manda esse post pra quem usa.\n\nFonte: Exame, 21/12/2026, https://exame.com/bussola/o-que-e-alucinacao-da-ia-entenda-os-riscos-e-veja-7-dicas-para-empresas/\n\n#iaparanegocios #pequenosnegocios #whatsappbusiness #aidealab",
+ "hashtags": [
+  "#iaparanegocios",
+  "#pequenosnegocios",
+  "#whatsappbusiness",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://exame.com/bussola/o-que-e-alucinacao-da-ia-entenda-os-riscos-e-veja-7-dicas-para-empresas/",
+ "personagens": [
+  "luiz",
+  "wel"
+ ],
+ "categoria": "AUTOMACAO",
+ "guia": {
+  "reutilizar": "guias aprovados AUTOMACAO (APLICADA/SISTEMA), PDFs só no Drive; sem PDF novo, sem DM"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/luiz_bracos_cruzados.png",
+  "../../../../../motor/canvas/personagens/wel_aponta_sorrindo.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "a IA",
+    "nunca",
+    "[erra?]"
+   ],
+   "pilula": "mito ou verdade?"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "texto bonito",
+    "não é texto",
+    "[certo]"
+   ],
+   "apoio": "A IA escreve com firmeza até quando inventa.",
+   "recorte": "../../../../../motor/canvas/personagens/wel_preocupado.png",
+   "forma": "circulo"
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "confira",
+    "antes de",
+    "[enviar]"
+   ],
+   "itens": [
+    "Preço, prazo e horário",
+    "Lei, regra e imposto",
+    "Número e citação sem fonte",
+    "Link que a IA citou existe?"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "pedir pra IA",
+    "se conferir",
+    "[não basta]"
+   ],
+   "apoio": "Confira em fonte de fora: site oficial, documento original, a pessoa certa.",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/estrela3d.png",
+     "x": 820,
+     "y": 1020,
+     "h": 300,
+     "rot": -10
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fundo": "tinta",
+   "palavras": [
+    "manda pra",
+    "quem usa",
+    "[IA]"
+   ],
+   "pilula": "segue @idea_lab7"
+  }
+ ]
+}
