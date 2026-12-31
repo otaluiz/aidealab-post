@@ -1,0 +1,73 @@
+{
+ "tema": "aidealab",
+ "personagens": [
+  "../../../../../motor/canvas/personagens/wel_confiante.png",
+  "../../../../../motor/canvas/personagens/luiz_telefone.png"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "fundo": "grita",
+   "palavras": [
+    "seu zap",
+    "pronto pra",
+    "[2027?]"
+   ],
+   "pilula": "3 ajustes de janeiro"
+  },
+  {
+   "tipo": "frase",
+   "fundo": "papel",
+   "palavras": [
+    "horário de",
+    "dezembro ainda",
+    "[no perfil?]"
+   ],
+   "apoio": "Quem chama em janeiro lê o horário velho.",
+   "recorte": "../../../../../motor/canvas/personagens/wel_preocupado.png",
+   "forma": "circulo"
+  },
+  {
+   "tipo": "lista",
+   "fundo": "tinta",
+   "palavras": [
+    "3 ajustes",
+    "[de janeiro]"
+   ],
+   "itens": [
+    "Horário sem o de feriado",
+    "Ausência que diz a hora da volta",
+    "Resposta rápida com datas de 2027"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fundo": "grita",
+   "palavras": [
+    "ajustou?",
+    "[teste por fora]"
+   ],
+   "apoio": "Mande uma mensagem de outro número e veja o que o cliente vê.",
+   "objetos": [
+    {
+     "png": "../../../../../motor/canvas/assets_mix/celular.png",
+     "x": 850,
+     "y": 1040,
+     "h": 300,
+     "rot": -10,
+     "pb": true
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fundo": "papel",
+   "palavras": [
+    "manda pra",
+    "quem atende",
+    "[no zap]"
+   ],
+   "pilula": "segue @idea_lab7"
+  }
+ ]
+}
