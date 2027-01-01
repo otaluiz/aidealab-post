@@ -1,0 +1,11 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/luiz_um_dedo.png", "../../../../../motor/canvas/personagens/wel_confiante.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"grita","palavras":["sua meta","de 2027","[em 1 frase]"],"pilula":"sem planilha"},
+  {"tipo":"frase","fundo":"papel","palavras":["meta longa","[ninguém]","lembra"],"apoio":"Se não cabe numa frase, não cabe na segunda-feira.","objetos":[{"png":"../../../../../motor/canvas/assets_mix/estrela3d.png","x":850,"y":1050,"h":280,"rot":-10}]},
+  {"tipo":"lista","fundo":"tinta","palavras":["a frase","[tem 3 partes]"],"itens":["O que você quer mudar","Até quando","O primeiro passo da semana que vem"]},
+  {"tipo":"frase","fundo":"grita","palavras":["escreve e","cola onde","[você vê]"],"apoio":"Na tela do celular ou na parede do balcão."},
+  {"tipo":"cta","fundo":"papel","palavras":["salva pra","[segunda]"],"pilula":"segue @idea_lab7"}
+ ]
+}

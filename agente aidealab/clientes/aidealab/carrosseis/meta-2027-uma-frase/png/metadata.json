@@ -1,0 +1,62 @@
+{
+ "carousel_id": "2027-01-meta-2027-uma-frase",
+ "cliente": "aidealab",
+ "data_criacao": "2027-01-01",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "Meta de 2027 em 1 frase",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "Sua meta de 2027 em 1 frase"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensão",
+   "texto": "Meta longa ninguém lembra"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "miolo",
+   "texto": "A frase tem 3 partes: o que mudar; até quando; o primeiro passo da semana que vem"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "miolo",
+   "texto": "Escreve e cola onde você vê"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "cta",
+   "texto": "Salva pra segunda"
+  }
+ ],
+ "legenda": "Sua meta de 2027 cabe numa frase? Se não cabe, ela não cabe na segunda-feira.\n\nA frase tem três partes: o que você quer mudar, até quando e o primeiro passo da semana que vem. Escreva e cole onde você vê todo dia: na tela do celular ou na parede do balcão.\n\nSalva pra segunda.\n\n#pequenosnegocios #planejamento2027 #marketingdigital #aidealab",
+ "hashtags": [
+  "#pequenosnegocios",
+  "#planejamento2027",
+  "#marketingdigital",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "educacional",
+ "fonte_tendencia": "https://diariodocomercio.com.br/negocios/datas-comemorativas-2027-sebrae/",
+ "personagens": [
+  "luiz",
+  "wel"
+ ]
+}
