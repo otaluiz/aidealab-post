@@ -1,25 +1,248 @@
 {
-  "atualizado_em": "2027-01-02T11:10:41+00:00",
-  "noticias": {},
+  "atualizado_em": "2027-01-02T17:01:22+00:00",
+  "noticias": {
+    "inteligência artificial pequenas empresas": [
+      {
+        "titulo": "Brl Educação debate inteligência artificial e processos em pequenas empresas brasileiras - Brasil Inovador",
+        "fonte": "Brasil Inovador",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3dzdjJpNTdxdFlQLW9NTzAtb1gtdjZ4UDNZN1VJOXlnSmpaSkVKS29QQVkyR0w3OXFGX1NTWU5RQ3A0TTIzbUtFZ0FnbFhqQnc3S1BFWTRFeFFMT3VrVjQzVzBhLXB1LXo2cWJzWGI3c1Jfd3RTUW9OaERQc1BMTG9fWkJDUDRsQjZSdS1Sd01DaVhQT0VIbEFiMkZ0U2NsWjVfcGRnaENTMXdzanZxM2QwdUJVVFBZZWxZ?oc=5"
+      },
+      {
+        "titulo": "O empreendedor maranhense Renner Lucena, natural de Imperatriz, conquistou destaque na revista Forbes com um projeto de inteligência artificial voltado à automação de vendas e ao atendimento ao consumidor. Ao longo da trajetória escolar, Renner con - Instagram",
+        "fonte": "Instagram",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yLU8wN1BVSTZ4akNCY0w1UDBYN1hjc19Va3pwMU1UcGQ4UEw5Vlk2ZkZUZ0xLWndONnZRSWcyYlN6N0V1dFdZYklZWlNNV1ZSZmc?oc=5"
+      },
+      {
+        "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão - Exame",
+        "fonte": "Exame",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVYzSTBpOXE2Q2RjSHJBWEkwSG1yOWpyaHVoeFhNVXFmaHNhTXU4XzkwOVJLZWZLcGZDTDE2MGltNGtjOVhqWi1BZXU1SkNLcGg1eE8wQ25BanhnN2FxQ29Ud24wd0E3bTUwNGFXV0ZYeEx0R0lGczlDcnB6clc0VS1KMGs1c0JLNHJQX1o5WDd3LVB5VmhFTWQwWUxhRngtRVdHRFNXVVpQRzAweGJNZWJkNGk?oc=5"
+      },
+      {
+        "titulo": "Desenvolvedores de serviços digitais propõem mudanças no Marco da IA para não travar inovação - DComercio",
+        "fonte": "DComercio",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUJCU1hxS0NoNmtiVGFKQTI0VGpwcy0xaHA3OVZvR2E2SEp4WS1uajdFV0d4LXFoNjNlMEtJeG5RcDBkeTlQZnhPbHMtLU1LZDJzR1BZTkNscFRKaE1LUktoMzBha3lJT080NzNWUEZYTDdKZVd1MDJ6cnIxdFdjZTR0b0NDNXlyU2hUVTNVWDhUZFFaRVNDbjk0cnBwZEVlSHl0VG1ieXVRSE44QUNtc3pUekh0dThFd0RUQ1U5OEVXUU9USmYwampKY2xtdnp6?oc=5"
+      },
+      {
+        "titulo": "Marco Legal da IA preocupa empresários mineiros pelo risco de aumento dos custos operacionais - Diário do Comércio",
+        "fonte": "Diário do Comércio",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkFFLW92LTBVRU5Wd2xsNnNjTFloUTN1czBzelhwckNaQ0NVZFEzMDM2M2NZZ2pDNzFMdDFpUmMzUW5OUzFiT1BVZ0xfZlJDa181V3ZlVU8wT08xN1ItWmJsLVlfM284MzFZbW5mWVVTaUt4Uk9IRk41aG9qT0VZeDN2WDgxalJLaG1R?oc=5"
+      },
+      {
+        "titulo": "Economia digital: o maior risco é ficar para trás - JOTA Info",
+        "fonte": "JOTA Info",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXVxMVEycGdiM0drOW5rT0Q3VlVVRTBVWXM4bm1FTE9WaFRyanc1cHFzeU5KTW1oV05ld1NJekJTVmRYR2FMUmVFeUtYSFRxa2pYNHJReGtUV0k3S2pGUF9XZy1INl83UlFLakY4cENjcmlIeWIyUVNBZXZuSklZSHRlUUFpVDBRbkZXTDg3ajE4VnJXS3AxX1lxaEQ?oc=5"
+      }
+    ],
+    "WhatsApp Business IA": [
+      {
+        "titulo": "Ataque automático com IA rouba 23.900 tokens do WhatsApp Business - Pasquale Pillitteri",
+        "fonte": "Pasquale Pillitteri",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1FPUi1OaXpGWVJpdjZmb01wRXNFSjY1OUxJWEpNc1ktSW1hYVNmTW8zVnFZV0ZGVlBqczcwdUxGZklRd180eU9pczlXQWZ3UGwtU3FwMFZSclF2aG1nUHVMUFBnUEFacXdWRUdUTlRfdDE5V2pyZDFrVnhKdGhLZlRwWXVVZnJrd1dsUDVGSlZuUQ?oc=5"
+      },
+      {
+        "titulo": "Hackers podem mandar mensagem do WhatsApp real do seu banco; agentes de IA roubaram 23.926 chaves - Painel Político",
+        "fonte": "Painel Político",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVo1aG05QXV5dUQxaG9lQm0wc0w2emg5aUw3YnhPYmp0UlVhVVdaTmQ3M29ZY282WVZjd0d5RE5uSlVhbUxNa2tOUlUxbGJjZG1GM29PcjZiakJUMGRYRk14enN5TUh1SVBkSGVnb0l1Z3otSGpoNEhuSGE4cks5eFFrLU9LbE1tNE5VdEdhaDc?oc=5"
+      },
+      {
+        "titulo": "O empreendedor maranhense Renner Lucena, natural de Imperatriz, conquistou destaque na revista Forbes com um projeto de inteligência artificial voltado à automação de vendas e ao atendimento ao consumidor. Ao longo da trajetória escolar, Renner con - Instagram",
+        "fonte": "Instagram",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yLU8wN1BVSTZ4akNCY0w1UDBYN1hjc19Va3pwMU1UcGQ4UEw5Vlk2ZkZUZ0xLWndONnZRSWcyYlN6N0V1dFdZYklZWlNNV1ZSZmc?oc=5"
+      },
+      {
+        "titulo": "IA gratuita no WhatsApp ajuda a identificar golpes digitais - DOL",
+        "fonte": "DOL",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzUxQm5WMi1sY05JUWlpMEt3SXNreEFsZFpRUURfMThhVGFISVE5Tm80MG9pSmsyV0FPSk5iS19NT0RwQ2JwMlBEWFExcUxJcFpmS1BMdk5nR0FVT1pwSUF3eXNzZ3pOdEJKcklpSVhHN3dVajNWcVFKS3FMako2WkdTQ2RFS1Bja2V5eWh4SVVkdWxmSC1SRXlITUhmT21RMGlpLUtfRWbSAbABQVVfeXFMUEFLTEF2V3VQOVZYLWJvbFJ5NHgxcUtlT0p2TGpyc3UzMVI0S0tRd0kxQnRFYzM3QlM5QWo5ei1pSzNVRGNpSGh5ZEFCamh2VWdnTjJCcEpwWWNPdEh0TTd0NU1qMDNTdGJ1Zk9xcUU5T2I3NzhSNVBTQ3NpQlM2V0RIelExeEk2TTFVYzU2bUUwazFhSUpFWkpYemh2ZkN0NXJlZXlYWmRaSmZweGloSUo?oc=5"
+      },
+      {
+        "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão - Exame",
+        "fonte": "Exame",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVYzSTBpOXE2Q2RjSHJBWEkwSG1yOWpyaHVoeFhNVXFmaHNhTXU4XzkwOVJLZWZLcGZDTDE2MGltNGtjOVhqWi1BZXU1SkNLcGg1eE8wQ25BanhnN2FxQ29Ud24wd0E3bTUwNGFXV0ZYeEx0R0lGczlDcnB6clc0VS1KMGs1c0JLNHJQX1o5WDd3LVB5VmhFTWQwWUxhRngtRVdHRFNXVVpQRzAweGJNZWJkNGk?oc=5"
+      },
+      {
+        "titulo": "5 tendências de IA para 2027 em que agentes assumem tarefas nas empresas - CartaCapital",
+        "fonte": "CartaCapital",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYWc0dzcwRUpxS0JvU2daZnB2SWxhSFRqZzNqRWdGZzJaMUdfNURldEVCT3lqbUY0QUhZX05DanE3Y09MZXZzV3BJWU1IYVVxRlV3LVFIQlkxR3NuYjBPenFraVQ1R25ldVYtNlZxTWZUZWRoNzFOYVdYSXFMT1BXVDJPczhWdw?oc=5"
+      }
+    ],
+    "Instagram novidade recurso": [
+      {
+        "titulo": "Justiça nega recurso do Novo para impedir festival da posse de Lula - Metrópoles",
+        "fonte": "Metrópoles",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0gwQnZRRTl1VTEtRUZlMTRCWmNaWk9sMlRIS1JYeHdIYzAxQXFlYWJ2Tkd2aURxQmQwZnc1dFpRb1hyNTVHZXpSUl9sRkRhc3NnSDNGSXZiVU9WMmVrenlrZUk1UHNNUC1WVkY1c0ZOQU13REJpcFJmV0xMRlBOdHJINzU0dnJmcEd6Tkw2eXlMelg0RmFnekJlZmIzaHd0TFVN?oc=5"
+      },
+      {
+        "titulo": "10 Novidades do Instagram em 2026: O Que Mudou? - Jornal Brasília Capital",
+        "fonte": "Jornal Brasília Capital",
+        "data": "Thu, 31 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ya2N4TWIwV0V6TU1zdmlnMHIwbWRYWXhaLXE3Q1dLbGR1UXI4MFJsdHYtQVVHZGpHMUNlcXhGRWh1aUlLM3lCNUxFeGduLVJveFJCRkplek82b25YQW1iRUxLWDJzTVliZ01lUUxUQ0dGQ3JTZ1RRUm5EOWk?oc=5"
+      },
+      {
+        "titulo": "10 novidades que chegaram ao Instagram em 2026 - Canaltech",
+        "fonte": "Canaltech",
+        "data": "Thu, 31 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFha05qQ1ZiUDNzVHRXaDUyVXRLNzRMYU9yRHR0XzJ2b25lZzVaTVhhT0dVVWxPczBMRFF3WEwxSlhmVDVtLTUwc0JjbnFNNmRXbEEweUU3U0V2S2c0TXJkZ0RSTGh0LW1RbFJlQWxyZmtudUgwaE1xLUtvaVpsRlNRZw?oc=5"
+      },
+      {
+        "titulo": "Governo reconhece novas situações de emergência e orienta cidades sobre pedidos de recursos - Enfoque MS",
+        "fonte": "Enfoque MS",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnlMRmxmcmRhZV9ocU9yUS00TlNYbE41VW5FeEtnV2hLdTNaUjBWMmRfSlU2akxwa1BzN0Z4X1dWd3Q3dkZiNHhpWTNRb0prLVIzUGt3b3VacTBLM3puR3FPQ1hQZWdNVkpiVW03N1d5b3pLdmswTmNqVHNHd3MtdEVmS3djVXk4a2xsOGs1cFBSSmZJZUpLVS12ZVdRNGhDN3ZIcnhIa2dJMDgtc2dhZXliVTBTOG5BUGgtdGl3?oc=5"
+      },
+      {
+        "titulo": "Justiça determina reativação do Instagram do jornalista Rubens Coutinho - Rondonoticias",
+        "fonte": "Rondonoticias",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnh6QmtYSWdleUo2aWhtQjRiY2F3bkpaWVROT1lBT1RTd2ljcFJONnM4cVNxTUJwS2N3SUhHSm5MY3h3U0pLTDlHY2VrbGp2SFV2ckVoRy01WDk3MDY5eG9uM2JXTUROa3o4TFJsU1UzcVI5b2hub0N1eWVDSUxlRUhRZDI4MlZna0xSNW9pTDVYSW5OSnRmNi1pcVdLSHRnU2pNbXZGTFFRR2lOMnY1alZjeWVCaFdEVE1GNGpCNFV5Zw?oc=5"
+      },
+      {
+        "titulo": "Banhistas encontraram manchas de óleo na praia de Cruz das Almas, em Maceió, nesta quinta-feira (31). Em nota, o Instituto do Meio Ambiente do Estado de Alagoas (IMA/AL) informou que está monitorando a situação no litoral de outros estados do Nordest - Instagram",
+        "fonte": "Instagram",
+        "data": "Thu, 31 Dec 2026",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85ZEdjYWI1ekRiYXdocjdjYm1ieE55bEFRb05uRHN6SlU3UF9GSEF6ckpLcnRXTHp5cHZSQl9CQ3diV05HaWQ4Q1NlaTdYdGJNdlR1Qkt3?oc=5"
+      }
+    ],
+    "Google Perfil da Empresa OR \"Modo IA\" Google": [
+      {
+        "titulo": "Hackers roubam código de dois modelos do Gemini, diz Google - TV Sim Brasil",
+        "fonte": "TV Sim Brasil",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1dDempHVTdYRDE4bDdDZnlvRzAzOGxNeGZDZWlIUXhJT0NvX0Z1X09JYm41UTZfeUVZOEhzX2VHakNxTFNqeW04QjNvZUlCdTlFQUJGR0tlT0hGTXhIRnBBc1lTdW96TzdsQzl6RHJPQms3QlFkeXFyd0NsZE5Eb1EyRWpGa1F5YVh4Vkd4RkdtYzNFNmdYbmRERjlMQ1FGNHBkMDZDNWtXSkk?oc=5"
+      },
+      {
+        "titulo": "Google e Blackstone planejam negócio de computação em nuvem com investimento inicial de US$ 5 bilhões - Times Brasil | CNBC",
+        "fonte": "Times Brasil | CNBC",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNamU1ZTA2bzZkTlBPeGdoUkJwalFzdHg0Y2lUMjNtUC1XQkcxekllVzhidEdZMDhPRV9uVm5JdExPc2hUZWJmR09JejJvbHFEeUdzY1I4bFBqRnFnbXl4OHk1ODd0M3N1V3NBZWtUZVVhblRpSXlwSTNobWpsUTZMRXZuZFlTT0FjZzdCcC1tWG5JSjNOdGtMUDBNX2p6UzlCbnpaYkFkdGFLdEprWi1waWdvaWVyeGxBTGRWcHpEWG5XNEdmb2tvM3piekNwLXZHeVB4d05wQTZjd1R0b2l4Y2NxRWtYTnlsMndVREJfZDBKNVJQOWlrRXpMODlNQ1E?oc=5"
+      },
+      {
+        "titulo": "Google aumenta preços dos celulares Pixel 11 em diversos países - Mundo Conectado",
+        "fonte": "Mundo Conectado",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KSWE1eUlYS2o1OUJ6bG9OUVlobmo5SjZQVDlKazdzcDdWTi1KLWFrc3lBc3lrdnRsUktMcFpsdlBSUVAyRWhDdWJWWmtPY05fX1I4MVVOMERKVkM2UE9VaHlOOUxaQVBrcUc5SDY3SUdwNlBzeWV0dnZPa3o?oc=5"
+      },
+      {
+        "titulo": "O aplicativo de programação com IA do Google pode enviar senhas junto com os dados de uso, mas uma configuração impede isso - Notebookcheck.info",
+        "fonte": "Notebookcheck.info",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPb1VQTlN5ZzJQZVZCejY1MnZ1eElaYnR1SXpzeDRTWWM1QUFMVTNranlLQjlKMmdoTGo3VzhvWVVqVDIwMHY5cVdPR2dzN09Nd0lrXzNGMGp3S1pFRjJkaldGX0Vjd0RoQVZhZF9PckFXcVNVdXV2cFpYcnp4NFphbExhanJtdGZEblVURkN4Xy1vaGFlR2E0aDk3QXJrTlhiMkdjRlRUMXBvbHV0S0FUeU15b01DcnhUYkRCMUxCdExkMEFEd2VrU3RRTm95SGdEcUNBWkVHVG1rOThLNmRtWkdRNlo3NDlPci1ydHF3TzRIUG8tNi1UazFyRDk?oc=5"
+      },
+      {
+        "titulo": "Google confirma ataque hacker e roubo de código de dois modelos Gemini - Espaço do Povo",
+        "fonte": "Espaço do Povo",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96cWpQTEdEMC01RjRrN2hYdXhIUHRNTUNQRlpKOFlzM2JCMGJhZHJmbXQyMVNnNnFxNlh1VDVaT19OYUtpZ1pSS2xyeVFMWC1xZWl6SnVaUVE5aHh1RTh4dE1za01ITTRRcnNIWEpZd296Zw?oc=5"
+      },
+      {
+        "titulo": "Programas de empreendedorismo de Santo André atendem mais de 1,7 mil pessoas em 2026 - Folha do ABC",
+        "fonte": "Folha do ABC",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzRrNDFMT0NVVmFGX0VsUDJWNUlzbHdORjMwbWlBZ055N0FKMmd6RnJpOU85MWRuVW1RSGc5alZpY1oyMndwOGFqTkVxdkVCNXIwckFGUHRLTnpGSlNVaHVwN3NyTXBKY3FHWDc5NjVNaXRLQzgwUHVlLWxFX3ZQTHRtMmQtcHFPQXZ3U2pCWXVHUHIzR3ZIZ1lsMkRrSVVtNXdsMi1zQlRDYlpEN0JB?oc=5"
+      }
+    ],
+    "ChatGPT OR Gemini OR Claude novidade": [
+      {
+        "titulo": "Google Gemini Live poderá controlar aplicativos do Android por comandos de voz - Mundo Conectado",
+        "fonte": "Mundo Conectado",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGYxWU4zZzNZRWt6LXg1MklyRGlnUk1UZUM1UFlHd2xNaXdWeThqM3EzdEpvSDF4Z2U1MktpODhDeWRIdExyN3p2V1VlVzNIM3lXRmtSWjZJYkRCRHVEMXdEd2g5Y3BlNTRZWnpucTlKNi1ZR0dKOHJrbnFkUHd2b0hDNE11VnZRWjVGcThRakk?oc=5"
+      },
+      {
+        "titulo": "ChatGPT pode ganhar player do Spotify para tocar músicas inteiras - Mix FM",
+        "fonte": "Mix FM",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tM09sR0kzanhGSkFoQXFwMDRQYjY3RTBWNXV2ZUtPVXVUcUlzRk1JYW5TRC16VmJtbVlwNzF5b1RyeEJtQndjb29RZzNGR1M4NHJCNFB6aHR1a2ZTT0Z5OTdiVlZuQU91SWZHMWh2YktQTHo4?oc=5"
+      },
+      {
+        "titulo": "Gemini Live Duplex: como a IA consegue conversar enquanto observa o que acontece ao redor - Times Brasil | CNBC",
+        "fonte": "Times Brasil | CNBC",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmI1Z0lPN3BmOGVfS2VzY1FsMDRranBIa09BeVpMTlZncUVOekVjMFBUVGdTbHltajVvV3k5X0dpeVNIWmFfaHVENWhpcWNiWnR1dXhZZEVYSnBEOVNCVDRfLVRSMFAxTUFFem5yRGtPVE5IXzdLYnlMMjBidklHNTNTeWE1MDNZR2lHSG5XbGJnSkRNVEZxQ2NndTJwdVpvRkVGQUhGX19veXlIbDlKclcxRjdhc1g2ai1mcXA1TlhTaG9UYWgtQk5xMlluUQ?oc=5"
+      },
+      {
+        "titulo": "Anthropic pede desculpas por vazamento de dados do Claude - TV Sim Brasil",
+        "fonte": "TV Sim Brasil",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVlhTDJ6T2lFRlF0TEdBMGlWSHNEelc2QzJSZWtZVmdwelNMb3prbGpCRXBSckVTZ2I1bm90dW5wOV9CZThpeUhqUWhPUkI4UXlJRWdRbWYyNkdXczJpTzhEamNnb05xOWZhc09BdDVjWjUzQWo3ZkYwdnRGS2hmY210dVNxcmt4SE9DV3NmZWpDU2FUTmplVzJWc2hNaDhVQkVkeUpjN25aczM3dFNUQQ?oc=5"
+      },
+      {
+        "titulo": "Novo ChatGPT consegue identificar senhas, fazer leitura labial e reconstruir texto picados - Tribuna Online",
+        "fonte": "Tribuna Online",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUVLMmh4Rm1BRkVRejNpM0Vlak9XSEwyUVRVeVQwa08tT2g4T2F1TXNLcTdsTUtQd0NBRGpsbXpnbmNEVElaWUdHSzkyOElnSEtEUWlIVFA5SFVhc2ZGX1plVnNUVUdWaElkbkRkUWpuWFRhWFByWkdBYmJRTlY2MlRoVVN5RE5kX3ZxclN2U1QzZkV0RjBmSUNlMGZXYjFRcWpnUDFaVXV5Q0x2Q0E0dzd3WlB3bk01Q1BCTzkwd1g2YkZ0M0ZfLVRn?oc=5"
+      },
+      {
+        "titulo": "Microsoft integra novos modelos GPT e Claude às suas plataformas - Estadão",
+        "fonte": "Estadão",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzNfQ2I1NzhoMXJSckttUjFDcEE1bGpFRVh6cjluVUw2enU3dk9nVkhjYXBCUUtHMHM0YV9WUkEzTHJJck93ZTlUakFBdTdGUW5iSmNEUnc4bGl2RE9LeDU1dEtUUllCV3dmTzUtZVFHeW5uaTFydzhJbUtzcENNR1RYZjlQdnFhU0xWMzdmMVN3RURZOGZyZ2E4WmRVXzJSY2Rad04zdGExbjVNaU1vbmVpRDRIRkV5Rm8zYXRGMmRkUWUtQnR3WFMzUnM3QQ?oc=5"
+      }
+    ],
+    "Meta IA anúncios empresas": [
+      {
+        "titulo": "Quando os criadores da IA passam a desprezar a inteligência humana - Jovem Pan",
+        "fonte": "Jovem Pan",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEdOejRxa0JwemdOY3EyTzJwQTdZM0czLVV0Q0ltdm9ZNW5ta2VvdHBxenJRdnhaT2lKSlRpeV8tRG5sRmtwSDJOUDNubVJoc3FKejZmN1N6SnJQbWRGVWhuM1ZyWlg5NE9DVW9PbzZDRXdtbi1uZEhnblViY2NfdFVoYWFCempZZ1U0NUpCUDBrZkRuWUpfSHQ5WTNTQWhiTndnUFNVTVhLSzJXMDBtUDhUejRNek1LVEE?oc=5"
+      },
+      {
+        "titulo": "OpenAI, Anthropic, Google, Meta e outras empresas de IA serão regulamentadas pela Lei RAISE - Times Brasil | CNBC",
+        "fonte": "Times Brasil | CNBC",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY2N3Y3VtRDE3UVNYc0FQTk1ia0x0am5hS2R1MFowOVdWdnBMaEUycDVWS3dDUkM5RG1HMGlHNkVEWGQwblh3ZEhiWk1mS0Q2emN4eFZPM1k1QlBaX2FpOTFOckNlS3dGdlhSemVQSDJLdXpubU5Xc0VBN3ZOb2N4YTR3ZGtBdHhLT2hZNWItZDM4TWZJNDlRUG5aWTNNWjNWZk15cXRzV2hDZjJRSGNNTVhtbEg0ZU51aFhESl9nNk0?oc=5"
+      },
+      {
+        "titulo": "Ataque automático com IA rouba 23.900 tokens do WhatsApp Business - Pasquale Pillitteri",
+        "fonte": "Pasquale Pillitteri",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1FPUi1OaXpGWVJpdjZmb01wRXNFSjY1OUxJWEpNc1ktSW1hYVNmTW8zVnFZV0ZGVlBqczcwdUxGZklRd180eU9pczlXQWZ3UGwtU3FwMFZSclF2aG1nUHVMUFBnUEFacXdWRUdUTlRfdDE5V2pyZDFrVnhKdGhLZlRwWXVVZnJrd1dsUDVGSlZuUQ?oc=5"
+      },
+      {
+        "titulo": "Quais tecnologias foram melhoradas no ano passado e quais ainda precisam de conserto em 2027? - Estadão",
+        "fonte": "Estadão",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVzVQejlyV18wS2RPaG1sNTEwenR0RVdGSWlKNGVNWk9GbkZFei01SHY0T0NoY3hYMmFDMnRFdGU3ZHNodzZhekZTcExjeWlveWhHWmFROU1yNkJzOVVqZUpXWDRCQWdCMy1Ed2hRVXJ5QTdHakQyeWc1Y1pIb2I5RE1jaTJxSDZoX01fRlhmdmkwNXhSVHY3Tmh4VGYwQ1hNODZOTWEwRVN1ZmF1WFQ0c3M2a3RrekJBak5WME5RdngwZkRtTmQzcNIBzgFBVV95cUxOVzVoQnlMMWJRdkU2Z2FOdFNlN2NLNkY2c0FCWGVDQlZDUFZtLS1qS2pNc0xDei1uRjlLVVlEMWZMRjl5Qm1IWThYYTNiODhQVVd4NC1xQUFMc2hXeHNMMFE4dTJ5ckNubG11dFJkeE5JN3lwaDltSEUzc2Jtc2lkaExEczdZUkd6WHNWZGZiWDR2SG04M1VUUVVsUy02QldHSXRRallpYUtxOVRTdzQ3b3dyMVFsVmFuTFBmZmlWUEh0RmNDUy02Q0pUVGN4dw?oc=5"
+      },
+      {
+        "titulo": "Chefe de IA da Meta se desculpa por chamar humanos de “retardados” - Espaço do Povo",
+        "fonte": "Espaço do Povo",
+        "data": "Fri, 01 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGlIY1pJM2NTZ3h1aURhX3hpOHBlLVZrQW5YNFhnQ0ViV2t2bnNYRFN2c3dNbEFDZmJTZ0N1T2Z0OTN6MkVGbmVQRlM4SS01TU9FQXRFRkktTkpSUHJtbUVLY0RqYnJjSUNkV25laDgwN3JMQkpzX3ZSamI0Y3JZZg?oc=5"
+      },
+      {
+        "titulo": "Hackers podem mandar mensagem do WhatsApp real do seu banco; agentes de IA roubaram 23.926 chaves - Painel Político",
+        "fonte": "Painel Político",
+        "data": "Sat, 02 Jan 2027",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVo1aG05QXV5dUQxaG9lQm0wc0w2emg5aUw3YnhPYmp0UlVhVVdaTmQ3M29ZY282WVZjd0d5RE5uSlVhbUxNa2tOUlUxbGJjZG1GM29PcjZiakJUMGRYRk14enN5TUh1SVBkSGVnb0l1Z3otSGpoNEhuSGE4cks5eFFrLU9LbE1tNE5VdEdhaDc?oc=5"
+      }
+    ]
+  },
   "erros": [
-    "inteligência artificial pequenas empresas: HTTP Error 503: Service Unavailable",
-    "WhatsApp Business IA: HTTP Error 503: Service Unavailable",
-    "Instagram novidade recurso: HTTP Error 503: Service Unavailable",
-    "Google Perfil da Empresa OR \"Modo IA\" Google: HTTP Error 503: Service Unavailable",
-    "marketing digital pequenos negócios: HTTP Error 503: Service Unavailable",
-    "ChatGPT OR Gemini OR Claude novidade: HTTP Error 503: Service Unavailable",
-    "Meta IA anúncios empresas: HTTP Error 503: Service Unavailable"
+    "marketing digital pequenos negócios: HTTP Error 429: Too Many Requests"
   ],
   "google_trends_br": [
-    "por você",
-    "cagliari x genoa",
-    "reveillon pco",
-    "carteira de motorista",
-    "estadao",
-    "copasa",
-    "nuno moreira",
-    "júnior santos",
-    "previsão do tempo hoje",
-    "previsão do tempo são paulo"
+    "bournemouth x aston villa",
+    "paysandu sport club",
+    "martin odegaard",
+    "airbus a330",
+    "liverpool",
+    "defesa civil do estado de são paulo",
+    "real sociedad",
+    "enciso",
+    "iraque",
+    "quinto dia útil de janeiro 2027"
   ]
 }
