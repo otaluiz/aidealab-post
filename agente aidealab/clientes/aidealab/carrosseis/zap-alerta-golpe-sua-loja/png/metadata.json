@@ -1,0 +1,66 @@
+{
+ "carousel_id": "2027-01-zap-alerta-golpe-sua-loja",
+ "cliente": "aidealab",
+ "data_criacao": "2027-01-02",
+ "status": "rascunho",
+ "postado": false,
+ "postado_em": null,
+ "post_id": null,
+ "ordem_fila": 0,
+ "serie": null,
+ "tema": "O zap avisa de golpe: como a sua loja parece real pro cliente",
+ "familia_cor": "azul-tinta",
+ "template": "editorial",
+ "formato": "1080x1440",
+ "slides": [
+  {
+   "ordem": 1,
+   "arquivo": "slide-01.png",
+   "papel": "hook",
+   "texto": "O zap avisa de golpe. E a sua loja?"
+  },
+  {
+   "ordem": 2,
+   "arquivo": "slide-02.png",
+   "papel": "tensão",
+   "texto": "Mensagem de loja pode parecer golpe"
+  },
+  {
+   "ordem": 3,
+   "arquivo": "slide-03.png",
+   "papel": "miolo",
+   "texto": "3 jeitos de parecer real"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "slide-04.png",
+   "papel": "miolo",
+   "texto": "Diga como você cobra"
+  },
+  {
+   "ordem": 5,
+   "arquivo": "slide-05.png",
+   "papel": "cta",
+   "texto": "Manda pra quem vende no zap"
+  }
+ ],
+ "legenda": "O zap já avisa de golpe. Seu cliente confia na sua loja?\n\nSegundo a Forbes Brasil, o alerta de golpe do WhatsApp usa IA e pode errar, então mensagem de loja também pode parecer suspeita. Três jeitos de parecer real: nome e foto da loja no perfil, nome do cliente e do pedido na mensagem, link só do seu site. E diga no perfil como você cobra.\n\nManda pra quem vende pelo WhatsApp.\n\nFonte: https://forbes.com.br/forbes-tech/2026/08/whatsapp-ganha-recurso-de-deteccao-de-golpes-por-inteligencia-artificial-em-versao-beta/\n\n#whatsappbusiness #pequenosnegocios #iaparanegocios #aidealab",
+ "hashtags": [
+  "#whatsappbusiness",
+  "#pequenosnegocios",
+  "#iaparanegocios",
+  "#aidealab"
+ ],
+ "handle": "@idea_lab7",
+ "origem": "carrossel-editorial",
+ "pilar": "tendência",
+ "fonte_tendencia": "https://forbes.com.br/forbes-tech/2026/08/whatsapp-ganha-recurso-de-deteccao-de-golpes-por-inteligencia-artificial-em-versao-beta/",
+ "personagens": [
+  "luiz",
+  "wel"
+ ],
+ "categoria": "ATENDIMENTO",
+ "guia": {
+  "reutilizar": "aidealab-atendimento-2026-01 (guia aprovado, PDF só no Drive); sem PDF novo, sem DM"
+ }
+}

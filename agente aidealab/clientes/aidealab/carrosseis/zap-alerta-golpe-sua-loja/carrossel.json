@@ -1,0 +1,11 @@
+{
+ "tema": "aidealab",
+ "personagens": ["../../../../../motor/canvas/personagens/luiz_celular_surpreso.png", "../../../../../motor/canvas/personagens/wel_aponta_sorrindo.png"],
+ "slides": [
+  {"tipo":"capa","fundo":"grita","palavras":["o zap avisa","de golpe.","[e a sua loja?]"],"pilula":"cliente desconfia rápido"},
+  {"tipo":"frase","fundo":"papel","palavras":["mensagem","de loja pode","[parecer golpe]"],"apoio":"O alerta do WhatsApp usa IA e, segundo a Forbes, pode errar.","recorte":"../../../../../motor/canvas/personagens/wel_preocupado.png","forma":"circulo"},
+  {"tipo":"lista","fundo":"tinta","palavras":["3 jeitos de","[parecer real]"],"itens":["Nome e foto da loja no perfil","Nome do cliente e do pedido","Link só do seu site, sem encurtador"]},
+  {"tipo":"frase","fundo":"grita","palavras":["diga como","você","[cobra]"],"apoio":"Uma linha no perfil: só cobramos pelo link do pedido.","objetos":[{"png":"../../../../../motor/canvas/assets_mix/celular.png","x":850,"y":1040,"h":300,"rot":-10,"pb":true}]},
+  {"tipo":"cta","fundo":"papel","palavras":["manda pra","quem vende","[no zap]"],"pilula":"segue @idea_lab7"}
+ ]
+}
